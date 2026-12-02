@@ -1,0 +1,32 @@
+{
+  "now": "2026-10-14",
+  "term": {
+    "code": null,
+    "name": null
+  },
+  "cols": 8,
+  "remarks": "",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "th": true, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "th": true, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "th": true, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "th": true, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "th": true, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "th": true, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第一大节", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "高等数学<br/><font title=\"老师\">李老师</font><br/><font title=\"周次(节次)\">1-16(周)</font><br/><font title=\"教室\">教学楼101[01-02]节</font>"
+        ]
+      }
+    ]
+  ]
+}

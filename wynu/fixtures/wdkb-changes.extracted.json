@@ -1,0 +1,25 @@
+{
+  "mode": "wdkb",
+  "term": {
+    "name": "2026-2027学年第一学期",
+    "code": "2026-2027-1",
+    "xn": "2026-2027",
+    "xq": "1",
+    "source": "current",
+    "startDate": "2026-09-07",
+    "totalWeeks": "20"
+  },
+  "today": "2026-11-03",
+  "courseRows": [
+    { "KBID": "C1", "KCM": "数据结构", "SKJS": "孙八", "JASMC": "C101", "SKXQ": 3, "KSJC": 1, "JSJC": 2, "SKZC": "1111111111111111" },
+    { "KBID": "C2", "KCM": "操作系统", "SKJS": "周九", "JASMC": "C102", "SKXQ": 4, "KSJC": 3, "JSJC": 4, "SKZC": "1111111111111111" },
+    { "KBID": "C3", "KCM": "独门课", "SKJS": "甲老师", "JASMC": "C103", "SKXQ": 2, "KSJC": 5, "JSJC": 6, "SKZC": "11111111" }
+  ],
+  "changeRows": [
+    { "KBID": "C1", "KCM": "数据结构", "SKZC": "0000110000000000", "SKXQ": 3, "KSJC": 1, "JSJC": 2, "XSKZC": "0000110000000000", "XSKXQ": 5, "XKSJC": 3, "XJSJC": 4, "XSKJS": "赵六/钱七", "XJASMC": "明德楼301" },
+    { "KBID": "C2", "KCM": "操作系统", "SKZC": "1000000000000000", "SKXQ": 4, "KSJC": 3, "JSJC": 4, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "", "XSKJS": "", "XJASMC": "" },
+    { "KBID": "C3", "KCM": "独门课", "SKZC": "10000000", "SKXQ": 2, "KSJC": 5, "JSJC": 6, "XSKZC": "10000000", "XSKXQ": 9, "XKSJC": 1, "XJSJC": 2, "XSKJS": "", "XJASMC": "" },
+    { "KBID": "C99", "KCM": "数学补课", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "1111", "XSKXQ": 2, "XKSJC": 1, "XJSJC": 2, "XSKJS": "", "XJASMC": "" }
+  ],
+  "periodRows": null
+}

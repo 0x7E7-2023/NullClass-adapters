@@ -1,0 +1,112 @@
+{
+  "semester": {
+    "yearTermID": "",
+    "yearTermName": "",
+    "beginDate": "",
+    "beginWeek": null,
+    "endWeek": null,
+    "currYearTerm": 1
+  },
+  "items": [
+    {
+      "courName": "",
+      "teachers": ["张老师"],
+      "roomId": "6101",
+      "weekDay": 1,
+      "startSection": 1,
+      "endSection": 2,
+      "weekBegin": 1,
+      "weekEnd": 10,
+      "lessType": "全周"
+    },
+    {
+      "courName": "错星期课甲",
+      "teachers": ["李老师"],
+      "roomId": "6102",
+      "weekDay": 9,
+      "startSection": 1,
+      "endSection": 2,
+      "weekBegin": 1,
+      "weekEnd": 10,
+      "lessType": "全周"
+    },
+    {
+      "courName": "错节次课乙",
+      "teachers": ["王老师"],
+      "roomId": "6103",
+      "weekDay": 2,
+      "startSection": 5,
+      "endSection": 2,
+      "weekBegin": 1,
+      "weekEnd": 10,
+      "lessType": "全周"
+    },
+    {
+      "courName": "错周次课丙",
+      "teachers": ["赵老师"],
+      "roomId": "6104",
+      "weekDay": 3,
+      "startSection": 1,
+      "endSection": 2,
+      "weekBegin": 10,
+      "weekEnd": 5,
+      "lessType": "全周"
+    },
+    {
+      "courName": "超周次课丁",
+      "teachers": ["刘老师"],
+      "roomId": "6105",
+      "weekDay": 4,
+      "startSection": 1,
+      "endSection": 2,
+      "weekBegin": 31,
+      "weekEnd": 33,
+      "lessType": "全周"
+    },
+    {
+      "courName": "错星期课戊",
+      "teachers": ["陈老师"],
+      "roomId": "6106",
+      "weekDay": 0,
+      "startSection": 1,
+      "endSection": 2,
+      "weekBegin": 1,
+      "weekEnd": 10,
+      "lessType": "全周"
+    },
+    {
+      "courName": "错星期课己",
+      "teachers": ["杨老师"],
+      "roomId": "6107",
+      "weekDay": 0,
+      "startSection": 1,
+      "endSection": 2,
+      "weekBegin": 1,
+      "weekEnd": 10,
+      "lessType": "全周"
+    },
+    {
+      "courName": "错星期课庚",
+      "teachers": ["吴老师"],
+      "roomId": "6108",
+      "weekDay": 0,
+      "startSection": 1,
+      "endSection": 2,
+      "weekBegin": 1,
+      "weekEnd": 10,
+      "lessType": "全周"
+    },
+    {
+      "courName": "晚间主干实验课",
+      "teachers": [],
+      "roomId": null,
+      "weekDay": 5,
+      "startSection": 13,
+      "endSection": 15,
+      "weekBegin": 28,
+      "weekEnd": 33,
+      "lessType": "全周"
+    }
+  ],
+  "now": "2026-10-14"
+}

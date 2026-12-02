@@ -1,0 +1,25 @@
+{
+  "now": "2026-10-14",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1",
+    "source": "first",
+    "count": 3
+  },
+  "filtered": false,
+  "headerLabels": 7,
+  "mergedCells": 0,
+  "unmappedCells": 0,
+  "remarks": "",
+  "items": [
+    {
+      "day": 1,
+      "rowLabel": "01~02节",
+      "name": "高等数学A",
+      "tchSpans": ["学分:5", "01~02小节", "教师：张伟"],
+      "tchText": "学分:5 01~02小节 教师：张伟",
+      "weekText": "第1-16周 星期一",
+      "roomText": "博学楼F302"
+    }
+  ]
+}

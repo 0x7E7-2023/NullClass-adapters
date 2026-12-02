@@ -1,0 +1,77 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1",
+    "source": "selected",
+    "count": 2
+  },
+  "cols": 8,
+  "remarks": "未排定课程请联系教务处",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "th": true, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "th": true, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "th": true, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "th": true, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "th": true, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "th": true, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第一大节", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "占位课一<br/><font title=\"老师\">&lt;待定&gt;</font><br/><font title=\"教师\">真实老师</font><br/><font title=\"周次(节次)\">1-8(周)</font><br/><font title=\"教室\">暂无教室[01-02]节</font><br/><font title=\"地点\">备用楼101</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "占位课二<br/><font title=\"老师\">未知教师</font><br/><font title=\"周次(节次)\">1-10(周)</font><br/><font title=\"教室\">未指定地点</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "序号备注超周<br/><font title=\"老师\">李老师</font><br/><font title=\"周次(节次)\">(1)1-8(实验),31-35(周)[01-02节,05-06节]</font><br/><font title=\"教室\">C101</font>"
+        ]
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font title=\"老师\">甲</font><br/><font title=\"周次(节次)\">1-8(周)</font>---------------------缺周次课<br/><font title=\"周次(节次)\">暂无</font>---------------------超节次课<br/><font title=\"老师\">乙</font><br/><font title=\"周次(节次)\">1-8(周)[52-53节]</font>---------------------孤立标记课<br/><font title=\"周次(节次)\">单</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "", "parts": [] },
+      {
+        "col": 5,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "缺节次课<br/><font title=\"老师\">丙</font><br/><font title=\"周次(节次)\">1-8(周)</font><br/><font title=\"教室\">D202</font>"
+        ]
+      },
+      {
+        "col": 6,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "歧义周课<br/><font title=\"老师\">丁</font><br/><font title=\"周次(节次)\">1-8(单双)[03-04节]</font><br/><font title=\"教室\">D203</font>"
+        ]
+      }
+    ]
+  ]
+}

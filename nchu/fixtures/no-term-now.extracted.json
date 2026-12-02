@@ -1,0 +1,20 @@
+{
+  "now": "2026-10-14",
+  "term": null,
+  "filtered": false,
+  "headerLabels": 7,
+  "mergedCells": 0,
+  "unmappedCells": 0,
+  "remarks": "",
+  "items": [
+    {
+      "day": 2,
+      "rowLabel": "03~04节",
+      "name": "计算机网络",
+      "tchSpans": ["学分:3", "03~04节", "教师：林老师"],
+      "tchText": "学分:3 03~04节 教师：林老师",
+      "weekText": "第1-16周 星期二",
+      "roomText": "博学楼B204"
+    }
+  ]
+}

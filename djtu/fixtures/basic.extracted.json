@@ -1,0 +1,68 @@
+{
+  "year": "46",
+  "term": "2",
+  "today": "2026-10-15",
+  "campusChoice": 0,
+  "bigSections": [],
+  "slotTexts": [
+    "节次",
+    "第1节 08:00 - 08:45",
+    "第2节 08:50 - 09:35",
+    "第3节 10:00 - 10:45",
+    "第4节 10:50 - 11:35",
+    "第5节 13:30 - 14:15",
+    "第6节 14:20 - 15:05",
+    "第7节 15:25 - 16:10",
+    "第8节 16:15 - 17:00",
+    "第9节 18:05 - 18:50",
+    "第10节 18:55 - 19:40",
+    "第11节 19:45 - 20:30"
+  ],
+  "weekInfo": {
+    "weekOptions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    "currentWeek": 3,
+    "td0Text": "2026-09-23"
+  },
+  "courses": [
+    {
+      "name": "高等数学A(一)",
+      "teachers": ["张老师", "李老师"],
+      "blocks": [
+        { "weekText": "1-16周", "dayText": "星期一", "sectionText": "1-2节", "location": "主楼101" },
+        { "weekText": "1-16周", "dayText": "星期一", "sectionText": "3-4节", "location": "主楼101" },
+        { "weekText": "1-16周", "dayText": "星期一", "sectionText": "1-2节", "location": "主楼101" },
+        { "weekText": "1-16周", "dayText": "星期三", "sectionText": "5-6节", "location": "主楼101" }
+      ]
+    },
+    {
+      "name": "大学英语",
+      "teachers": ["王老师"],
+      "blocks": [
+        { "weekText": "1-15周(单)", "dayText": "星期二", "sectionText": "3-4节", "location": "外语楼202" },
+        { "weekText": "2-16周(双)", "dayText": "星期二", "sectionText": "3-4节", "location": "外语楼202" }
+      ]
+    },
+    {
+      "name": "离散数学",
+      "teachers": ["赵老师"],
+      "blocks": [
+        { "weekText": "1-15周(单)", "dayText": "星期四", "sectionText": "7-8节", "location": "主楼305" },
+        { "weekText": "2-16周(双)", "dayText": "星期四", "sectionText": "7-8节", "location": "实验楼102" }
+      ]
+    },
+    {
+      "name": "体育",
+      "teachers": [],
+      "blocks": [
+        { "weekText": "3-17周", "dayText": "星期五", "sectionText": "9、10节", "location": "操场" }
+      ]
+    },
+    {
+      "name": "大学物理",
+      "teachers": ["钱老师"],
+      "blocks": [
+        { "weekText": "5-9周", "dayText": "星期四", "sectionText": "11节", "location": "待定" }
+      ]
+    }
+  ]
+}

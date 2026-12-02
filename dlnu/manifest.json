@@ -1,0 +1,52 @@
+{
+  "specVersion": 1,
+  "key": "dlnu",
+  "name": "大连民族大学",
+  "initial": "D",
+  "version": "1.0.0",
+  "author": "上游 ZGxudQ（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "http://jwyd.dlnu.edu.cn/sjd/#/login",
+  "scheduleUrlHint": "http://jwyd.dlnu.edu.cn/sjd/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本 · 开发区校区 12 节表、多课连堂与周次并集、endTIme 拼写兼容、不同教师不合并、完整第一周日期与教学周",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：金石滩校区 · 12 节表、多校区未选择回落默认校区提醒、逐课起止时间与校区节次不一致汇总提醒、非周一开学日回退周一",
+      "extracted": "fixtures/campus-jinshitan.extracted.json",
+      "expected": "fixtures/campus-jinshitan.expected.json"
+    },
+    {
+      "name": "合成用例：周次全写法 · 单双前缀与后缀、无逗号粘连、裸前置、全角符号、段首「第」、只剥「共 N 周」、逆序、单双同写、超 30 周部分丢弃与总周数上限",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：节次与脏数据 · classTime 闭区间展开与散列、weekNoteDetail 多段、占位词转 null 并汇总、缺项脏行按原因计数跳过",
+      "extracted": "fixtures/sections-and-dirty.extracted.json",
+      "expected": "fixtures/sections-and-dirty.expected.json"
+    },
+    {
+      "name": "合成用例：多级兜底 · 无第一周日期按今天推算、无教学周先按 20 周再被第 24 周抬高、未知校区在 maxPeriod > 12 时按内置 12 节底表 H3 顺推（第 15 节越 23:59 不补）",
+      "extracted": "fixtures/fallbacks.extracted.json",
+      "expected": "fixtures/fallbacks.expected.json"
+    },
+    {
+      "name": "合成用例：长文本截断 · 超长课名、超长校区名、超长学期名与超长周次备注进提醒前均截到 20 字且单条不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒满 20 条溢出 · 触发 21 条核对提示，保留前 19 条，第 20 条精确替换为「另有 2 条核对提示没有显示…」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

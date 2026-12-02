@@ -1,0 +1,58 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1"
+  },
+  "filtered": false,
+  "cols": 8,
+  "remarks": "",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(1,2小节) 08:00-09:40", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">土力学</font><br/><font title=\"教师\">张老师</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font><br/><font title=\"教室\">知行楼201</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(3,4小节) 10:00-11:40", "parts": [] },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">晚间选修A</font><br/><font title=\"教师\">李老师</font><br/><font title=\"周次(节次)\">1-16(周)[09-10节]</font><br/><font title=\"教室\">博学楼301</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(5,6小节) 14:00-15:40", "parts": [] },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">晚间选修B</font><br/><font title=\"教师\">王老师</font><br/><font title=\"周次(节次)\">1-16(周)[11-12节]</font><br/><font title=\"教室\">博学楼302</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(7,8小节) 16:00-17:40", "parts": [] }
+    ]
+  ]
+}

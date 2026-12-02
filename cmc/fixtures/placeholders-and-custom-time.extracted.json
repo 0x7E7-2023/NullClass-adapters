@@ -1,0 +1,56 @@
+{
+  "term": {
+    "code": "202601",
+    "label": "2026-2027学年第一学期",
+    "source": "selected"
+  },
+  "today": "2026-09-10",
+  "hours": null,
+  "dates": null,
+  "startDateFailed": true,
+  "tasks": [],
+  "tasksFailed": false,
+  "rows": [
+    {
+      "kcmc": "局部解剖学",
+      "teaxms": "未知教师",
+      "jxcdmc": "待定",
+      "bapjxcd": "",
+      "xq": 1,
+      "ps": 1,
+      "pe": 2,
+      "zc": "1-8",
+      "qssj": "08:10:00",
+      "jssj": "09:50:00"
+    },
+    {
+      "kcmc": "组织胚胎学",
+      "teaxms": "暂无",
+      "jxcdmc": "未知教室",
+      "bapjxcd": "1",
+      "xq": 2,
+      "ps": 3,
+      "pe": 4,
+      "zc": "1-8"
+    },
+    {
+      "kcmc": "医学免疫学",
+      "teaxms": "赵甲[外聘], 未知, 赵甲",
+      "jxcdmc": "",
+      "bapjxcd": "",
+      "xq": 3,
+      "ps": 5,
+      "pe": "",
+      "zc": "1-8"
+    },
+    {
+      "kcmc": "医学微生物学",
+      "teaxms": "",
+      "jxcdmc": "基础楼302",
+      "xq": 4,
+      "ps": 7,
+      "pe": 8,
+      "zc": "1-8"
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "term": {
+    "code": "202601",
+    "label": "2026-2027学年第一学期",
+    "source": "default"
+  },
+  "today": "2026-09-10",
+  "hours": [
+    { "jcdm": "1", "qssj": "08:00", "jssj": "08:45" },
+    { "jcdm": "2", "qssj": "08:55", "jssj": "09:40" },
+    { "jcdm": "3", "qssj": "10:00", "jssj": "10:45" },
+    { "jcdm": "4", "qssj": "10:55", "jssj": "11:40" },
+    { "jcdm": "5", "qssj": "14:00", "jssj": "14:45" },
+    { "jcdm": "6", "qssj": "14:55", "jssj": "15:40" },
+    { "jcdm": "7", "qssj": "16:00", "jssj": "16:45" },
+    { "jcdm": "8", "qssj": "16:55", "jssj": "17:40" }
+  ],
+  "dates": [
+    { "xqmc": "1", "rq": "2026-09-07" }
+  ],
+  "startDateFailed": false,
+  "tasks": [],
+  "tasksFailed": false,
+  "rows": [
+    { "kcmc": "课程A", "teaxms": "师甲", "jxcdmc": "楼101", "xq": 1, "ps": 1, "pe": 2, "zc": "1-8周(单),9-16周(双)" },
+    { "kcmc": "课程B", "teaxms": "师乙", "jxcdmc": "楼102", "xq": 1, "ps": 3, "pe": 4, "zc": "(单)1-8周(双)9-16周" },
+    { "kcmc": "课程C", "teaxms": "师丙", "jxcdmc": "楼103", "xq": 2, "ps": 1, "pe": 2, "zc": "单1-8周(双) 9-16周" },
+    { "kcmc": "课程D", "teaxms": "师丁", "jxcdmc": "楼104", "xq": 2, "ps": 3, "pe": 4, "zc": "(单)1-8周,9-16周" },
+    { "kcmc": "课程E", "teaxms": "师戊", "jxcdmc": "楼105", "xq": 3, "ps": 1, "pe": 2, "zc": "1-5,9-15(单周)" },
+    { "kcmc": "课程F", "teaxms": "师己", "jxcdmc": "楼106", "xq": 3, "ps": 3, "pe": 4, "zc": "1-4周(共4周),6-8周" },
+    { "kcmc": "课程G", "teaxms": "师庚", "jxcdmc": "楼107", "xq": 4, "ps": 1, "pe": 2, "zc": "第1-第4周(1-2)(3组)" },
+    { "kcmc": "课程H", "teaxms": "师辛", "jxcdmc": "楼108", "xq": 4, "ps": 3, "pe": 4, "zc": "1-32周" },
+    { "kcmc": "", "teaxms": "师壬", "jxcdmc": "楼109", "xq": 5, "ps": 1, "pe": 2, "zc": "1-4" },
+    { "kcmc": "越界星期课", "teaxms": "师癸", "jxcdmc": "楼110", "xq": 8, "ps": 1, "pe": 2, "zc": "1-4" },
+    { "kcmc": "倒挂节次课", "teaxms": "师子", "jxcdmc": "楼111", "xq": 5, "ps": 4, "pe": 2, "zc": "1-4" },
+    { "kcmc": "全超周次课", "teaxms": "师丑", "jxcdmc": "楼112", "xq": 5, "ps": 3, "pe": 4, "zc": "31-35" },
+    { "kcmc": "坏周次课", "teaxms": "师寅", "jxcdmc": "楼113", "xq": 5, "ps": 5, "pe": 6, "zc": "待定" }
+  ]
+}

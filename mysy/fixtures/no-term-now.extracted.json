@@ -1,0 +1,39 @@
+{
+  "now": "2026-10-14",
+  "term": {
+    "code": null,
+    "name": null
+  },
+  "thBlocks": [
+    { "rowspan": 4, "text": "08:00-11:30" },
+    { "rowspan": 4, "text": "14:00-17:30" }
+  ],
+  "cols": 8,
+  "remarks": "",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "th": true, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "th": true, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "th": true, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "th": true, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "th": true, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "th": true, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第9-10节", "parts": [] },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "N1_2_0",
+            "html": "形势与政策<br/><font title=\"老师\">吴老师</font><br/><font title=\"周次(节次)\">1-8(周)[09-10节]</font><br/><font title=\"教室\">明德楼102</font>"
+          }
+        ]
+      }
+    ]
+  ]
+}

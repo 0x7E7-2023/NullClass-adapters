@@ -1,0 +1,54 @@
+{
+  "semester": {
+    "yearTerm": "2026-2027-1",
+    "firstWeekDate": "09/09",
+    "weekList": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+    "failedWeeks": [],
+    "timeSlotsFailed": false
+  },
+  "timeSlots": [
+    { "sessionNum": 1, "startTime": "08:20", "endTime": "09:05" },
+    { "sessionNum": 2, "startTime": "09:15", "endTime": "10:00" },
+    { "sessionNum": 3, "startTime": "10:20", "endTime": "11:05" },
+    { "sessionNum": 4, "startTime": "11:15", "endTime": "12:00" },
+    { "sessionNum": 5, "startTime": "14:00", "endTime": "14:45" },
+    { "sessionNum": 6, "startTime": "14:55", "endTime": "15:40" },
+    { "sessionNum": 7, "startTime": "16:00", "endTime": "16:45" },
+    { "sessionNum": 8, "startTime": "16:55", "endTime": "17:40" },
+    { "sessionNum": 9, "startTime": "19:00", "endTime": "19:45" },
+    { "sessionNum": 10, "startTime": "19:55", "endTime": "20:40" }
+  ],
+  "events": [
+    {
+      "eventName": "高等数学",
+      "memberName": "张老师",
+      "address": "一教101",
+      "weekDay": 1,
+      "sessionStart": 1,
+      "sessionLast": 2,
+      "sessionList": [1, 2],
+      "weekList": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16]
+    },
+    {
+      "eventName": "大学英语",
+      "memberName": "李老师",
+      "address": "二教202",
+      "weekDay": 3,
+      "sessionStart": 3,
+      "sessionLast": 2,
+      "sessionList": [3, 4],
+      "weekList": [1, 3, 5, 7]
+    },
+    {
+      "eventName": "体育",
+      "memberName": "王老师",
+      "address": "田径场",
+      "weekDay": 4,
+      "sessionStart": 5,
+      "sessionLast": 2,
+      "sessionList": [],
+      "weekList": [2, 4, 6, 8, 9, 10]
+    }
+  ],
+  "now": "2026-09-10"
+}

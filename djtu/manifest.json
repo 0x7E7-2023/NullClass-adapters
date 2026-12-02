@@ -1,0 +1,62 @@
+{
+  "specVersion": 1,
+  "key": "djtu",
+  "name": "大连交通大学",
+  "initial": "D",
+  "version": "1.0.0",
+  "author": "上游 LoreHan64（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "http://jw.djtu.edu.cn/academic/common/security/affairLogin.jsp",
+  "scheduleUrlHint": "http://jw.djtu.edu.cn/academic/student/currcourse/currcourse.jsdo",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本 · 沙河口校区页面作息 + 2026 秋（termid=2）+ 周课表倒推开学日 2026-09-07 + 连堂合并与多教师/同课不同周合并 + 缺教师与「待定」地点留空汇总",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：旅顺口校区 · 春季学期（termid=1 → 2026-2027学年第2学期）+ 旅顺口 11 节兜底节次时间 + 周课表第 3 周倒推开学日 2027-02-22",
+      "extracted": "fixtures/lushunkou.extracted.json",
+      "expected": "fixtures/lushunkou.expected.json"
+    },
+    {
+      "name": "合成用例：未选校区与作息回落 + H3 补节 · campusChoice 为空默认沙河口 + 页面节次表不连续回落沙河口 11 节表 + 周课表缺失按锚点推算 2026-08-31/20 周 + 第 12 节用内置表、第 13-14 节顺推、第 15 节越过 23:59 不补",
+      "extracted": "fixtures/fallback-h3.extracted.json",
+      "expected": "fixtures/fallback-h3.expected.json"
+    },
+    {
+      "name": "合成用例：大节名映射与未排课教学环节 · 「上午」「第1大节」「晚上」按大节表映射到小节 + 认不出的大节名跳过计数 + 4 门无时间教学环节不导入并截短点名提醒",
+      "extracted": "fixtures/big-sections.extracted.json",
+      "expected": "fixtures/big-sections.expected.json"
+    },
+    {
+      "name": "合成用例：周次单双全写法 · 涵盖「5-15(单)周」「(单)1-8周,(双)9-16周」「(单)1-8周(双) 9-16周」「(单)1-8周，(双)9-16周」「(单)1-8周(双)9-16周」「单1-8周(双)9-16周」「单1-8周(双) 9-16周」「1-8周(单) 9-16周(双)」「1-8(单) 9-16(双)」「(单)第1-8周」「1-8周(单)9-16周(双)」「(单)1-8周,9-16周」「1-4周(共8周)」「第17-18节,1-16周」「第３-４节,５-８周」「1-16周(3学分)」「1-8周(1)」「1-6周(单双周)」",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：周课表非法日期与总周数抬高 · 拒绝「2026-02-30」非法日期并回落锚点 2026-08-31 + 课表最晚到第 24 周将总周数从 18 抬高到 24 + 第 32 周超界丢弃",
+      "extracted": "fixtures/date-invalid.extracted.json",
+      "expected": "fixtures/date-invalid.expected.json"
+    },
+    {
+      "name": "合成用例：无学年学期推算与过期日期拒绝 · 缺年号/学期号按 today（2026-10-15）推算为 2026-2027学年第1学期 + 过期周课表日期「2023-09-04」不通过学期合理性检查回落 2026-08-31",
+      "extracted": "fixtures/no-term.extracted.json",
+      "expected": "fixtures/no-term.expected.json"
+    },
+    {
+      "name": "合成用例：长课名与占位词限长 · 超 20 字课名/周次原文/备注/教学环节统一截到 20 字 + 「未知教师」「暂无教室」「无」置空 + 星期/节次非法跳过，每条提醒 ≤200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒满 20 条溢出 · 触发 21 条核对提示，保留前 19 条，第 20 条准确替换为「另有 2 条核对提示没有显示…」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

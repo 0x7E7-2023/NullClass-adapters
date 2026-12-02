@@ -1,0 +1,132 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "课表按默认的节次时间导入，学校如有调整，请在「学期管理」里核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 18,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "10:00", "end": "10:45" },
+        { "periodIndex": 2, "start": "10:55", "end": "11:40" },
+        { "periodIndex": 3, "start": "12:20", "end": "13:05" },
+        { "periodIndex": 4, "start": "13:15", "end": "14:00" },
+        { "periodIndex": 5, "start": "16:00", "end": "16:45" },
+        { "periodIndex": 6, "start": "16:55", "end": "17:40" },
+        { "periodIndex": 7, "start": "18:10", "end": "18:55" },
+        { "periodIndex": 8, "start": "19:05", "end": "19:50" },
+        { "periodIndex": 9, "start": "21:00", "end": "21:45" },
+        { "periodIndex": 10, "start": "21:55", "end": "22:40" }
+      ],
+      "courses": [
+        {
+          "name": "课程甲",
+          "teacher": "师一",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "楼101" },
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "楼101" }
+          ]
+        },
+        {
+          "name": "课程乙",
+          "teacher": "师二",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "楼102" },
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "楼102" }
+          ]
+        },
+        {
+          "name": "课程丙",
+          "teacher": "师三",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "楼103" },
+            { "dayOfWeek": 3, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "楼103" }
+          ]
+        },
+        {
+          "name": "课程丁",
+          "teacher": "师四",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "楼104" },
+            { "dayOfWeek": 4, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "楼104" }
+          ]
+        },
+        {
+          "name": "课程戊",
+          "teacher": "师五",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "楼105" },
+            { "dayOfWeek": 5, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "楼105" }
+          ]
+        },
+        {
+          "name": "课程己",
+          "teacher": "师六",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 6, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "楼106" }
+          ]
+        },
+        {
+          "name": "课程庚",
+          "teacher": "师七",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 7, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 9, "weekType": "ODD", "location": "楼107" },
+            { "dayOfWeek": 7, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "ALL", "location": "楼107" }
+          ]
+        },
+        {
+          "name": "课程辛",
+          "teacher": "师八",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": "楼201" }
+          ]
+        },
+        {
+          "name": "课程壬",
+          "teacher": "师九",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 8, "weekType": "ALL", "location": "楼202" },
+            { "dayOfWeek": 2, "startPeriod": 3, "endPeriod": 4, "startWeek": 10, "endWeek": 16, "weekType": "ALL", "location": "楼202" }
+          ]
+        },
+        {
+          "name": "课程癸",
+          "teacher": "师十",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 3, "endPeriod": 4, "startWeek": 3, "endWeek": 3, "weekType": "ALL", "location": "楼203" }
+          ]
+        },
+        {
+          "name": "课程子",
+          "teacher": "师十一",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 18, "weekType": "ALL", "location": "楼204" }
+          ]
+        },
+        {
+          "name": "课程丑",
+          "teacher": "师十二",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 5, "weekType": "ODD", "location": "楼205" }
+          ]
+        }
+      ]
+    }
+  ]
+}

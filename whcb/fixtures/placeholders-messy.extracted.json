@@ -1,0 +1,62 @@
+{
+  "today": "2026-11-03",
+  "termName": "",
+  "items": [
+    {
+      "rawName": "",
+      "teacher": "张三",
+      "rawRoom": "1-16周,教1-101",
+      "day": "1",
+      "beginUnit": "1",
+      "endUnit": "2"
+    },
+    {
+      "rawName": "缺周次课",
+      "teacher": "李四",
+      "rawRoom": "3-204",
+      "day": "1",
+      "beginUnit": "3",
+      "endUnit": "4"
+    },
+    {
+      "rawName": "超周丢弃课",
+      "teacher": "王五",
+      "rawRoom": "31-34周,教1-102",
+      "day": "2",
+      "beginUnit": "1",
+      "endUnit": "2"
+    },
+    {
+      "rawName": "非法星期课",
+      "teacher": "赵六",
+      "rawRoom": "1-16周,教1-103",
+      "day": "9",
+      "beginUnit": "1",
+      "endUnit": "2"
+    },
+    {
+      "rawName": "超节次课",
+      "teacher": "孙七",
+      "rawRoom": "1-16周,教1-104",
+      "day": "3",
+      "beginUnit": "21",
+      "endUnit": "22"
+    },
+    {
+      "rawName": "大学物理",
+      "teacher": "未知教师",
+      "rawRoom": "1-16周,待定",
+      "day": "1",
+      "beginUnit": "1",
+      "endUnit": "2"
+    },
+    {
+      "rawName": "大学化学",
+      "teacher": "暂无",
+      "rawRoom": "1-16周,未指定",
+      "day": "2",
+      "beginUnit": "3",
+      "endUnit": "4"
+    }
+  ]
+}

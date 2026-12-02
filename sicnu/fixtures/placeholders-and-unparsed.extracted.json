@@ -1,0 +1,67 @@
+{
+  "term": {
+    "id": "201",
+    "label": "2026-2027学年第一学期",
+    "pickedBy": "selected"
+  },
+  "semesters": [
+    { "id": "201", "label": "2026-2027学年第一学期", "selected": true }
+  ],
+  "semesterMeta": {
+    "startDate": "2026-09-07",
+    "endDate": "2027-01-17",
+    "weekStartOnSunday": false
+  },
+  "lessons": [
+    {
+      "courseName": "高等数学A",
+      "teacher": "未知教师",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1~16周 星期一 1~2节 <待定>"
+        }
+      }
+    },
+    {
+      "courseName": "大学物理A",
+      "teacher": "张三, 暂无老师",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1~16周 星期二 3~4节 暂无教室"
+        }
+      }
+    },
+    {
+      "courseName": "大学体育",
+      "teacher": null,
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1~16周 星期三 5~6节 待定地点;\n待教务处通知时间地点"
+        }
+      }
+    },
+    {
+      "courseName": "形势与政策II",
+      "teacher": "未指定",
+      "scheduleText": null
+    },
+    {
+      "courseName": null,
+      "teacher": "李四",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1~8周 星期四 1~2节 101"
+        }
+      }
+    },
+    {
+      "courseName": "孤立标记课",
+      "teacher": "王五",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "单周 星期五 1~2节 102"
+        }
+      }
+    }
+  ]
+}

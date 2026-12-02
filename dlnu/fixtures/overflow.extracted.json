@@ -1,0 +1,74 @@
+{
+  "term": {
+    "id": "2026-2027-1",
+    "name": "2026-2027学年第一学期",
+    "source": "first",
+    "count": 2
+  },
+  "campus": {
+    "id": "02",
+    "name": "金石滩校区",
+    "source": "default",
+    "count": 2
+  },
+  "today": "2026-10-14",
+  "firstWeekDates": [
+    "2026-02-30"
+  ],
+  "teachingWeeks": null,
+  "rows": [
+    {
+      "courseName": "加长夜课",
+      "teacherName": "甲老师",
+      "location": "L101",
+      "classWeekDetails": "1-25周",
+      "weekNoteDetail": "113,114,115",
+      "startTime": "08:00",
+      "endTime": "09:00"
+    },
+    {
+      "courseName": "错时课程",
+      "teacherName": "乙老师",
+      "location": "L102",
+      "classWeekDetails": "1-8周(1)",
+      "classTime": "20102",
+      "startTime": "08:00",
+      "endTime": "09:40"
+    },
+    {
+      "courseName": "",
+      "teacherName": "丙老师",
+      "location": "L103",
+      "classWeekDetails": "1-4周",
+      "classTime": "30102"
+    },
+    {
+      "courseName": "缺节课程",
+      "teacherName": "丁老师",
+      "location": "L104",
+      "classWeekDetails": "1-4周",
+      "classTime": ""
+    },
+    {
+      "courseName": "孤标课程",
+      "teacherName": "戊老师",
+      "location": "L105",
+      "classWeekDetails": "单",
+      "classTime": "40102"
+    },
+    {
+      "courseName": "缺师缺地课",
+      "teacherName": "未知",
+      "location": "待定",
+      "classWeekDetails": "25-32周(实验)",
+      "classTime": "50102"
+    },
+    {
+      "courseName": "逆序双标",
+      "teacherName": "己老师",
+      "location": "L106",
+      "classWeekDetails": "8-2周(单双周)",
+      "classTime": "60102"
+    }
+  ]
+}

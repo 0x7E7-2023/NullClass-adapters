@@ -1,0 +1,210 @@
+{
+  "now": "2026-09-16",
+  "semesterName": null,
+  "headers": ["周一", "周二", "周三", "周四", "周五", "周六", "周日", "自定"],
+  "totalTddivCount": 12,
+  "rows": [
+    {
+      "sectionLabel": "第1节",
+      "cells": [
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "缺师缺地课"],
+                ["校区", "暂无"],
+                ["教室", "无"],
+                ["起始周", "1-30,32(1)(实验)"],
+                ["单双周", "全部"],
+                ["教师", "待定"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            { "hasTable": false, "badRowCount": 0, "pairs": [] },
+            {
+              "hasTable": true,
+              "badRowCount": 1,
+              "pairs": [
+                ["课程", "残缺课"],
+                ["校区", "旗山"],
+                ["教室", "101"],
+                ["起始周", "1-8"],
+                ["单双周", "全部"],
+                ["教师", "张老师"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "重复课"],
+                ["课程", "重复课二"],
+                ["校区", "旗山"],
+                ["教室", "102"],
+                ["起始周", "1-8"],
+                ["单双周", "全部"],
+                ["教师", "张老师"]
+              ]
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "缺键课"],
+                ["校区", "旗山"],
+                ["教室", "103"],
+                ["起始周", "1-8"],
+                ["单双周", "全部"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", ""],
+                ["校区", "旗山"],
+                ["教室", "104"],
+                ["起始周", "1-8"],
+                ["单双周", "全部"],
+                ["教师", "张老师"]
+              ]
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "错单双课"],
+                ["校区", "旗山"],
+                ["教室", "105"],
+                ["起始周", "1-8"],
+                ["单双周", "隔周"],
+                ["教师", "张老师"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "无周次课"],
+                ["校区", "旗山"],
+                ["教室", "106"],
+                ["起始周", "3-204"],
+                ["单双周", "全部"],
+                ["教师", "张老师"]
+              ]
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "空交集课"],
+                ["校区", "旗山"],
+                ["教室", "107"],
+                ["起始周", "2,4"],
+                ["单双周", "单"],
+                ["教师", "张老师"]
+              ]
+            }
+          ]
+        },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "非课表文字", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "自定讲座"],
+                ["校区", "旗山"],
+                ["教室", "报告厅"],
+                ["起始周", "1-8"],
+                ["单双周", "全部"],
+                ["教师", "陈老师"]
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    { "sectionLabel": "第2节", "cells": [{ "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }] },
+    { "sectionLabel": "第3节", "cells": [{ "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }] },
+    { "sectionLabel": "第4节", "cells": [{ "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }] },
+    { "sectionLabel": "第5节", "cells": [{ "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }] },
+    { "sectionLabel": "第6节", "cells": [{ "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }] },
+    { "sectionLabel": "第7节", "cells": [{ "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }] },
+    { "sectionLabel": "第8节", "cells": [{ "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }] },
+    { "sectionLabel": "第9节", "cells": [{ "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }] },
+    { "sectionLabel": "第10节", "cells": [{ "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }] },
+    { "sectionLabel": "第11节", "cells": [{ "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }] },
+    { "sectionLabel": "第12节", "cells": [{ "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }] },
+    {
+      "sectionLabel": "第13节",
+      "cells": [
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        {
+          "isDisplayNone": false,
+          "rowspan": 3,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "晚间实验"],
+                ["校区", "旗山"],
+                ["教室", "实验楼102"],
+                ["起始周", "1-16"],
+                ["单双周", "全部"],
+                ["教师", "王老师"]
+              ]
+            }
+          ]
+        },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }
+      ]
+    },
+    { "sectionLabel": "第14节", "cells": [{ "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": true, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }] },
+    { "sectionLabel": "第15节", "cells": [{ "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": true, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }, { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }] }
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "now": "2026-09-10",
+  "term": {
+    "xn": "2026",
+    "xq": "1",
+    "name": "2026-2027学年第一学期",
+    "source": "page"
+  },
+  "cells": [
+    {
+      "rowSectionStart": 1,
+      "rowSpan": 4,
+      "dayByRect": 3,
+      "colIndex": 3,
+      "lines": [
+        "大学计算机基础",
+        "周三第1,2,4节{第1-8周}",
+        "陈老师"
+      ]
+    },
+    {
+      "rowSectionStart": 5,
+      "rowSpan": 2,
+      "dayByRect": 4,
+      "colIndex": 0,
+      "lines": [
+        "专业导论",
+        "第5,6节{第1-12周}",
+        "刘老师",
+        "博学楼201"
+      ]
+    },
+    {
+      "rowSectionStart": 8,
+      "rowSpan": 2,
+      "dayByRect": 0,
+      "colIndex": 5,
+      "lines": [
+        "创新创业基础",
+        "第8,9节{第3-10周}",
+        "周老师",
+        "拓荒楼302"
+      ]
+    }
+  ]
+}

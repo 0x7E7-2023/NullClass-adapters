@@ -1,0 +1,53 @@
+{
+  "semester": {
+    "code": "2026-2027-1",
+    "ksrq": "2026-08-31",
+    "source": "current"
+  },
+  "items": [
+    {
+      "weekCode": "2",
+      "courses": [
+        {
+          "courseName": "高等数学",
+          "teacherName": "张老师",
+          "classroomName": "博学楼 A101",
+          "time": "1,2",
+          "weeks": "1-16"
+        },
+        {
+          "courseName": "大学英语",
+          "teacherName": "李老师",
+          "classroomName": "知行楼 B202",
+          "time": "3-4",
+          "weeks": "2-16 双"
+        }
+      ]
+    },
+    {
+      "weekCode": "7",
+      "courses": [
+        {
+          "courseName": "形势与政策",
+          "teacherName": "赵老师",
+          "classroomName": "报告厅",
+          "time": "9,10",
+          "weeks": "9;11-12"
+        }
+      ]
+    },
+    {
+      "weekCode": "1",
+      "courses": [
+        {
+          "courseName": "体育与健康",
+          "teacherName": "王老师",
+          "classroomName": "田径场",
+          "time": "5,6",
+          "weeks": "3-17 单"
+        }
+      ]
+    }
+  ],
+  "now": "2026-09-01"
+}

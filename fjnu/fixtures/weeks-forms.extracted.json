@@ -1,0 +1,166 @@
+{
+  "now": "2027-03-08",
+  "semesterName": "2026-2027学年第二学期",
+  "headers": ["周一", "周二", "周三", "周四", "周五", "周六", "周日", "自定"],
+  "totalTddivCount": 8,
+  "rows": [
+    {
+      "sectionLabel": "第1节",
+      "cells": [
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "区间与单周课"],
+                ["校区", "旗山"],
+                ["教室", "知明101"],
+                ["起始周", "1、3、5/7/9~15周"],
+                ["单双周", "单周"],
+                ["教师", "老师甲"]
+              ]
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "混合单双前缀课"],
+                ["校区", "旗山"],
+                ["教室", "知明102"],
+                ["起始周", "(单)1-8周,(双)9-16周"],
+                ["单双周", "全部"],
+                ["教师", "老师乙"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "末尾全局单周课"],
+                ["校区", "旗山"],
+                ["教室", "知明103"],
+                ["起始周", "1-9,11-16(单周)"],
+                ["单双周", "全部"],
+                ["教师", "老师丙"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "共N周双周课"],
+                ["校区", "仓山"],
+                ["教室", "立诚201"],
+                ["起始周", "1-10周(共10周),12-16周"],
+                ["单双周", "双"],
+                ["教师", "老师丁"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "超周丢弃课"],
+                ["校区", "旗山"],
+                ["教室", "知明104"],
+                ["起始周", "1-4,31-33"],
+                ["单双周", "全部"],
+                ["教师", "老师戊"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "交集为空跳过课"],
+                ["校区", "旗山"],
+                ["教室", "知明105"],
+                ["起始周", "2,4,6,8"],
+                ["单双周", "单"],
+                ["教师", "老师己"]
+              ]
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "异常单双周课"],
+                ["校区", "旗山"],
+                ["教室", "知明106"],
+                ["起始周", "1-8"],
+                ["单双周", "隔周"],
+                ["教师", "老师庚"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "裸单双粘合课"],
+                ["校区", "旗山"],
+                ["教室", "知明107"],
+                ["起始周", "单1-8周(双) 9-16周"],
+                ["单双周", "全部"],
+                ["教师", "老师辛"]
+              ]
+            }
+          ]
+        },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }
+      ]
+    },
+    {
+      "sectionLabel": "第2节",
+      "cells": [
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }
+      ]
+    }
+  ]
+}

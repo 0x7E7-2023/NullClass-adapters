@@ -1,0 +1,78 @@
+{
+  "semester": {
+    "code": "2026-2027-1",
+    "ksrq": null,
+    "source": "api"
+  },
+  "queryWeeks": [],
+  "over30QueryWeeks": false,
+  "failedWeeks": [2],
+  "slots": [
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 2,
+      "courses": [
+        { "courseName": "课程01", "teacherName": "张老师", "classroomName": "A101", "weeks": "待核对周A" },
+        { "courseName": "课程02", "teacherName": "张老师", "classroomName": "A101", "weeks": "待核对周B" },
+        { "courseName": "课程03", "teacherName": "张老师", "classroomName": "A101", "weeks": "待核对周C" },
+        { "courseName": "课程04", "teacherName": "张老师", "classroomName": "A101", "weeks": "待核对周D" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "3_4",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 2,
+      "courses": [
+        { "courseName": "课程05", "teacherName": "张老师", "classroomName": "A102", "weeks": "待核对周E" },
+        { "courseName": "课程06", "teacherName": "张老师", "classroomName": "A102", "weeks": "待核对周F" },
+        { "courseName": "课程07", "teacherName": "张老师", "classroomName": "A102", "weeks": "待核对周G" },
+        { "courseName": "课程08", "teacherName": "张老师", "classroomName": "A102", "weeks": "待核对周H" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "5_6",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 3,
+      "courses": [
+        { "courseName": "课程09", "teacherName": "张老师", "classroomName": "A103", "weeks": "待核对周I" },
+        { "courseName": "课程10", "teacherName": "张老师", "classroomName": "A103", "weeks": "待核对周J" },
+        { "courseName": "课程11", "teacherName": "张老师", "classroomName": "A103", "weeks": "待核对周K" },
+        { "courseName": "课程12", "teacherName": "张老师", "classroomName": "A103", "weeks": "待核对周L" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "7_8",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 4,
+      "courses": [
+        { "courseName": "课程13", "teacherName": "张老师", "classroomName": "A104", "weeks": "待核对周M" },
+        { "courseName": "课程14", "teacherName": "张老师", "classroomName": "A104", "weeks": "待核对周N" },
+        { "courseName": "课程15", "teacherName": "张老师", "classroomName": "A104", "weeks": "待核对周O" },
+        { "courseName": "课程16", "teacherName": "张老师", "classroomName": "A104", "weeks": "待核对周P" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "9_10",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 5,
+      "courses": [
+        { "courseName": "课程17", "teacherName": "张老师", "classroomName": "A105", "weeks": "待核对周Q" },
+        { "courseName": "课程18", "teacherName": "张老师", "classroomName": "A105", "weeks": "待核对周R" },
+        { "courseName": "课程19", "teacherName": "张老师", "classroomName": "A105", "weeks": "待核对周S" },
+        { "courseName": "课程20", "teacherName": "张老师", "classroomName": "A105", "weeks": "待核对周T" }
+      ]
+    }
+  ],
+  "now": "2026-09-09"
+}

@@ -1,0 +1,64 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "只导入了教务系统里当前的学期（2026-2027学年第1学期）；要导入别的学期，请先在教务系统里切换到那个学期，再点「提取课表」",
+    "未选择校区，节次时间暂按沙河口校区导入，如你是旅顺口校区请在学期管理里调整",
+    "教务系统没有给出可用的开学日期，第 1 周按「第一学期 = 9 月 1 日所在周的周一」推算为 2026-08-31，请在学期管理里核对成学校实际开学日",
+    "没有读到教务系统的学期周次列表，已按 20 周导入（课表里最晚排到第 10 周），如与实际不符可在学期管理里改",
+    "个人课表页面里的节次时间不完整或有重叠，未能直接采用，请在学期管理里核对",
+    "没有从个人课表页面读到节次时间，已按沙河口校区常用的 11 节节次时间导入，请在学期管理里核对",
+    "课表用到了第 12-14 节，现有节次时间表没有覆盖，已补上：第 12 节用空课常用节次时间，第 13-14 节按上一节下课后课间 5 分钟、每节 45 分钟顺推，请在学期管理里核对",
+    "课表用到了第 15 节及以后，顺推的时间会越过当天 23:59，这些节次没有补上时间（课程已导入），请在学期管理里补上"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第1学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:45" },
+        { "periodIndex": 2, "start": "08:50", "end": "09:35" },
+        { "periodIndex": 3, "start": "10:00", "end": "10:45" },
+        { "periodIndex": 4, "start": "10:50", "end": "11:35" },
+        { "periodIndex": 5, "start": "13:30", "end": "14:15" },
+        { "periodIndex": 6, "start": "14:20", "end": "15:05" },
+        { "periodIndex": 7, "start": "15:25", "end": "16:10" },
+        { "periodIndex": 8, "start": "16:15", "end": "17:00" },
+        { "periodIndex": 9, "start": "18:00", "end": "18:45" },
+        { "periodIndex": 10, "start": "18:46", "end": "19:30" },
+        { "periodIndex": 11, "start": "19:35", "end": "20:20" },
+        { "periodIndex": 12, "start": "21:15", "end": "22:00" },
+        { "periodIndex": 13, "start": "22:05", "end": "22:50" },
+        { "periodIndex": 14, "start": "22:55", "end": "23:40" }
+      ],
+      "courses": [
+        {
+          "name": "创新创业讲座",
+          "teacher": "刘老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 12, "endPeriod": 12, "startWeek": 1, "endWeek": 8, "weekType": "ALL", "location": "学术报告厅" }
+          ]
+        },
+        {
+          "name": "夜校选修",
+          "teacher": "孙老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 13, "endPeriod": 14, "startWeek": 1, "endWeek": 10, "weekType": "ALL", "location": "主楼501" }
+          ]
+        },
+        {
+          "name": "深夜自习辅导",
+          "teacher": "马老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 7, "startPeriod": 15, "endPeriod": 15, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "图书馆" }
+          ]
+        }
+      ]
+    }
+  ]
+}

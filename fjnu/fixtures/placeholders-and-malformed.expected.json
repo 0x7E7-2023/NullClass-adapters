@@ -1,0 +1,105 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "学校课表页面未提供教学周历，开学日期已按学期推算为 2026-09-07，请在「学期管理」里核对",
+    "教务页面没有给出学期总周数，已按 20 周计，请在「学期管理」里核对",
+    "有 2 处课程内容不在标准课表星期格子里，未能导入，请回教务页面核对",
+    "有 1 个课表格子里的文字无法识别为课程，已跳过，请核对导入结果",
+    "有 1 处课程详情缺少表格结构，已跳过，请回教务页面核对",
+    "有 1 处课程详情行列不完整，已跳过，请回教务页面核对",
+    "有 1 处课程详情出现重复项目，已跳过，请回教务页面核对",
+    "有 1 处课程详情缺少必要信息，已跳过，请回教务页面核对",
+    "有 1 处上课安排没认出课程名称，已跳过，请回教务页面核对",
+    "有 2 门课没给上课教师（例如 软件工程、编译原理）：已照常导入，教师暂时空着，可在「编辑课程」里补上",
+    "有 1 门课没给上课地点（例如 分布式系统）：已照常导入，上课地点暂时空着，可在「编辑课程」里补上"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:20", "end": "09:05" },
+        { "periodIndex": 2, "start": "09:15", "end": "10:00" },
+        { "periodIndex": 3, "start": "10:20", "end": "11:05" },
+        { "periodIndex": 4, "start": "11:15", "end": "12:00" },
+        { "periodIndex": 5, "start": "14:00", "end": "14:45" },
+        { "periodIndex": 6, "start": "14:55", "end": "15:40" },
+        { "periodIndex": 7, "start": "15:50", "end": "16:35" },
+        { "periodIndex": 8, "start": "16:45", "end": "17:30" },
+        { "periodIndex": 9, "start": "18:30", "end": "19:15" },
+        { "periodIndex": 10, "start": "19:25", "end": "20:10" },
+        { "periodIndex": 11, "start": "20:20", "end": "21:05" },
+        { "periodIndex": 12, "start": "21:15", "end": "22:00" }
+      ],
+      "courses": [
+        {
+          "name": "软件工程",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "旗山"
+            }
+          ]
+        },
+        {
+          "name": "编译原理",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "知明1-101"
+            }
+          ]
+        },
+        {
+          "name": "分布式系统",
+          "teacher": "陈老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "数字教室课",
+          "teacher": "李老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "旗山 3-204"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,77 @@
+{
+  "now": "2026-10-14",
+  "term": null,
+  "cells": [
+    {
+      "rowSectionStart": 0,
+      "rowSpan": 1,
+      "dayByRect": 0,
+      "colIndex": 0,
+      "lines": [
+        "上午",
+        "",
+        "第1节",
+        "",
+        "星期一"
+      ]
+    },
+    {
+      "rowSectionStart": 1,
+      "rowSpan": 2,
+      "dayByRect": 1,
+      "colIndex": 1,
+      "lines": [
+        "森林生态学",
+        "周一第1,2节{第1-12周}",
+        "未知教师",
+        "1-101",
+        "期中随堂测验"
+      ]
+    },
+    {
+      "rowSectionStart": 3,
+      "rowSpan": 2,
+      "dayByRect": 2,
+      "colIndex": 2,
+      "lines": [
+        "林木遗传育种",
+        "周二第3,4节{第2-10周}",
+        "待定",
+        "暂无教室"
+      ]
+    },
+    {
+      "rowSectionStart": 5,
+      "rowSpan": 2,
+      "dayByRect": 3,
+      "colIndex": 3,
+      "lines": [
+        "无周次课",
+        "周三第5,6节{(实验)}",
+        "王师",
+        "3-204"
+      ]
+    },
+    {
+      "rowSectionStart": 0,
+      "rowSpan": 1,
+      "dayByRect": 4,
+      "colIndex": 4,
+      "lines": [
+        "无节次课",
+        "周四{第1-8周}",
+        "李师",
+        "教401"
+      ]
+    },
+    {
+      "rowSectionStart": 7,
+      "rowSpan": 1,
+      "dayByRect": 5,
+      "colIndex": 5,
+      "lines": [
+        "短块提示"
+      ]
+    }
+  ]
+}

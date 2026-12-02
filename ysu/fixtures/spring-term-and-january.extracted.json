@@ -1,0 +1,21 @@
+{
+  "term": "2025-2026-2",
+  "inferredTerm": "2025-2026-1",
+  "settingFailed": false,
+  "timeSlots": [],
+  "items": [
+    {
+      "courseName": "深度学习",
+      "classTimeRange": "1-24周 周一 1-2节",
+      "teachers": ["何教授"],
+      "classroomName": "信息楼 201"
+    },
+    {
+      "courseName": "模式识别",
+      "classTimeRange": "1-16周 周三 3-4节",
+      "teachers": ["吕教授"],
+      "classroomName": "信息楼 202"
+    }
+  ],
+  "now": "2026-01-20"
+}

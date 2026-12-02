@@ -1,0 +1,35 @@
+{
+  "term": {
+    "id": "201",
+    "label": "2026-2027学年第一学期",
+    "pickedBy": "selected"
+  },
+  "semesters": [
+    { "id": "201", "label": "2026-2027学年第一学期", "selected": true }
+  ],
+  "semesterMeta": {
+    "startDate": "2026-09-07",
+    "endDate": "2027-01-17",
+    "weekStartOnSunday": false
+  },
+  "lessons": [
+    {
+      "courseName": "延长实习",
+      "teacher": "黄老师",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "28~35周 星期二 3~4节 成龙 实训楼 101"
+        }
+      }
+    },
+    {
+      "courseName": "远期讲座",
+      "teacher": "周老师",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "31~33周 星期三 5~6节 成龙 报告厅"
+        }
+      }
+    }
+  ]
+}

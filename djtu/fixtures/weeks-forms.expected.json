@@ -1,0 +1,183 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "只导入了教务系统里当前的学期（2026-2027学年第1学期）；要导入别的学期，请先在教务系统里切换到那个学期，再点「提取课表」",
+    "开学日按教务系统周课表日期倒推为 2026-08-31，请在学期管理里核对",
+    "学期总周数按教务系统的周次列表导入（共 20 周），如与实际不符可在学期管理里改",
+    "已按个人课表页面的沙河口校区节次时间导入（第 1 节 08:00-08:45），请在学期管理里核对",
+    "有 1 处括号里只写了纯数字（如「(1)」「(1-2)」）：那是教学班序号不是周次，已忽略，请核对这几门课的周次",
+    "有 1 处周次里的括号备注（如「(3学分)」）不是周次，已忽略，请核对这几门课的周次",
+    "有 1 处周次里「单」「双」同时出现（如「1-16周(单双周)」），已按每周都上处理，请核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第1学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:45" },
+        { "periodIndex": 2, "start": "08:50", "end": "09:35" },
+        { "periodIndex": 3, "start": "10:00", "end": "10:45" },
+        { "periodIndex": 4, "start": "10:50", "end": "11:35" },
+        { "periodIndex": 5, "start": "13:30", "end": "14:15" },
+        { "periodIndex": 6, "start": "14:20", "end": "15:05" },
+        { "periodIndex": 7, "start": "15:25", "end": "16:10" },
+        { "periodIndex": 8, "start": "16:15", "end": "17:00" },
+        { "periodIndex": 9, "start": "18:00", "end": "18:45" },
+        { "periodIndex": 10, "start": "18:46", "end": "19:30" },
+        { "periodIndex": 11, "start": "19:35", "end": "20:20" }
+      ],
+      "courses": [
+        {
+          "name": "周次A-前置单括号",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 5, "endWeek": 15, "weekType": "ODD", "location": "A1" }
+          ]
+        },
+        {
+          "name": "周次B-全角双周",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 3, "endPeriod": 4, "startWeek": 2, "endWeek": 8, "weekType": "EVEN", "location": "A2" }
+          ]
+        },
+        {
+          "name": "周次C-逗号前后标记",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "A3" },
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "A3" }
+          ]
+        },
+        {
+          "name": "周次D-无逗号隔空格",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "A4" },
+            { "dayOfWeek": 2, "startPeriod": 3, "endPeriod": 4, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "A4" }
+          ]
+        },
+        {
+          "name": "周次E-全角逗号前后标记",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "A5" },
+            { "dayOfWeek": 3, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "A5" }
+          ]
+        },
+        {
+          "name": "周次F-无逗号紧凑连写",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "A6" },
+            { "dayOfWeek": 3, "startPeriod": 3, "endPeriod": 4, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "A6" }
+          ]
+        },
+        {
+          "name": "周次G-段首带第",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "A7" }
+          ]
+        },
+        {
+          "name": "周次H-后置连写标记",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "A8" },
+            { "dayOfWeek": 4, "startPeriod": 3, "endPeriod": 4, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "A8" }
+          ]
+        },
+        {
+          "name": "周次I-单周后接全周",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 9, "weekType": "ODD", "location": "A9" },
+            { "dayOfWeek": 5, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "ALL", "location": "A9" }
+          ]
+        },
+        {
+          "name": "周次J-共N周只剥备注",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A10" },
+            { "dayOfWeek": 5, "startPeriod": 3, "endPeriod": 4, "startWeek": 9, "endWeek": 12, "weekType": "ALL", "location": "A10" }
+          ]
+        },
+        {
+          "name": "周次K-节次前缀摘除",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 6, "startPeriod": 1, "endPeriod": 2, "startWeek": 5, "endWeek": 8, "weekType": "ALL", "location": "A11" }
+          ]
+        },
+        {
+          "name": "周次L-备注与序号与单双同写",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 6, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 6, "weekType": "ALL", "location": "A12" }
+          ]
+        },
+        {
+          "name": "周次M-单双同写与第至",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 7, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A13" }
+          ]
+        },
+        {
+          "name": "周次N-裸单加无逗号双",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 7, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "A14" },
+            { "dayOfWeek": 7, "startPeriod": 3, "endPeriod": 4, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "A14" }
+          ]
+        },
+        {
+          "name": "周次O-裸单加空格双",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 7, "startPeriod": 5, "endPeriod": 6, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "A15" },
+            { "dayOfWeek": 7, "startPeriod": 5, "endPeriod": 6, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "A15" }
+          ]
+        },
+        {
+          "name": "周次P-后置空格标记",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 7, "startPeriod": 7, "endPeriod": 8, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "A16" },
+            { "dayOfWeek": 7, "startPeriod": 7, "endPeriod": 8, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "A16" }
+          ]
+        },
+        {
+          "name": "周次Q-无周字后置空格标记",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 7, "startPeriod": 9, "endPeriod": 10, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "A17" },
+            { "dayOfWeek": 7, "startPeriod": 9, "endPeriod": 10, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "A17" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,57 @@
+{
+  "specVersion": 1,
+  "key": "fafu",
+  "name": "福建农林大学",
+  "initial": "F",
+  "version": "1.0.0",
+  "author": "上游 Haooz（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "http://jwgl.fafu.edu.cn/",
+  "scheduleUrlHint": "http://jwgl.fafu.edu.cn/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：basic · 12 节固定表、{第1-16周|单周} 与单双周、rowSectionStart+rowSpan 节次兜底、dayByRect 匹配",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：three-line-and-noncontig · 缺地点 3 行块转 null 并提醒、第1,2,4节拆段、dayByRect 与 colIndex 回落",
+      "extracted": "fixtures/three-line-and-noncontig.extracted.json",
+      "expected": "fixtures/three-line-and-noncontig.expected.json"
+    },
+    {
+      "name": "合成用例：weeks-forms · 2节/周、全套单双前后缀粘合、全角空格、共 N 周剥离、混节次、序号备注、逆序与超 30 周",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：h3-extend · 超出 12 节按 H3 顺推至第 13-15 节并截停越过 23:59 的第 16 节",
+      "extracted": "fixtures/h3-extend.extracted.json",
+      "expected": "fixtures/h3-extend.expected.json"
+    },
+    {
+      "name": "合成用例：placeholders-messy · 纯表头块过滤、缺周次丢弃、占位词转 null、数字教室保留、无节次无 rowSectionStart 跳过及按 now 推算开学日",
+      "extracted": "fixtures/placeholders-messy.extracted.json",
+      "expected": "fixtures/placeholders-messy.expected.json"
+    },
+    {
+      "name": "合成用例：long-warnings · 长课名、长备注、长附加行、长异常块与长学期名全部经 shortName 截到 20 字且每条提醒不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：overflow · 触发 21 条提醒，前 19 条正常展示、第 20 条替换为「另有 2 条核对提示超出上限未显示，请以教务系统为准核对」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    },
+    {
+      "name": "合成用例：dedupe-and-spring · 同课合并节次与周次、不同教师分开、第 2 学期 2 月 20 日锚点推算及 22 周抬高",
+      "extracted": "fixtures/dedupe-and-spring.extracted.json",
+      "expected": "fixtures/dedupe-and-spring.expected.json"
+    }
+  ]
+}

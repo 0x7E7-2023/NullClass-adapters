@@ -1,0 +1,104 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027学年第一学期"
+  },
+  "thBlocks": [
+    { "rowspan": 5, "text": "08:00-12:20" },
+    { "rowspan": 5, "text": "14:00-18:20" },
+    { "rowspan": 3, "text": "19:00-21:25" }
+  ],
+  "cols": 8,
+  "remarks": "未排课实验请自行联系导师",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "th": true, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "th": true, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "th": true, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "th": true, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "th": true, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "th": true, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "P1_1_0",
+            "html": "测试课A<br/><font title=\"老师\">待定</font><br/><font title=\"周次(节次)\">1-8(周),(1)[01-02节]</font><br/><font title=\"教室\">暂无教室</font>"
+          },
+          {
+            "id": "P1_1_1",
+            "html": "<font title=\"老师\">甲</font><br/><font title=\"周次(节次)\">1-8(周)[01-02节]</font>"
+          }
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "P1_2_0",
+            "html": "测试课B<br/><font title=\"教师\">未知教师</font><br/><font title=\"周次(节次)\">1-8(周),(实验)[03-04节]</font><br/><font title=\"地点\">未知地点</font>"
+          },
+          {
+            "id": "P1_2_1",
+            "html": "缺周次课<br/><font title=\"老师\">乙</font><br/><font title=\"教室\">101</font>"
+          }
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "P1_3_0",
+            "html": "测试课C<br/><font title=\"老师\">待定</font><font title=\"教师\">周老师</font><br/><font title=\"周次(节次)\">1-8(周)[03-04节]</font><br/><font title=\"教室\">未指定</font><font title=\"地点\">行知楼105</font>"
+          },
+          {
+            "id": "P1_3_1",
+            "html": "缺节次课<br/><font title=\"老师\">丙</font><br/><font title=\"周次(节次)\">1-8(周)</font>"
+          }
+        ]
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "P1_4_0",
+            "html": "测试课D<br/><font title=\"老师\">暂无</font><br/><font title=\"周次(节次)\">1-32(周)[05-06节]</font><br/><font title=\"教室\">无</font>"
+          },
+          {
+            "id": "P1_4_1",
+            "html": "超节次课<br/><font title=\"老师\">丁</font><br/><font title=\"周次(节次)\">1-8(周)[51-52节]</font>"
+          }
+        ]
+      },
+      {
+        "col": 5,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "P1_5_0",
+            "html": "测试课E<br/><font title=\"老师\">未知</font><br/><font title=\"周次(节次)\">1-8周 隔周[07-08节]</font><br/><font title=\"教室\">待定地点</font>"
+          },
+          {
+            "id": "P1_5_1",
+            "html": "孤立单周课<br/><font title=\"老师\">戊</font><br/><font title=\"周次(节次)\">单[09-10节]</font>"
+          }
+        ]
+      }
+    ]
+  ]
+}

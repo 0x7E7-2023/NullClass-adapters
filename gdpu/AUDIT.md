@@ -179,3 +179,37 @@
 - 回归：差分测试（`.test/fix-prefix/diff.js`）对 32 种其它周次写法比对修订前后输出，修订前读对的全部一字不差；7 种无逗号前置写法读出的周次与手推一致，整份输出与修订前代码对等价后置写法的输出一致。
 - 新增 fixture `weeks-prefix-glued`：期望取修订前代码对等价后置写法 `1-8周(单),9-16周(双)` 的输出（该写法修订前已正确）。
 - 版本 1.0.1 → 1.0.2。
+
+## 1.0.3 跟进上游 `095ab63` / `f2ad7fd`（2026-12-02）
+
+- **上游对照**：快照 `30a1a15`（2026-12-01），跟进本校维护者 `morangsu` 的 `095ab63`（2026-11-26，修复「第X周」单周课与支持多校区/校历自动获取）与 `f2ad7fd`（2026-11-29，改用 CAS 统一认证入口以兼容校园网直连）。`manifest.json` 更新：`version` `1.0.2` → `1.0.3`、`author`「上游 星河欲转、morangsu（MIT）；移植 0x7E7-2023」、`loginUrl` 改为 `https://cas.gdpu.edu.cn/lyuapServer/login?service=https%3A%2F%2Fjwsys.gdpu.edu.cn%2Fsso%2Flyiotlogin`、`scheduleUrlHint` 改为 `https://jwsys.gdpu.edu.cn/kbcx/xskbcx_cxXskbcxIndex.html?gnmkdm=N2151&layout=default`、`allowHosts` 为 `["jwsys.gdpu.edu.cn", "webvpn.gdpu.edu.cn"]`。
+- **`extract.js` 跟进与请求清单（已与最终代码行号核对）**：
+  - **主机与登录页拦截**（`hostOf` / `onLoginPage` / `jwBase`，第 42–170 行）：仅放行 `jwsys.gdpu.edu.cn` 与 `webvpn.gdpu.edu.cn`；在 `cas.gdpu.edu.cn`、其它主机、`pathname` 含 `lyuapServer/login` / `login_slogin.html` 或当前页存在**可见** `input[type="password"]`（过滤 `hidden` 与 `display:none`/`visibility:hidden`）时同步报错，0 个请求。对 `input[type="password"]` 仅做存在性与可见性判断，不读值、不写页面。
+  - **三种入口兼容**（`jwBase` / `viaWebVpn` / `kbcxUrl`，第 53–115 行）：① 校园网直连 `jwsys.gdpu.edu.cn`（`/kbcx/`、`/xtgl/` 或停在任意已登录非登录页时取 `origin`）；② WebVPN 哈希 `/http/<token>`、`/https/<token>`、`/https-443/<token>`；③ WebVPN 拼接 `/https://jwsys.gdpu.edu.cn`（或 `/http://jwsys.gdpu.edu.cn`）。WebVPN 根路径 `/` 无反代前缀仍零请求报错；非 WebVPN 直连不带 `vpn-` 查询参数。
+  - **请求体与白名单**：`fetchTimetable`（第 292–307 行）请求体补齐 `&kclxdm=`；`KB_FIELDS`（第 397 行）增加非个人信息字段 `xqmc`，仅用于多校区作息选择展示；单请求加 8s `AbortController` 超时保护（第 188–195 行）。
+  - **多校区 `cxRjc`**（`collectCampuses` / `chooseCampusId`，第 332–353、420–432 行）：从 `kbList` 去重收集 `(xqh_id, xqmc)`；单校区直接带该 `xqh_id` 调 `cxRjc`；多校区且 `__ncCapabilities.ask` 可用时先用 `__ncSelect` 问一次校区（取消或无桥时回落首个 `xqh_id`）再调 `cxRjc`；若 `cxRjc` 仍取不到再走原有的 `askCampus()`（广州、云浮 / 中山兜底表，第 356–371 行）。
+  - **校历改用 GET**（第 445–448 行）：按上游实测改为 `GET <base>/kbcx/xskbcxZccx_cxZcByXnxq.html?[vpn&]gnmkdm=N2154&xnm=…&xqm=…`（仍用 `optionalJson` 吞错降级，直连与 WebVPN 均带正确查询串）。
+- **`parse.js` 跟进**：
+  - `weeksOf`（第 344–345 行）：显式剥离 `周数[:：]` 与 `第`（如 `周数：1-16周`、`第6周`、`第1周至第8周`），且保留原有单双周标记归属逻辑。
+  - `calendarInfo`（第 517–556 行）：若校历行存在 `zs`/`zsmc` 保持原逻辑；若全部行均无 `zs`/`zsmc` 但为非空日期数组，则按数组下标 `i + 1`（`i === 0` 为第 1 周）读取 `rq` 首个日期（仍过 `plausibleStart` 校验）与总周数 `list.length`。
+  - 27 周含暑假校历跨度处理（第 805–815、887–896 行）：当 `calendarWeeks > SCHOOL_TOTAL_WEEKS` (20) 时，基准周数取 20 周，仅在课表最晚周 `maxWeek > 20` 时抬高到 `maxWeek`（上限 30），并写明提醒说明校历包含假期跨度、按 20 周（或实际最晚周）导入。
+- **明确不跟的上游改动及理由**：
+  - **`deriveDurations`（由作息推导单节/课间时长）**：空课载荷格式不承载 `defaultClassDuration` / `defaultBreakDuration`，应用侧直接消费逐节 `periodTimes`，不需要也不应写入载荷。
+  - **开场弹窗与选学年/学期弹窗**：空课规范要求直接从当前页或课表首页 `#xnm` / `#xqm` 读当前选中项，不用弹窗打断用户；如需切换学期提示用户在教务页切换后重试。
+  - **缺教师/缺地点/解析失败静默丢课**：上游把缺 `xm`/`cdmc` 的行整行丢掉；空课移植规范要求照常导入（置 `null`）并在 `warnings` 汇总说明指向「编辑课程」，对未解析行按原因分类提示，不静默丢课。
+  - **校历失败阻断整次导入**：上游 `cxZcByXnxq` 失败直接终止导入；空课坚持「不因附加接口失败阻断导入」，`optionalJson` 降级交 `null`，由 `parse.js` 按学期锚点推算开学日与 20 周并在 `warnings` 说明。
+  - **拾光保存桥（`saveImportedCourses` / `saveCourseConfig` / `savePresetTimeSlots` / `showToast` / `notifyTaskCompletion`）**：空课适配器纯返回 JSON 载荷，保存与界面提示由空课宿主统一完成。
+- **差分回归结果**：改完 `parse.js` 后用 Rhino 1.8.0 重跑全部 8 对旧 fixtures（与改动前保存在临时目录的 1.0.2 输出逐字节比对），**8 对全部一字不差（IDENTICAL）**。
+- **新增合成用例（3 对，均手工推演期望）**：
+  - `calendar-summer-span`：第二学期 27 周含暑假校历（仅 `rq` 字段、无 `zs`/`zsmc`），`maxWeek = 18` → 按 20 周导入并写假期跨度提醒。
+  - `calendar-summer-raised`：第二学期 27 周含暑假校历（仅 `rq` 字段）且课表排到第 22 周 → 基准 20 周被抬高到 22 周并写明提醒。
+  - `week-prefix-label`：`周数：1-16周`、`第6周`、`第1周至第8周`、`1-4周，第6周`、`(单)第1-8周(双)第9-16周`。
+  - 全量 `check.js`（11 对 fixtures）：`RESULT: PASS`。
+- **新逻辑变异测试（在 `%TEMP%/gdpu-port39/mut/` 临时副本执行，已清理）**：
+  - `M1`：去掉 `weeksOf` 里 `周数[:：]` 与 `第` 剥离 → `week-prefix-label` DIFF（FAIL）。
+  - `M2`：关闭 `calendarInfo` 无 `zs`/`zsmc` 纯日期数组兜底 → `calendar-summer-span`、`calendar-summer-raised`、`week-prefix-label` DIFF（FAIL）。
+  - `M3`：去掉 `calendarSpanCapped` 20 周上限保护 → `calendar-summer-span`、`calendar-summer-raised` DIFF（FAIL）。
+- **浏览器冒烟测试（`.test/port-batch39/gdpu/smoke.py all`，Edge 拦截无联网）**：
+  - 覆盖直连 `jwsys`（课表页 / `/xtgl/index_initMenu.html` / `/index`）、WebVPN 哈希（`/http/<hex>` 带 `vpn-` 与 `/https-443/<token>` 无 `vpn-`）、WebVPN 拼接（`/https://jwsys.gdpu.edu.cn`）、多校区 `xqh_id` 选择 / 取消 / `cxRjc` 失败回落 `askCampus()`、`cxRjc` 信封返回、隐藏修改密码弹窗放行、可见密码框 / CAS 登录页 / WebVPN 登录页 / WebVPN 首页 / 外校主机零请求拦截、27 周仅 `rq` 校历 + Rhino 联跑、个人敏感信息（`xsxx` / `cd_id`）零泄漏：**16/16 全部 OK**。
+
+签名：0x7E7-2023（批次三十九跟进，2026-12-02）

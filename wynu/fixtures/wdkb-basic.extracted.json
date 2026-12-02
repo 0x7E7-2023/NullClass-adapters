@@ -1,0 +1,39 @@
+{
+  "mode": "wdkb",
+  "term": {
+    "name": "2026-2027学年第一学期",
+    "code": "2026-2027-1",
+    "xn": "2026-2027",
+    "xq": "1",
+    "source": "current",
+    "startDate": "2026-09-07",
+    "totalWeeks": "20"
+  },
+  "today": "2026-11-03",
+  "courseRows": [
+    { "KBID": "K1", "KCM": "高等数学", "SYXMMC": "", "SKJS": "张三/李四", "JSM": "", "JASMC": "博雅楼101", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "SKZC": "1111111111111111" },
+    { "KBID": "K1", "KCM": "高等数学", "SYXMMC": "", "SKJS": "张三/李四", "JSM": "", "JASMC": "博雅楼101", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "SKZC": "1111111111111111" },
+    { "KBID": "K2", "KCM": "大学英语", "SYXMMC": "", "SKJS": "未知", "JSM": "", "JASMC": "待定", "SKXQ": "2", "KSJC": "3", "JSJC": "4", "SKZC": "1010101010101010" },
+    { "KBID": "K3", "KCM": "物理实验", "SYXMMC": "力学实验", "SKJS": "王五（外聘）", "JSM": "", "JASMC": "实验楼202", "SKXQ": 4, "KSJC": 7, "JSJC": 8, "SKZC": "1111111100000000" },
+    { "KBID": "K4", "KCM": "", "SYXMMC": "", "SKJS": "教师甲", "JSM": "", "JASMC": "A1", "SKXQ": 5, "KSJC": 1, "JSJC": 2, "SKZC": "1111" },
+    { "KBID": "K5", "KCM": "脏数据星期", "SYXMMC": "", "SKJS": "教师乙", "JSM": "", "JASMC": "A2", "SKXQ": 8, "KSJC": 1, "JSJC": 2, "SKZC": "1111" },
+    { "KBID": "K6", "KCM": "脏数据节次", "SYXMMC": "", "SKJS": "教师丙", "JSM": "", "JASMC": "A3", "SKXQ": 3, "KSJC": 5, "JSJC": 3, "SKZC": "1111" },
+    { "KBID": "K7", "KCM": "脏数据周次", "SYXMMC": "", "SKJS": "教师丁", "JSM": "", "JASMC": "A4", "SKXQ": 5, "KSJC": 3, "JSJC": 4, "SKZC": "000000" }
+  ],
+  "changeRows": [],
+  "periodRows": [
+    { "DM": "1", "KSSJ": "0800", "JSSJ": "0845" },
+    { "DM": "2", "KSSJ": "855", "JSSJ": "9:40" },
+    { "DM": "3", "KSSJ": "09:55:00", "JSSJ": "10:40" },
+    { "DM": "4", "KSSJ": "10:55", "JSSJ": "11:40" },
+    { "DM": "5", "KSSJ": "11:50", "JSSJ": "12:35" },
+    { "DM": "6", "KSSJ": "14:00", "JSSJ": "14:45" },
+    { "DM": "7", "KSSJ": "14:55", "JSSJ": "15:40" },
+    { "DM": "8", "KSSJ": "15:55", "JSSJ": "16:40" },
+    { "DM": "9", "KSSJ": "16:55", "JSSJ": "17:40" },
+    { "DM": "10", "KSSJ": "17:50", "JSSJ": "18:35" },
+    { "DM": "11", "KSSJ": "19:30", "JSSJ": "20:15" },
+    { "DM": "12", "KSSJ": "20:25", "JSSJ": "21:10" },
+    { "DM": "13", "KSSJ": "21:20", "JSSJ": "22:05" }
+  ]
+}

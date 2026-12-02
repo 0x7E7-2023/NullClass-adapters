@@ -1,0 +1,221 @@
+{
+  "selectedSemester": {
+    "id": "202601",
+    "xqmc": "2026年秋季学期"
+  },
+  "items": [
+    {
+      "kcmc": "高数专题",
+      "kcMc": "高数专题",
+      "xqEntity": {
+        "ksrq": "2026-08-31",
+        "jsrq": "2027-01-15",
+        "xqmc": "2026年秋季学期"
+      },
+      "jss": [
+        {
+          "js_Xm": "张老师",
+          "jsmc": "城北校区 101",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 32,
+          "skzc_Dm": "",
+          "sjms": "星期一 1-2节"
+        }
+      ]
+    },
+    {
+      "kcmc": "科学哲学",
+      "kcMc": "科学哲学",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "周老师",
+          "jsmc": "城北校区 112",
+          "lxfs": "1",
+          "kszc": 1,
+          "jszc": 15,
+          "skzc_Dm": "",
+          "sjms": "星期二 1-2节"
+        }
+      ]
+    },
+    {
+      "kcmc": "统计方法",
+      "kcMc": "统计方法",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "李老师",
+          "jsmc": "城北校区 102",
+          "lxfs": "2",
+          "kszc": 2,
+          "jszc": 34,
+          "skzc_Dm": "",
+          "sjms": "星期二 3-4节"
+        }
+      ]
+    },
+    {
+      "kcmc": "文献检索",
+      "kcMc": "文献检索",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "王老师",
+          "jsmc": "城北校区 103",
+          "lxfs": "3",
+          "kszc": null,
+          "jszc": null,
+          "skzc_Dm": "１、３、５～８周（共16周）(2学分)(1-2)",
+          "sjms": "星期三 1-2节"
+        }
+      ]
+    },
+    {
+      "kcmc": "实验设计",
+      "kcMc": "实验设计",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "赵老师",
+          "jsmc": "城北校区 104",
+          "lxfs": "4",
+          "kszc": null,
+          "jszc": null,
+          "skzc_Dm": "单1-8周(双) 9-16周",
+          "sjms": "星期四 3-4节"
+        }
+      ]
+    },
+    {
+      "kcmc": "质性研究",
+      "kcMc": "质性研究",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "陈老师",
+          "jsmc": "城北校区 105",
+          "lxfs": "4",
+          "kszc": null,
+          "jszc": null,
+          "skzc_Dm": "1-9,11-16(单周)",
+          "sjms": "星期五 1-2节"
+        }
+      ]
+    },
+    {
+      "kcmc": "跨文化研究",
+      "kcMc": "跨文化研究",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "刘老师",
+          "jsmc": "城北校区 106",
+          "lxfs": "4",
+          "kszc": null,
+          "jszc": null,
+          "skzc_Dm": "2-16 双周",
+          "sjms": "星期五 3-4节"
+        }
+      ]
+    },
+    {
+      "kcmc": "教学实践",
+      "kcMc": "教学实践",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "杨老师",
+          "jsmc": "城北校区 3-204",
+          "lxfs": "4",
+          "kszc": null,
+          "jszc": null,
+          "skzc_Dm": "3-204, 单周 1-5",
+          "sjms": "星期六 1-2节"
+        }
+      ]
+    },
+    {
+      "kcmc": "全超周课",
+      "kcMc": "全超周课",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "黄老师",
+          "jsmc": "城北校区 107",
+          "lxfs": "4",
+          "kszc": null,
+          "jszc": null,
+          "skzc_Dm": "31-35",
+          "sjms": "星期日 1-2节"
+        }
+      ]
+    },
+    {
+      "kcmc": "逆序周课",
+      "kcMc": "逆序周课",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "黄老师",
+          "jsmc": "城北校区 108",
+          "lxfs": "0",
+          "kszc": 10,
+          "jszc": 5,
+          "skzc_Dm": "",
+          "sjms": "星期日 3-4节"
+        }
+      ]
+    },
+    {
+      "kcmc": "未知模式课",
+      "kcMc": "未知模式课",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "黄老师",
+          "jsmc": "城北校区 109",
+          "lxfs": "9",
+          "kszc": 1,
+          "jszc": 8,
+          "skzc_Dm": "",
+          "sjms": "星期日 5-6节"
+        }
+      ]
+    },
+    {
+      "kcmc": "待定周课",
+      "kcMc": "待定周课",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "黄老师",
+          "jsmc": "城北校区 110",
+          "lxfs": "4",
+          "kszc": null,
+          "jszc": null,
+          "skzc_Dm": "待定",
+          "sjms": "星期日 7-8节"
+        }
+      ]
+    },
+    {
+      "kcmc": "畸形文本课",
+      "kcMc": "畸形文本课",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "黄老师",
+          "jsmc": "城北校区 111",
+          "lxfs": "4",
+          "kszc": null,
+          "jszc": null,
+          "skzc_Dm": "未知格式abc",
+          "sjms": "星期日 9-10节"
+        }
+      ]
+    }
+  ],
+  "now": "2026-09-01"
+}

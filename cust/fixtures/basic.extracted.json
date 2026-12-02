@@ -1,0 +1,71 @@
+{
+  "infoFailed": false,
+  "info": {
+    "termName": "2026-2027-1",
+    "schoolStartTime": "2026-08-31",
+    "weekNum": 1,
+    "dateList": [
+      { "weekOrder": 0 },
+      { "weekOrder": 1 },
+      { "weekOrder": 2 },
+      { "weekOrder": 3 },
+      { "weekOrder": 4 },
+      { "weekOrder": 5 },
+      { "weekOrder": 6 },
+      { "weekOrder": 7 },
+      { "weekOrder": 8 },
+      { "weekOrder": 9 },
+      { "weekOrder": 10 },
+      { "weekOrder": 11 },
+      { "weekOrder": 12 },
+      { "weekOrder": 13 },
+      { "weekOrder": 14 },
+      { "weekOrder": 15 },
+      { "weekOrder": 16 },
+      { "weekOrder": 17 },
+      { "weekOrder": 18 }
+    ]
+  },
+  "items": [
+    {
+      "courseName": "高等数学",
+      "teacherName": "张老师",
+      "campus": "朝阳校区",
+      "buildingName": "第一教学楼",
+      "classroomName": "101",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "01111111111111111",
+      "beginTime": "08:00",
+      "endTime": "09:35"
+    },
+    {
+      "courseName": "大学英语",
+      "teacherName": "李老师",
+      "campus": "朝阳校区",
+      "buildingName": "第二教学楼",
+      "classroomName": "202",
+      "dayOfWeek": 3,
+      "beginSection": 9,
+      "endSection": 10,
+      "weekDescription": "00101010101010101",
+      "beginTime": "18:00",
+      "endTime": "19:35"
+    },
+    {
+      "courseName": "体育与健康",
+      "teacherName": "王老师",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "田径场",
+      "dayOfWeek": 5,
+      "beginSection": 11,
+      "endSection": 12,
+      "weekDescription": "000101010101010101",
+      "beginTime": "",
+      "endTime": ""
+    }
+  ],
+  "now": "2026-09-01"
+}

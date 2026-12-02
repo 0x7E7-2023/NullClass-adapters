@@ -1,0 +1,62 @@
+{
+  "specVersion": 1,
+  "key": "mysy",
+  "name": "绵阳师范学院",
+  "initial": "M",
+  "version": "1.0.0",
+  "author": "上游 Guzheng3（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "http://jw.mtc.edu.cn/",
+  "scheduleUrlHint": "http://jw.mtc.edu.cn/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本 · thBlocks 动态推导 13 节节次时间（跳过「午休」非时间块）、div.kbcontent id 解码星期、待定转 null 与第 1 学期锚点推算",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：兜底节次与 H3 顺推 · thBlocks 时间重叠非法时回落上游 13 节表并提醒，第 14 节按 H3 顺推为 21:30-22:15",
+      "extracted": "fixtures/fallback-periods.extracted.json",
+      "expected": "fixtures/fallback-periods.expected.json"
+    },
+    {
+      "name": "合成用例：多课切分与回落 · /-{5,}/ 5 个以上减号切分多课、id 缺省回落表格列、缺方括号节次回落行标题（含「第二大节」）、多段节次拆条",
+      "extracted": "fixtures/multi-dash-and-col.extracted.json",
+      "expected": "fixtures/multi-dash-and-col.expected.json"
+    },
+    {
+      "name": "合成用例：周次全写法与防吞并 · 裸前置/括号前置/后置/无逗号/全角逗号/「第」/「共 8 周」/波浪线/单双混写，自由文本教室号 1-101 不当周次",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：占位词与脏块 · 待定/未知/暂无/无/未指定转 null 并先排错再回落备用字段、缺项跳过计数点名、序号与备注括号、超 30 周丢弃与课表备注",
+      "extracted": "fixtures/placeholders-messy.extracted.json",
+      "expected": "fixtures/placeholders-messy.expected.json"
+    },
+    {
+      "name": "合成用例：长课名与长原文截短 · 缺教师/缺地点长课名、未认出长课名、长备注、长歧义周次段全部截到 20 字，每条提醒不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：warn 满 20 条溢出 · 真实触发 21 条不同提醒，前 19 条正常展示，第 20 条替换为「另有 2 条提醒未列出」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    },
+    {
+      "name": "合成用例：去重合并与第 2 学期 · 同格重复去重、相邻与重叠节次合并、同节周次取并集、不同教师分开、第 2 学期推算（2027-02-15）与 22 周抬高",
+      "extracted": "fixtures/dedupe-and-term.extracted.json",
+      "expected": "fixtures/dedupe-and-term.expected.json"
+    },
+    {
+      "name": "合成用例：无学期兜底与通用节次衔接 · 缺 #xnxq01id 时按提取日所在周周一（2026-10-12）推算开学日、学期名占位，第 9-10 节由通用 12 节表衔接",
+      "extracted": "fixtures/no-term-now.extracted.json",
+      "expected": "fixtures/no-term-now.expected.json"
+    }
+  ]
+}

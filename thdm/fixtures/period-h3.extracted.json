@@ -1,0 +1,53 @@
+{
+  "semester": {
+    "code": "2026-2027-1",
+    "ksrq": "2026-09-07",
+    "source": "api"
+  },
+  "queryWeeks": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+  "over30QueryWeeks": false,
+  "failedWeeks": [],
+  "slots": [
+    { "queryWeek": 1, "timeCode": "1_1", "startTime": "08:30", "endTime": "09:15", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "2_2", "startTime": "09:25", "endTime": "10:10", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "3_3", "startTime": "10:30", "endTime": "11:15", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "4_4", "startTime": "11:25", "endTime": "12:10", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "5_5", "startTime": "14:00", "endTime": "14:45", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "6_6", "startTime": "14:55", "endTime": "15:40", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "7_7", "startTime": "16:00", "endTime": "16:45", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "8_8", "startTime": "16:55", "endTime": "17:40", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "9_9", "startTime": "18:30", "endTime": "19:15", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "10_10", "startTime": "19:25", "endTime": "20:10", "weekCode": 2, "courses": [] },
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "08:30",
+      "endTime": "10:10",
+      "weekCode": 2,
+      "courses": [
+        { "courseName": "上午课", "teacherName": "张老师", "classroomName": "A101", "weeks": "1-16" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "13_14",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 3,
+      "courses": [
+        { "courseName": "晚间实训", "teacherName": "李老师", "classroomName": "B201", "weeks": "1-8" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "15_15",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 5,
+      "courses": [
+        { "courseName": "深夜专题", "teacherName": "王老师", "classroomName": "C301", "weeks": "1-4" }
+      ]
+    }
+  ],
+  "now": "2026-09-10"
+}

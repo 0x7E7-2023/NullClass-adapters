@@ -1,0 +1,33 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "教务给出的节次时间不完整或有冲突，已改用默认节次时间导入，请在「学期管理」里核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 16,
+      "courses": [
+        {
+          "name": "数据结构",
+          "teacher": "林老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 6,
+              "endPeriod": 7,
+              "startWeek": 1,
+              "endWeek": 2,
+              "weekType": "ALL",
+              "location": "计算中心"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

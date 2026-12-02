@@ -1,0 +1,39 @@
+{
+  "term": {
+    "code": "202601",
+    "label": "2026-2027学年第一学期",
+    "source": "selected"
+  },
+  "today": "2026-09-10",
+  "hours": [
+    { "jcdm": "1", "qssj": "08:00", "jssj": "08:45" },
+    { "jcdm": "1", "qssj": "08:10", "jssj": "08:55" },
+    { "jcdm": "2", "qssj": "08:55", "jssj": "09:40" }
+  ],
+  "dates": [
+    { "xqmc": "1", "rq": "2026-09-07" }
+  ],
+  "startDateFailed": false,
+  "tasks": [],
+  "tasksFailed": false,
+  "rows": [
+    {
+      "kcmc": "晚间实验",
+      "teaxms": "孙甲",
+      "jxcdmc": "实验楼501",
+      "xq": 1,
+      "ps": 13,
+      "pe": 14,
+      "zc": "1-22"
+    },
+    {
+      "kcmc": "深夜讨论",
+      "teaxms": "钱乙",
+      "jxcdmc": "研讨室201",
+      "xq": 2,
+      "ps": 15,
+      "pe": 15,
+      "zc": "1-4"
+    }
+  ]
+}

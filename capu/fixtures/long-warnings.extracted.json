@@ -1,0 +1,52 @@
+{
+  "term": {
+    "code": "2026-2027-1"
+  },
+  "today": "2026-09-10",
+  "sectionList": [
+    { "name": "第1节", "startTime": "08:30", "endTime": "09:15" },
+    { "name": "第2节", "startTime": "09:25", "endTime": "10:10" }
+  ],
+  "sectionFailed": false,
+  "termWeeks": [
+    { "serialNumber": 1, "startDate": "2026-09-07" },
+    { "serialNumber": 2, "startDate": "2026-09-14" },
+    { "serialNumber": 3, "startDate": "2026-09-21" },
+    { "serialNumber": 4, "startDate": "2026-09-28" },
+    { "serialNumber": 5, "startDate": "2026-10-05" },
+    { "serialNumber": 6, "startDate": "2026-10-12" },
+    { "serialNumber": 7, "startDate": "2026-10-19" },
+    { "serialNumber": 8, "startDate": "2026-10-26" },
+    { "serialNumber": 9, "startDate": "2026-11-02" },
+    { "serialNumber": 10, "startDate": "2026-11-09" },
+    { "serialNumber": 11, "startDate": "2026-11-16" },
+    { "serialNumber": 12, "startDate": "2026-11-23" },
+    { "serialNumber": 13, "startDate": "2026-11-30" },
+    { "serialNumber": 14, "startDate": "2026-12-07" },
+    { "serialNumber": 15, "startDate": "2026-12-14" },
+    { "serialNumber": 16, "startDate": "2026-12-21" }
+  ],
+  "weeksFailed": false,
+  "arrangedList": [
+    {
+      "courseCode": "L1",
+      "courseName": "大型民用飞机发动机结构与适航审定综合实践课程设计第一部分",
+      "teachClassId": "TL1",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "beginTime": "08:30",
+      "endTime": "10:10",
+      "week": "11111111",
+      "campusName": "",
+      "placeName": "",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "待查周含超长无法识别的周次描述文本需要自动截短到二十字 <a>未知教师</a> 暂无教室" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    }
+  ],
+  "skippedWeeks": []
+}

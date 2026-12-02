@@ -1,0 +1,112 @@
+{
+  "semester": {
+    "yearTermID": "20261",
+    "yearTermName": "2026-2027学年第一学期",
+    "beginDate": "2026-08-31",
+    "beginWeek": 1,
+    "endWeek": 20,
+    "currYearTerm": 1
+  },
+  "items": [
+    {
+      "courName": "单片机原理",
+      "teachers": ["孙老师"],
+      "roomId": "6201",
+      "weekDay": 1,
+      "startSection": 1,
+      "endSection": 2,
+      "weekBegin": 1,
+      "weekEnd": 15,
+      "lessType": "单周"
+    },
+    {
+      "courName": "嵌入式实践",
+      "teachers": ["吴老师"],
+      "roomId": "6202",
+      "weekDay": 2,
+      "startSection": 3,
+      "endSection": 4,
+      "weekBegin": 2,
+      "weekEnd": 16,
+      "lessType": "双周"
+    },
+    {
+      "courName": "机械设计",
+      "teachers": ["郑老师"],
+      "roomId": "6301",
+      "weekDay": 3,
+      "startSection": 1,
+      "endSection": 2,
+      "weekBegin": 3,
+      "weekEnd": 11,
+      "lessType": "单"
+    },
+    {
+      "courName": "控制工程",
+      "teachers": ["冯老师"],
+      "roomId": "6302",
+      "weekDay": 4,
+      "startSection": 3,
+      "endSection": 4,
+      "weekBegin": 4,
+      "weekEnd": 12,
+      "lessType": "双"
+    },
+    {
+      "courName": "汽车电子",
+      "teachers": ["韩老师"],
+      "roomId": "6401",
+      "weekDay": 5,
+      "startSection": 5,
+      "endSection": 6,
+      "weekBegin": 1,
+      "weekEnd": 10,
+      "lessType": ""
+    },
+    {
+      "courName": "专业前沿讲座",
+      "teachers": ["蒋老师"],
+      "roomId": "6402",
+      "weekDay": 5,
+      "startSection": 7,
+      "endSection": 8,
+      "weekBegin": 2,
+      "weekEnd": 6,
+      "lessType": "隔周"
+    },
+    {
+      "courName": "毕业实习",
+      "teachers": ["沈老师"],
+      "roomId": "实训中心",
+      "weekDay": 6,
+      "startSection": 1,
+      "endSection": 4,
+      "weekBegin": 25,
+      "weekEnd": 33,
+      "lessType": "全周"
+    },
+    {
+      "courName": "超限研讨课",
+      "teachers": ["杨老师"],
+      "roomId": "6501",
+      "weekDay": 6,
+      "startSection": 5,
+      "endSection": 6,
+      "weekBegin": 31,
+      "weekEnd": 34,
+      "lessType": "全周"
+    },
+    {
+      "courName": "偶周错配课",
+      "teachers": ["朱老师"],
+      "roomId": "6502",
+      "weekDay": 7,
+      "startSection": 1,
+      "endSection": 2,
+      "weekBegin": 4,
+      "weekEnd": 4,
+      "lessType": "单周"
+    }
+  ],
+  "now": "2026-09-01"
+}

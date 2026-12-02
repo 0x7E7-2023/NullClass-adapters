@@ -1,0 +1,54 @@
+{
+  "today": "2026-11-03",
+  "termName": "2026-2027学年第一学期",
+  "items": [
+    {
+      "rawName": "高等数学[001]",
+      "teacher": "张老师",
+      "rawRoom": "1-8周,教1-101",
+      "day": "1",
+      "beginUnit": "1",
+      "endUnit": "2"
+    },
+    {
+      "rawName": "高等数学[001]",
+      "teacher": "张老师",
+      "rawRoom": "9-16周,教1-101",
+      "day": "1",
+      "beginUnit": "1",
+      "endUnit": "2"
+    },
+    {
+      "rawName": "高等数学[001]",
+      "teacher": "张老师",
+      "rawRoom": "1-8周,教1-101",
+      "day": "1",
+      "beginUnit": "3",
+      "endUnit": "4"
+    },
+    {
+      "rawName": "高等数学[001]",
+      "teacher": "李老师",
+      "rawRoom": "1-16周,教1-101",
+      "day": "1",
+      "beginUnit": "1",
+      "endUnit": "2"
+    },
+    {
+      "rawName": "体育",
+      "teacher": "王教练",
+      "rawRoom": "1-8周,操场",
+      "day": "3",
+      "beginUnit": "5",
+      "endUnit": "6"
+    },
+    {
+      "rawName": "体育",
+      "teacher": "王教练",
+      "rawRoom": "1-8周,操场",
+      "day": "3",
+      "beginUnit": "6",
+      "endUnit": "7"
+    }
+  ]
+}

@@ -1,0 +1,117 @@
+{
+  "now": "2026-09-10",
+  "term": {
+    "xn": "2026",
+    "xq": "1",
+    "name": "2026-2027学年第一学期",
+    "source": "selected"
+  },
+  "cells": [
+    {
+      "rowSectionStart": 13,
+      "rowSpan": 4,
+      "dayByRect": 1,
+      "colIndex": 1,
+      "lines": [
+        "实验大课",
+        "周一第13,14,15,16节{1-31(1)(备注)}",
+        "未知教师",
+        "暂无",
+        "多余备注"
+      ]
+    },
+    {
+      "rowSectionStart": 1,
+      "rowSpan": 2,
+      "dayByRect": 1,
+      "colIndex": 1,
+      "lines": [
+        "未知课程",
+        "周一第1,2节{1-8}",
+        "师A",
+        "A1"
+      ]
+    },
+    {
+      "rowSectionStart": 1,
+      "rowSpan": 2,
+      "dayByRect": 1,
+      "colIndex": 1,
+      "lines": [
+        "短安排"
+      ]
+    },
+    {
+      "rowSectionStart": 1,
+      "rowSpan": 2,
+      "dayByRect": 1,
+      "colIndex": 1,
+      "lines": [
+        "无时间信息课",
+        "缺周次节次特征",
+        "师B",
+        "A2"
+      ]
+    },
+    {
+      "rowSectionStart": 1,
+      "rowSpan": 2,
+      "dayByRect": 1,
+      "colIndex": 1,
+      "lines": [
+        "无周次课",
+        "周一第1,2节{(实验)}",
+        "师C",
+        "A3"
+      ]
+    },
+    {
+      "rowSectionStart": 0,
+      "rowSpan": 1,
+      "dayByRect": 1,
+      "colIndex": 1,
+      "lines": [
+        "无节次课",
+        "周一{1-4周}",
+        "师D",
+        "A4"
+      ]
+    },
+    {
+      "rowSectionStart": 1,
+      "rowSpan": 2,
+      "dayByRect": 8,
+      "colIndex": 0,
+      "lines": [
+        "越界星期课",
+        "第1,2节{1-4周}",
+        "师E",
+        "A5"
+      ]
+    },
+    {
+      "rowSectionStart": 3,
+      "rowSpan": 2,
+      "dayByRect": 2,
+      "colIndex": 2,
+      "lines": [
+        "孤立标记课",
+        "周二第3,4节{单,1-4周}",
+        "师F",
+        "A6"
+      ]
+    },
+    {
+      "rowSectionStart": 5,
+      "rowSpan": 2,
+      "dayByRect": 3,
+      "colIndex": 3,
+      "lines": [
+        "双标记逆序课",
+        "周三第5,6节{8-6周(单双)}",
+        "师G",
+        "A7"
+      ]
+    }
+  ]
+}

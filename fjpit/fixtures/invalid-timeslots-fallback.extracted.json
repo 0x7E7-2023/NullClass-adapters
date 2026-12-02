@@ -1,0 +1,24 @@
+{
+  "semester": {
+    "value": "2026-2027-1",
+    "label": "2026-2027学年第一学期"
+  },
+  "config": {
+    "startDate": "2026-09-07",
+    "totalWeeks": 16
+  },
+  "timeSlots": [
+    { "jcdm": 1, "jcmc": "第1节", "jcskkssj": "08:30", "jcskjssj": "09:15" },
+    { "jcdm": 2, "jcmc": "第2节", "jcskkssj": "09:10", "jcskjssj": "09:55" },
+    { "jcdm": 5, "jcmc": "午休", "jcskkssj": "12:00", "jcskjssj": "14:00" },
+    { "jcdm": 6, "jcmc": "第5节", "jcskkssj": "14:00", "jcskjssj": "14:45" },
+    { "jcdm": 7, "jcmc": "第6节", "jcskkssj": "14:55", "jcskjssj": "15:40" }
+  ],
+  "scheduleTimeFailed": false,
+  "entries": [
+    { "week": 1, "day": 2, "startNode": 6, "endNode": 7, "course": "数据结构", "teacherName": "林老师", "spaceName": "计算中心" },
+    { "week": 2, "day": 2, "startNode": 6, "endNode": 7, "course": "数据结构", "teacherName": "林老师", "spaceName": "计算中心" }
+  ],
+  "failedWeeks": [],
+  "now": "2026-09-07"
+}

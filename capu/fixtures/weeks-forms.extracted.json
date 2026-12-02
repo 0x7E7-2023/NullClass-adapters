@@ -1,0 +1,189 @@
+{
+  "term": {
+    "code": "2026-2027-1"
+  },
+  "today": "2026-09-10",
+  "sectionList": [
+    { "name": "第1节", "startTime": "08:30", "endTime": "09:15" },
+    { "name": "第2节", "startTime": "09:25", "endTime": "10:10" },
+    { "name": "第3节", "startTime": "10:30", "endTime": "11:15" },
+    { "name": "第4节", "startTime": "11:25", "endTime": "12:10" }
+  ],
+  "sectionFailed": false,
+  "termWeeks": [
+    { "serialNumber": 1, "startDate": "2026-09-07" },
+    { "serialNumber": 2, "startDate": "2026-09-14" },
+    { "serialNumber": 3, "startDate": "2026-09-21" },
+    { "serialNumber": 4, "startDate": "2026-09-28" },
+    { "serialNumber": 5, "startDate": "2026-10-05" },
+    { "serialNumber": 6, "startDate": "2026-10-12" },
+    { "serialNumber": 7, "startDate": "2026-10-19" },
+    { "serialNumber": 8, "startDate": "2026-10-26" },
+    { "serialNumber": 9, "startDate": "2026-11-02" },
+    { "serialNumber": 10, "startDate": "2026-11-09" },
+    { "serialNumber": 11, "startDate": "2026-11-16" },
+    { "serialNumber": 12, "startDate": "2026-11-23" },
+    { "serialNumber": 13, "startDate": "2026-11-30" },
+    { "serialNumber": 14, "startDate": "2026-12-07" },
+    { "serialNumber": 15, "startDate": "2026-12-14" },
+    { "serialNumber": 16, "startDate": "2026-12-21" },
+    { "serialNumber": 17, "startDate": "2026-12-28" },
+    { "serialNumber": 18, "startDate": "2027-01-04" }
+  ],
+  "weeksFailed": false,
+  "arrangedList": [
+    {
+      "courseCode": "W1",
+      "courseName": "飞行原理",
+      "teachClassId": "TW1",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "beginTime": "08:30",
+      "endTime": "10:10",
+      "week": "",
+      "campusName": "",
+      "placeName": "航1-101",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "单1-8周(双) 9-16周 <a>甲老师</a>" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    },
+    {
+      "courseCode": "W2",
+      "courseName": "航空材料",
+      "teachClassId": "TW2",
+      "dayOfWeek": 1,
+      "beginSection": 3,
+      "endSection": 4,
+      "beginTime": "10:30",
+      "endTime": "12:10",
+      "week": "",
+      "campusName": "",
+      "placeName": "航1-102",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "(单)1-8周，(双)9-16周 <a>乙老师</a>" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    },
+    {
+      "courseCode": "W3",
+      "courseName": "流体力学",
+      "teachClassId": "TW3",
+      "dayOfWeek": 2,
+      "beginSection": 1,
+      "endSection": 2,
+      "beginTime": "08:30",
+      "endTime": "10:10",
+      "week": "",
+      "campusName": "",
+      "placeName": "航1-103",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "(单)第1-8周,9-16周 <a>丙老师</a>" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    },
+    {
+      "courseCode": "W4",
+      "courseName": "自动控制",
+      "teachClassId": "TW4",
+      "dayOfWeek": 2,
+      "beginSection": 3,
+      "endSection": 4,
+      "beginTime": "10:30",
+      "endTime": "12:10",
+      "week": "",
+      "campusName": "",
+      "placeName": "航1-104",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "1-9,11-16(单周) <a>丁老师</a>" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    },
+    {
+      "courseCode": "W5",
+      "courseName": "航空概论",
+      "teachClassId": "TW5",
+      "dayOfWeek": 3,
+      "beginSection": 1,
+      "endSection": 2,
+      "beginTime": "08:30",
+      "endTime": "10:10",
+      "week": "",
+      "campusName": "",
+      "placeName": "航1-105",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "第3-4节, 1-16周(3学分) 共16周 (1-2) <a>戊老师</a>" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    },
+    {
+      "courseCode": "W6",
+      "courseName": "机械制图",
+      "teachClassId": "TW6",
+      "dayOfWeek": 3,
+      "beginSection": 3,
+      "endSection": 4,
+      "beginTime": "10:30",
+      "endTime": "12:10",
+      "week": "",
+      "campusName": "",
+      "placeName": "",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "1-4周, 3-204" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    },
+    {
+      "courseCode": "W7",
+      "courseName": "金工实习",
+      "teachClassId": "TW7",
+      "dayOfWeek": 4,
+      "beginSection": 1,
+      "endSection": 2,
+      "beginTime": "08:30",
+      "endTime": "10:10",
+      "week": "",
+      "campusName": "",
+      "placeName": "",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "1-4周, 6 实验室601" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    },
+    {
+      "courseCode": "W8",
+      "courseName": "毕业设计",
+      "teachClassId": "TW8",
+      "dayOfWeek": 5,
+      "beginSection": 1,
+      "endSection": 2,
+      "beginTime": "08:30",
+      "endTime": "10:10",
+      "week": "1010101010101010100001000000001",
+      "campusName": "",
+      "placeName": "航空楼401",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "<a>己老师</a>" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    }
+  ],
+  "skippedWeeks": []
+}

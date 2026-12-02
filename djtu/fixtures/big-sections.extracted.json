@@ -1,0 +1,80 @@
+{
+  "year": "46",
+  "term": "2",
+  "today": "2026-09-10",
+  "campusChoice": 0,
+  "bigSections": [
+    { "name": "上午", "sectionText": "1-4" },
+    { "name": "第1大节", "sectionText": "1、2节" },
+    { "name": "晚上", "sectionText": "9-11" }
+  ],
+  "slotTexts": [
+    "节次",
+    "第1节 08:00 - 08:45",
+    "第2节 08:50 - 09:35",
+    "第3节 10:00 - 10:45",
+    "第4节 10:50 - 11:35",
+    "第5节 13:30 - 14:15",
+    "第6节 14:20 - 15:05",
+    "第7节 15:25 - 16:10",
+    "第8节 16:15 - 17:00",
+    "第9节 18:00 - 18:45",
+    "第10节 18:46 - 19:30",
+    "第11节 19:35 - 20:20"
+  ],
+  "weekInfo": {
+    "weekOptions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    "currentWeek": 1,
+    "td0Text": "2026-08-31"
+  },
+  "courses": [
+    {
+      "name": "金工实训",
+      "teachers": ["高老师"],
+      "blocks": [
+        { "weekText": "1-4周", "dayText": "星期一", "sectionText": "上午", "location": "工程训练中心" }
+      ]
+    },
+    {
+      "name": "马克思主义基本原理",
+      "teachers": ["林老师"],
+      "blocks": [
+        { "weekText": "1-16周", "dayText": "星期三", "sectionText": "第1大节", "location": "主楼201" }
+      ]
+    },
+    {
+      "name": "影视赏析",
+      "teachers": ["何老师"],
+      "blocks": [
+        { "weekText": "5-12周", "dayText": "星期五", "sectionText": "晚上", "location": "阶梯教室" }
+      ]
+    },
+    {
+      "name": "未知大节课程",
+      "teachers": ["宋老师"],
+      "blocks": [
+        { "weekText": "1-8周", "dayText": "星期二", "sectionText": "未知大节", "location": "主楼102" }
+      ]
+    },
+    {
+      "name": "毕业设计（论文）",
+      "teachers": ["张老师"],
+      "blocks": []
+    },
+    {
+      "name": "超长名称的轨道交通综合实训与课程设计教学实践环节测试",
+      "teachers": [],
+      "blocks": []
+    },
+    {
+      "name": "认识实习",
+      "teachers": [],
+      "blocks": []
+    },
+    {
+      "name": "生产实习",
+      "teachers": [],
+      "blocks": []
+    }
+  ]
+}

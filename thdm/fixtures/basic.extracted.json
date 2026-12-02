@@ -1,0 +1,98 @@
+{
+  "semester": {
+    "code": "2026-2027-1",
+    "ksrq": "2026-09-07 00:00:00",
+    "source": "api"
+  },
+  "queryWeeks": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+  "over30QueryWeeks": false,
+  "failedWeeks": [],
+  "slots": [
+    {
+      "queryWeek": 1,
+      "timeCode": "1_1",
+      "startTime": "08:30",
+      "endTime": "09:15",
+      "weekCode": 2,
+      "courses": [
+        { "courseName": "高等数学", "teacherName": "张三", "classroomName": "教学楼A201", "weeks": "1-16周" },
+        { "courseName": "高等数学", "teacherName": "张三", "classroomName": "教学楼A201", "weeks": "1-16周" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "2_2",
+      "startTime": "09:25",
+      "endTime": "10:10",
+      "weekCode": 2,
+      "courses": [
+        { "courseName": "高等数学", "teacherName": "张三", "classroomName": "教学楼A201", "weeks": "1-16周" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "3_3",
+      "startTime": "10:30",
+      "endTime": "11:15",
+      "weekCode": 2,
+      "courses": []
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "4_4",
+      "startTime": "11:25",
+      "endTime": "12:10",
+      "weekCode": 2,
+      "courses": []
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "3_4",
+      "startTime": "10:30",
+      "endTime": "12:10",
+      "weekCode": 2,
+      "courses": [
+        { "courseName": "高等数学", "teacherName": "李四", "classroomName": "教学楼A201", "weeks": "1-16周" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "08:30",
+      "endTime": "10:10",
+      "weekCode": 4,
+      "courses": [
+        { "courseName": "大学英语", "teacherName": "王老师", "classroomName": "教学楼B102", "weeks": "" }
+      ]
+    },
+    {
+      "queryWeek": 2,
+      "timeCode": "1_2",
+      "startTime": "08:30",
+      "endTime": "10:10",
+      "weekCode": 4,
+      "courses": [
+        { "courseName": "大学英语", "teacherName": "王老师", "classroomName": "教学楼B102", "weeks": "" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "3_4",
+      "startTime": "10:30",
+      "endTime": "12:10",
+      "weekCode": 5,
+      "courses": [
+        { "courseName": "线性代数", "teacherName": "赵老师", "classroomName": "教学楼C305", "weeks": "1-8,10-16" }
+      ]
+    },
+    { "queryWeek": 1, "timeCode": "5_5", "startTime": "14:00", "endTime": "14:45", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "6_6", "startTime": "14:55", "endTime": "15:40", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "7_7", "startTime": "16:00", "endTime": "16:45", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "8_8", "startTime": "16:55", "endTime": "17:40", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "9_9", "startTime": "18:30", "endTime": "19:15", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "10_10", "startTime": "19:25", "endTime": "20:10", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "11_11", "startTime": "20:20", "endTime": "21:05", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "12_12", "startTime": "21:15", "endTime": "22:00", "weekCode": 2, "courses": [] }
+  ],
+  "now": "2026-09-10"
+}

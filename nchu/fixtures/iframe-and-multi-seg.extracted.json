@@ -1,0 +1,52 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1",
+    "source": "selected",
+    "count": 1
+  },
+  "filtered": false,
+  "headerLabels": 7,
+  "mergedCells": 0,
+  "unmappedCells": 0,
+  "remarks": "",
+  "items": [
+    {
+      "day": 1,
+      "rowLabel": "01~02节",
+      "name": "大学物理",
+      "tchSpans": ["学分:4", "01~02小节", "教师：陈刚"],
+      "tchText": "学分:4 01~02小节 教师：陈刚",
+      "weekText": "第5、7、9、11、13、15、17、19周 星期一",
+      "roomText": "博学楼C201"
+    },
+    {
+      "day": 3,
+      "rowLabel": "03~04节",
+      "name": "大学物理",
+      "tchSpans": ["学分:4", "03-04节", "教师：陈刚"],
+      "tchText": "学分:4 03-04节 教师：陈刚",
+      "weekText": "(单)1-8周,(双)9-16周 星期三",
+      "roomText": "物理实验楼301"
+    },
+    {
+      "day": 5,
+      "rowLabel": "01~02节",
+      "name": "工程制图",
+      "tchSpans": ["1~2", "教师：周华"],
+      "tchText": "1~2 教师：周华",
+      "weekText": "第1-12周",
+      "roomText": "制图室202"
+    },
+    {
+      "day": 5,
+      "rowLabel": "05~06节",
+      "name": "工程实践",
+      "tchSpans": ["第5节", "教师：吴涛"],
+      "tchText": "第5节 教师：吴涛",
+      "weekText": "第1-8周",
+      "roomText": ""
+    }
+  ]
+}

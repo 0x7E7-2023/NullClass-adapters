@@ -1,0 +1,34 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1",
+    "source": "selected",
+    "count": 1
+  },
+  "filtered": false,
+  "headerLabels": 7,
+  "mergedCells": 0,
+  "unmappedCells": 0,
+  "remarks": "",
+  "items": [
+    {
+      "day": 1,
+      "rowLabel": "11~12节",
+      "name": "晚间实验A",
+      "tchSpans": ["学分:2", "11~12节", "教师：张老师"],
+      "tchText": "学分:2 11~12节 教师：张老师",
+      "weekText": "第1-16周 星期一",
+      "roomText": "实验楼401"
+    },
+    {
+      "day": 2,
+      "rowLabel": "13~14节",
+      "name": "晚间实验B",
+      "tchSpans": ["学分:1", "13~14节", "教师：李老师"],
+      "tchText": "学分:1 13~14节 教师：李老师",
+      "weekText": "第1-8周 星期二",
+      "roomText": "实验楼402"
+    }
+  ]
+}

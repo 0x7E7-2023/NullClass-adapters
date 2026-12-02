@@ -1,0 +1,59 @@
+{
+  "term": {
+    "id": "2026-2027-1",
+    "name": "大连民族大学二零二六至二零二七学年度第一学期超长学期名称测试",
+    "source": "current",
+    "count": 2
+  },
+  "campus": {
+    "id": "88",
+    "name": "大连民族大学新设校区超长名称测试教学点区域",
+    "source": "default",
+    "count": 2
+  },
+  "today": "2026-09-07",
+  "firstWeekDates": [
+    "2026-09-07"
+  ],
+  "teachingWeeks": {
+    "count": 20,
+    "maxWeek": 20
+  },
+  "rows": [
+    {
+      "courseName": "高等数学与线性代数综合理论与实践进阶课程甲班",
+      "teacherName": "待定",
+      "location": "暂无",
+      "classWeekDetails": "1-8周(这是非常长的一段非周次括号备注说明文字)",
+      "classTime": "10102"
+    },
+    {
+      "courseName": "大学物理与近代光学电磁学基础综合实验教学课程乙班",
+      "teacherName": "",
+      "location": "",
+      "classWeekDetails": "1-8周",
+      "classTime": "20102"
+    },
+    {
+      "courseName": "马克思主义基本原理概论与当代社会思潮研究导论课程丙班",
+      "teacherName": "未知",
+      "location": "无",
+      "classWeekDetails": "1-8周",
+      "classTime": "30102"
+    },
+    {
+      "courseName": "中国近现代史纲要与改革开放发展历史专题研习课程丁班",
+      "teacherName": "暂无老师",
+      "location": "待定教室",
+      "classWeekDetails": "1-8周",
+      "classTime": "40102"
+    },
+    {
+      "courseName": "坏周次课程",
+      "teacherName": "林老师",
+      "location": "E101",
+      "classWeekDetails": "这是一段非常长而且完全无法识别的周次说明文字内容",
+      "classTime": "50102"
+    }
+  ]
+}

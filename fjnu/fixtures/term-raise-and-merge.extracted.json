@@ -1,0 +1,146 @@
+{
+  "now": "2027-03-08",
+  "semesterName": "2026-2027学年第二学期",
+  "headers": ["周一", "周二", "周三", "周四", "周五", "周六", "周日"],
+  "totalTddivCount": 6,
+  "rows": [
+    {
+      "sectionLabel": "第1节",
+      "cells": [
+        {
+          "isDisplayNone": false,
+          "rowspan": 2,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "机器学习"],
+                ["校区", "旗山"],
+                ["教室", "知明101"],
+                ["起始周", "1-16"],
+                ["单双周", "全部"],
+                ["教师", "陈教授"]
+              ]
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "机器学习"],
+                ["校区", "旗山"],
+                ["教室", "知明101"],
+                ["起始周", "1-16"],
+                ["单双周", "全部"],
+                ["教师", "陈教授"]
+              ]
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "机器学习"],
+                ["校区", "旗山"],
+                ["教室", "知明101"],
+                ["起始周", "1-16"],
+                ["单双周", "全部"],
+                ["教师", "周教授"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 2,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "机器学习"],
+                ["校区", "旗山"],
+                ["教室", "知明202"],
+                ["起始周", "1-8"],
+                ["单双周", "全部"],
+                ["教师", "陈教授"]
+              ]
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "机器学习"],
+                ["校区", "旗山"],
+                ["教室", "知明202"],
+                ["起始周", "9-22"],
+                ["单双周", "全部"],
+                ["教师", "陈教授"]
+              ]
+            }
+          ]
+        },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }
+      ]
+    },
+    {
+      "sectionLabel": "第2节",
+      "cells": [
+        { "isDisplayNone": true, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": true, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }
+      ]
+    },
+    {
+      "sectionLabel": "第3节",
+      "cells": [
+        {
+          "isDisplayNone": false,
+          "rowspan": 2,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "机器学习"],
+                ["校区", "旗山"],
+                ["教室", "知明101"],
+                ["起始周", "1-16"],
+                ["单双周", "全部"],
+                ["教师", "陈教授"]
+              ]
+            }
+          ]
+        },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }
+      ]
+    },
+    {
+      "sectionLabel": "第4节",
+      "cells": [
+        { "isDisplayNone": true, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }
+      ]
+    }
+  ]
+}

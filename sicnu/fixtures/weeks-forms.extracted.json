@@ -1,0 +1,53 @@
+{
+  "term": {
+    "id": "201",
+    "label": "2026-2027学年第一学期",
+    "pickedBy": "selected"
+  },
+  "semesters": [
+    { "id": "201", "label": "2026-2027学年第一学期", "selected": true }
+  ],
+  "semesterMeta": {
+    "startDate": "2026-09-07",
+    "endDate": "2027-01-17",
+    "weekStartOnSunday": false
+  },
+  "lessons": [
+    {
+      "courseName": "数据结构",
+      "teacher": "刘洋",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "单1-8周(双) 9-16周 星期一 1~2节 狮子山 一教 101;\n1-8周(单) 9-16周(双) 星期二 3~4节 狮子山 一教 102"
+        }
+      }
+    },
+    {
+      "courseName": "操作系统",
+      "teacher": "周明",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "(单)1-8周(双)9-16周 星期三 1~2节 成龙 1-A101;\n(单)1-8周，(双)9-16周 星期四 3节 成龙 1-A102"
+        }
+      }
+    },
+    {
+      "courseName": "计算机网络",
+      "teacher": "吴敏",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "(单)第1-8周 星期五 1~2节 1-101;\n(单)1-8周,9-16周 星期六 3~4节 3-204"
+        }
+      }
+    },
+    {
+      "courseName": "编译原理",
+      "teacher": "孙杰",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1-9,11-16(单周) 星期日 5~6节 狮子山 二教 201;\n1-9,11-16周(单) 周天 7~8节 狮子山 二教 202;\n1~16周(共16周) 周一 9~10节 狮子山 二教 203;\n10-16周(3学分) 星期二 11~12节 狮子山 二教 204;\n1-8周(1) 星期三 13~14节 狮子山 二教 205;\n1~4周 星期三 13~14节 狮子山 二教 205;\n1-4周(单)(双) 星期四 1~2节 狮子山 二教 206;\n单 1-5周 星期五 3~4节 狮子山 二教 207;\n1,3,5、7周 星期六 15节 狮子山 二教 208"
+        }
+      }
+    }
+  ]
+}

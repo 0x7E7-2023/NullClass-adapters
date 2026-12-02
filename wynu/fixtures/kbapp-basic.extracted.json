@@ -1,0 +1,99 @@
+{
+  "mode": "kbapp",
+  "term": {
+    "name": "2026-2027-1",
+    "code": "2026-2027-1",
+    "startDate": "2026-09-09",
+    "totalWeeks": 20
+  },
+  "today": "2026-11-03",
+  "sectionRows": [
+    { "name": "第1节", "startTime": "08:00", "endTime": "08:45" },
+    { "name": "第2节", "startTime": "08:55", "endTime": "09:40" },
+    { "name": "第3节", "startTime": "09:55", "endTime": "10:40" },
+    { "name": "第4节", "startTime": "10:55", "endTime": "11:40" },
+    { "name": "第5节", "startTime": "11:50", "endTime": "12:35" },
+    { "name": "午休", "startTime": "12:35", "endTime": "14:00" },
+    { "name": "课间操", "startTime": "", "endTime": "" },
+    { "name": "第6节", "startTime": "14:00", "endTime": "14:45" },
+    { "name": "第7节", "startTime": "14:55", "endTime": "15:40" },
+    { "name": "第8节", "startTime": "15:55", "endTime": "16:40" },
+    { "name": "第9节", "startTime": "16:55", "endTime": "17:40" },
+    { "name": "第10节", "startTime": "17:50", "endTime": "18:35" },
+    { "name": "第11节", "startTime": "19:30", "endTime": "20:15" },
+    { "name": "第12节", "startTime": "20:25", "endTime": "21:10" },
+    { "name": "第13节", "startTime": "21:20", "endTime": "22:05" }
+  ],
+  "weekItems": [
+    {
+      "week": 1,
+      "items": [
+        {
+          "courseName": "高等数学", "dayOfWeek": 1, "beginSection": 9, "endSection": 9,
+          "beginTime": "08:00", "endTime": "09:40", "week": "1100",
+          "campusName": "临沧校区", "placeName": "博雅楼101", "teacherName": "张三",
+          "details": [{ "plainText": "1-2周 张三 博雅楼101", "anchorText": "张三" }]
+        },
+        {
+          "courseName": "大学英语", "dayOfWeek": 2, "beginSection": 3, "endSection": 4,
+          "beginTime": "08:05", "endTime": "09:45", "week": "1100",
+          "campusName": "临沧校区", "placeName": "临沧校区 明德楼201", "teacherName": "李四",
+          "details": [{ "plainText": "1-2周 未知 明德楼201", "anchorText": "未知" }]
+        },
+        {
+          "courseName": "程序设计", "dayOfWeek": 3, "beginSection": 5, "endSection": 6,
+          "beginTime": "", "endTime": "", "week": "1100",
+          "campusName": "临沧校区", "placeName": "暂无教室", "teacherName": "",
+          "details": [{ "plainText": "1-2周 王五 实训楼302", "anchorText": "王五" }]
+        },
+        {
+          "courseName": "体育", "dayOfWeek": 4, "beginSection": 7, "endSection": 8,
+          "beginTime": "", "endTime": "", "week": "1010",
+          "campusName": "", "placeName": "田径场", "teacherName": "赵六",
+          "details": []
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "items": [
+        {
+          "courseName": "高等数学", "dayOfWeek": 1, "beginSection": 9, "endSection": 9,
+          "beginTime": "08:00", "endTime": "09:40", "week": "1100",
+          "campusName": "临沧校区", "placeName": "博雅楼101", "teacherName": "张三",
+          "details": [{ "plainText": "1-2周 张三 博雅楼101", "anchorText": "张三" }]
+        },
+        {
+          "courseName": "大学英语", "dayOfWeek": 2, "beginSection": 3, "endSection": 4,
+          "beginTime": "08:05", "endTime": "09:45", "week": "1100",
+          "campusName": "临沧校区", "placeName": "临沧校区 明德楼201", "teacherName": "李四",
+          "details": [{ "plainText": "1-2周 未知 明德楼201", "anchorText": "未知" }]
+        },
+        {
+          "courseName": "程序设计", "dayOfWeek": 3, "beginSection": 5, "endSection": 6,
+          "beginTime": "", "endTime": "", "week": "1100",
+          "campusName": "临沧校区", "placeName": "暂无教室", "teacherName": "",
+          "details": [{ "plainText": "1-2周 王五 实训楼302", "anchorText": "王五" }]
+        },
+        {
+          "courseName": "体育", "dayOfWeek": 4, "beginSection": 7, "endSection": 8,
+          "beginTime": "", "endTime": "", "week": "1010",
+          "campusName": "", "placeName": "田径场", "teacherName": "赵六",
+          "details": []
+        }
+      ]
+    },
+    {
+      "week": 3,
+      "items": [
+        {
+          "courseName": "体育", "dayOfWeek": 4, "beginSection": 7, "endSection": 8,
+          "beginTime": "", "endTime": "", "week": "1010",
+          "campusName": "", "placeName": "田径场", "teacherName": "赵六",
+          "details": []
+        }
+      ]
+    }
+  ],
+  "skippedWeeks": []
+}

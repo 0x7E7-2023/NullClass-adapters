@@ -1,0 +1,82 @@
+{
+  "term": {
+    "id": "2026-2027-1",
+    "name": "2026-2027学年第一学期",
+    "source": "current",
+    "count": 2
+  },
+  "campus": {
+    "id": "01",
+    "name": "开发区校区",
+    "source": "only",
+    "count": 1
+  },
+  "today": "2026-09-01",
+  "firstWeekDates": [
+    "2026-09-09",
+    "2026-09-07"
+  ],
+  "teachingWeeks": {
+    "count": 20,
+    "maxWeek": 20
+  },
+  "rows": [
+    {
+      "courseName": "高等数学A",
+      "teacherName": "张老师",
+      "location": "A101",
+      "classWeekDetails": "1-16周",
+      "classWeek": "1-16",
+      "weekNoteDetail": "101,102",
+      "classTime": "10102",
+      "startTime": "08:00",
+      "endTIme": "09:40"
+    },
+    {
+      "courseName": "高等数学A",
+      "teacherName": "张老师",
+      "location": "A101",
+      "classWeekDetails": "1-16周",
+      "classWeek": "1-16",
+      "weekNoteDetail": "103,104",
+      "classTime": "10304",
+      "startTime": "10:00",
+      "endTime": "11:40"
+    },
+    {
+      "courseName": "高等数学A",
+      "teacherName": "张老师",
+      "location": "A101",
+      "classWeekDetails": "1-16周",
+      "classWeek": "1-16",
+      "weekNoteDetail": "101,102",
+      "classTime": "10102",
+      "startTime": "08:00",
+      "endTIme": "09:40"
+    },
+    {
+      "courseName": "高等数学A",
+      "teacherName": "李老师",
+      "location": "A101",
+      "classWeekDetails": "1-16周",
+      "classTime": "10102"
+    },
+    {
+      "courseName": "大学英语",
+      "teacherName": "王老师",
+      "location": "B202",
+      "classWeekDetails": "",
+      "classWeek": "1-15(单)周",
+      "classTime": "20506",
+      "startTime": "13:30",
+      "endTIme": "15:10"
+    },
+    {
+      "courseName": "大学英语",
+      "teacherName": "王老师",
+      "location": "B202",
+      "classWeekDetails": "2-16(双)周",
+      "classTime": "20506"
+    }
+  ]
+}

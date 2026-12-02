@@ -1,0 +1,66 @@
+{
+  "mode": "print",
+  "campus": "呈贡校区",
+  "term": {
+    "id": "201",
+    "label": "2026-2027学年第一学期",
+    "pickedBy": "selected"
+  },
+  "semesters": [
+    { "id": "201", "label": "2026-2027学年第一学期", "selected": true }
+  ],
+  "semesterMeta": {
+    "startDate": "2026-09-07",
+    "endDate": "2027-01-17",
+    "weekStartOnSunday": false
+  },
+  "indexedIds": [401, 402],
+  "publishedIds": [401, 402],
+  "unpublishedCount": 0,
+  "indexLessons": [
+    { "id": 401, "code": "L1" },
+    { "id": 402, "code": "L2" }
+  ],
+  "activities": [
+    {
+      "lessonId": 401,
+      "lessonCode": "L1",
+      "courseName": "晚间实验",
+      "weekday": 2,
+      "startUnit": 12,
+      "endUnit": 15,
+      "weekIndexes": [1, 2],
+      "teachers": ["周老师"],
+      "campus": "呈贡校区",
+      "room": "实验101"
+    },
+    {
+      "lessonId": 402,
+      "lessonCode": "L2",
+      "courseName": "体育选修",
+      "weekday": 5,
+      "startUnit": 1,
+      "endUnit": 2,
+      "weekIndexes": [1, 2],
+      "teachers": ["吴老师"],
+      "campus": "呈贡校区",
+      "room": "体育馆"
+    }
+  ],
+  "courseUnitList": [
+    { "indexNo": 0, "startTime": "12:15", "endTime": "13:30" },
+    { "indexNo": "午休", "startTime": "12:15", "endTime": "13:30" },
+    { "indexNo": 1, "startTime": "08:00", "endTime": "08:45" },
+    { "indexNo": 2, "startTime": "08:50", "endTime": "09:35" },
+    { "indexNo": 3, "startTime": "09:50", "endTime": "10:35" },
+    { "indexNo": 4, "startTime": "10:40", "endTime": "11:25" },
+    { "indexNo": 5, "startTime": "11:30", "endTime": "12:15" },
+    { "indexNo": 6, "startTime": "13:30", "endTime": "14:15" },
+    { "indexNo": 7, "startTime": "14:20", "endTime": "15:05" },
+    { "indexNo": 8, "startTime": "15:10", "endTime": "15:55" },
+    { "indexNo": 9, "startTime": "16:10", "endTime": "16:55" },
+    { "indexNo": 10, "startTime": "17:00", "endTime": "17:45" },
+    { "indexNo": 11, "startTime": "17:50", "endTime": "18:35" },
+    { "indexNo": 12, "startTime": "19:30", "endTime": "20:15" }
+  ]
+}

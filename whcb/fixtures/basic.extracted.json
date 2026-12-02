@@ -1,0 +1,30 @@
+{
+  "today": "2026-11-03",
+  "termName": "2026-2027-1",
+  "items": [
+    {
+      "rawName": "高等数学[010203]",
+      "teacher": "张伟",
+      "rawRoom": "1-16周,教1-101",
+      "day": "1",
+      "beginUnit": "1",
+      "endUnit": "2"
+    },
+    {
+      "rawName": "大学英语[ENG101]",
+      "teacher": "李敏",
+      "rawRoom": "1-16周,综合楼203",
+      "day": "2",
+      "beginUnit": "4",
+      "endUnit": "3"
+    },
+    {
+      "rawName": "航海概论[MAR202]",
+      "teacher": "王强",
+      "rawRoom": "1-12周,实训楼A302",
+      "day": "5",
+      "beginUnit": "11",
+      "endUnit": "12"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1"
+  },
+  "screenTermMissing": false,
+  "cols": 8,
+  "remarks": "这是一段特别长的教务系统课表底部备注信息用于验证超过二十字后会被正确截短为十九个字加省略号并且不会撑爆二百字上限",
+  "calendar": {
+    "found": true,
+    "rows": [
+      [
+        { "col": 0, "text": "周次" },
+        { "col": 1, "text": "一" }
+      ],
+      [
+        { "col": 0, "text": "1" },
+        { "col": 1, "title": "2026-09-07", "text": "7" }
+      ],
+      [
+        { "col": 0, "text": "18" },
+        { "col": 1, "title": "2027-01-04", "text": "4" }
+      ]
+    ]
+  },
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第1-2节", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>第一门超长名称课程用于测试提醒截短一二三四五六七八</font><br/><font title=\"周次(节次)\">1-16单双混合非常长的一段用于验证二十字截短一二三[01-02节]</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>第二门超长名称课程用于测试提醒截短一二三四五六七八</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>第三门超长名称课程用于测试提醒截短一二三四五六七八</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font>"
+        ]
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>第四门超长名称课程用于测试提醒截短一二三四五六七八</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第3-4节", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>第五门未认出周次课程用于测试点名截短一二三四五六</font><br/><font title=\"教师\">甲老师</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>第六门未认出周次课程用于测试点名截短一二三四五六</font><br/><font title=\"教师\">乙老师</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>第七门未认出周次课程用于测试点名截短一二三四五六</font><br/><font title=\"教师\">丙老师</font>"
+        ]
+      }
+    ]
+  ]
+}

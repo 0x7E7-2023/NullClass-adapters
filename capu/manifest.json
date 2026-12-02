@@ -1,0 +1,57 @@
+{
+  "specVersion": 1,
+  "key": "capu",
+  "name": "成都航空职业技术大学",
+  "initial": "C",
+  "version": "1.0.0",
+  "author": "上游 Xuan-Xuann（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://jwxt.cap.edu.cn/jwapp/sys/homeapp/home/index.html?av=&contextPath=/jwapp#/",
+  "scheduleUrlHint": "https://jwxt.cap.edu.cn/jwapp/sys/kbapp/*default/index.do",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表 · 起止时间反查节次、校区去重拼接、实验标签、同课不同教师不合并与无提醒通过",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：降级与跳过周次 · sectionFailed 省略节次、weeksFailed 推算周一与 20 周、skippedWeeks 2 周与节次号回落",
+      "extracted": "fixtures/fallbacks-and-skipped.extracted.json",
+      "expected": "fixtures/fallbacks-and-skipped.expected.json"
+    },
+    {
+      "name": "合成用例：分段优先级 · cellWeekTeacherClassroomDetail 优先、multiCourseTitleDetail 滤班级行、titleDetail 与无详情兜底、开学日对齐周一",
+      "extracted": "fixtures/segments-priority.extracted.json",
+      "expected": "fixtures/segments-priority.expected.json"
+    },
+    {
+      "name": "合成用例：周次多种写法 · 裸单双、括号单双、整串末尾单双、共N周、学分与序号剥离、防数字教室 3-204 误吞与第 31 周截断",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：休息行与 H3 顺推 · 跳过「午休」「0」行、10 节表先接内置 11-12 节再顺推至 14 节、第 15 节越过 23:59 截停",
+      "extracted": "fixtures/rest-and-h3.extracted.json",
+      "expected": "fixtures/rest-and-h3.expected.json"
+    },
+    {
+      "name": "合成用例：占位词与脏数据 · 冲突节次省略并提醒、超 30 周学期截断、未知/待定/暂无/无/未指定转 null 与 4 条残缺跳过",
+      "extracted": "fixtures/placeholders-messy.extracted.json",
+      "expected": "fixtures/placeholders-messy.expected.json"
+    },
+    {
+      "name": "合成用例：长文本提醒截短 · 超长课名与超长异常周次原文在提醒里统一截到 20 字，单条不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒溢出汇总 · 共 26 条提醒保留前 19 条，第 20 条准确汇总另有 7 条未显示",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

@@ -1,0 +1,121 @@
+{
+  "term": {
+    "code": "2026-2027-1"
+  },
+  "today": "2026-09-10",
+  "sectionList": [
+    { "name": "第1节", "startTime": "08:30", "endTime": "09:15" },
+    { "name": "第2节", "startTime": "09:25", "endTime": "10:10" },
+    { "name": "第3节", "startTime": "10:30", "endTime": "11:15" },
+    { "name": "第4节", "startTime": "11:25", "endTime": "12:10" },
+    { "name": "第5节", "startTime": "14:00", "endTime": "14:45" },
+    { "name": "第6节", "startTime": "14:55", "endTime": "15:40" },
+    { "name": "第7节", "startTime": "16:00", "endTime": "16:45" },
+    { "name": "第8节", "startTime": "16:55", "endTime": "17:40" },
+    { "name": "第9节", "startTime": "18:30", "endTime": "19:15" },
+    { "name": "第10节", "startTime": "19:25", "endTime": "20:10" },
+    { "name": "第11节", "startTime": "20:20", "endTime": "21:05" },
+    { "name": "第12节", "startTime": "21:15", "endTime": "22:00" }
+  ],
+  "sectionFailed": false,
+  "termWeeks": [
+    { "serialNumber": 2, "startDate": "2026-09-14 00:00:00", "endDate": "2026-09-20 00:00:00", "curWeek": false },
+    { "serialNumber": 1, "startDate": "2026-09-07 00:00:00", "endDate": "2026-09-13 00:00:00", "curWeek": true },
+    { "serialNumber": 3, "startDate": "2026-09-21 00:00:00", "endDate": "2026-09-27 00:00:00", "curWeek": false },
+    { "serialNumber": 4, "startDate": "2026-09-28 00:00:00", "endDate": "2026-10-04 00:00:00", "curWeek": false },
+    { "serialNumber": 5, "startDate": "2026-10-05 00:00:00", "endDate": "2026-10-11 00:00:00", "curWeek": false },
+    { "serialNumber": 6, "startDate": "2026-10-12 00:00:00", "endDate": "2026-10-18 00:00:00", "curWeek": false },
+    { "serialNumber": 7, "startDate": "2026-10-19 00:00:00", "endDate": "2026-10-25 00:00:00", "curWeek": false },
+    { "serialNumber": 8, "startDate": "2026-10-26 00:00:00", "endDate": "2026-11-01 00:00:00", "curWeek": false },
+    { "serialNumber": 9, "startDate": "2026-11-02 00:00:00", "endDate": "2026-11-08 00:00:00", "curWeek": false },
+    { "serialNumber": 10, "startDate": "2026-11-09 00:00:00", "endDate": "2026-11-15 00:00:00", "curWeek": false },
+    { "serialNumber": 11, "startDate": "2026-11-16 00:00:00", "endDate": "2026-11-22 00:00:00", "curWeek": false },
+    { "serialNumber": 12, "startDate": "2026-11-23 00:00:00", "endDate": "2026-11-29 00:00:00", "curWeek": false },
+    { "serialNumber": 13, "startDate": "2026-11-30 00:00:00", "endDate": "2026-12-06 00:00:00", "curWeek": false },
+    { "serialNumber": 14, "startDate": "2026-12-07 00:00:00", "endDate": "2026-12-13 00:00:00", "curWeek": false },
+    { "serialNumber": 15, "startDate": "2026-12-14 00:00:00", "endDate": "2026-12-20 00:00:00", "curWeek": false },
+    { "serialNumber": 16, "startDate": "2026-12-21 00:00:00", "endDate": "2026-12-27 00:00:00", "curWeek": false },
+    { "serialNumber": 17, "startDate": "2026-12-28 00:00:00", "endDate": "2027-01-03 00:00:00", "curWeek": false },
+    { "serialNumber": 18, "startDate": "2027-01-04 00:00:00", "endDate": "2027-01-10 00:00:00", "curWeek": false }
+  ],
+  "weeksFailed": false,
+  "arrangedList": [
+    {
+      "courseCode": "MATH101",
+      "courseName": "高等数学",
+      "teachClassId": "TC01",
+      "dayOfWeek": 1,
+      "beginSection": 9,
+      "endSection": 10,
+      "beginTime": "08:30",
+      "endTime": "10:10",
+      "week": "111111111111111100",
+      "campusName": "龙泉校区",
+      "placeName": "博学楼201",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "1-16周 <a>张三</a> 博学楼201" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    },
+    {
+      "courseCode": "MATH101",
+      "courseName": "高等数学",
+      "teachClassId": "TC01",
+      "dayOfWeek": 3,
+      "beginSection": 3,
+      "endSection": 4,
+      "beginTime": "10:30",
+      "endTime": "12:10",
+      "week": "111111111111111100",
+      "campusName": "龙泉校区",
+      "placeName": "博学楼201",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "1-16周 <a>李四</a> 博学楼201" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    },
+    {
+      "courseCode": "PE101",
+      "courseName": "大学体育",
+      "teachClassId": "TC02",
+      "dayOfWeek": 2,
+      "beginSection": 7,
+      "endSection": 8,
+      "beginTime": "16:00",
+      "endTime": "17:40",
+      "week": "111111111111111100",
+      "campusName": "新都校区",
+      "placeName": "新都校区 体育馆",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "1-16周 <a>赵教练</a>" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    },
+    {
+      "courseCode": "PHY102",
+      "courseName": "物理实验",
+      "teachClassId": "TC03",
+      "dayOfWeek": 4,
+      "beginSection": 5,
+      "endSection": 6,
+      "beginTime": "14:00",
+      "endTime": "15:40",
+      "week": "010101010000000000",
+      "campusName": "龙泉校区",
+      "placeName": "实验楼301",
+      "tags": ["实"],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "2-8周(双) <a>王五(副教授)</a> 实验楼301" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    }
+  ],
+  "skippedWeeks": []
+}

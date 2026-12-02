@@ -1,0 +1,92 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "学校课表页面未提供教学周历，开学日期已按学期锚点推算为 2026-09-07，请在「学期管理」里核对",
+    "教务页面没有给出学期总周数，已按 20 周计，请在「学期管理」里核对",
+    "节次时间按教务页面每大节的起止时间均分推算，学校如有课间调整，请在「学期管理」里核对",
+    "有 1 门课没给上课教师（例如 创新实践）：已照常导入，教师暂时空着，可在「编辑课程」里补上"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:20", "end": "09:05" },
+        { "periodIndex": 2, "start": "09:10", "end": "09:55" },
+        { "periodIndex": 3, "start": "10:15", "end": "11:00" },
+        { "periodIndex": 4, "start": "11:05", "end": "11:50" },
+        { "periodIndex": 5, "start": "14:00", "end": "14:45" },
+        { "periodIndex": 6, "start": "14:50", "end": "15:35" }
+      ],
+      "courses": [
+        {
+          "name": "工程力学",
+          "teacher": "陈老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "知行楼102"
+            }
+          ]
+        },
+        {
+          "name": "道路勘测",
+          "teacher": "周老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 9,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "知行楼103"
+            }
+          ]
+        },
+        {
+          "name": "创新实践",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 4,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "双创中心301"
+            }
+          ]
+        },
+        {
+          "name": "桥梁工程",
+          "teacher": "吴老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 5,
+              "endPeriod": 6,
+              "startWeek": 1,
+              "endWeek": 12,
+              "weekType": "ALL",
+              "location": "明德楼308"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

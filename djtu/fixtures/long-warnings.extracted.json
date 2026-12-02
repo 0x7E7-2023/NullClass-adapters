@@ -1,0 +1,63 @@
+{
+  "year": "46",
+  "term": "2",
+  "today": "2026-09-10",
+  "campusChoice": 0,
+  "bigSections": [],
+  "slotTexts": [
+    "节次",
+    "第1节 08:00 - 08:45",
+    "第2节 08:50 - 09:35",
+    "第3节 10:00 - 10:45",
+    "第4节 10:50 - 11:35",
+    "第5节 13:30 - 14:15",
+    "第6节 14:20 - 15:05",
+    "第7节 15:25 - 16:10",
+    "第8节 16:15 - 17:00",
+    "第9节 18:00 - 18:45",
+    "第10节 18:46 - 19:30",
+    "第11节 19:35 - 20:20"
+  ],
+  "weekInfo": {
+    "weekOptions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    "currentWeek": 1,
+    "td0Text": "2026-08-31"
+  },
+  "courses": [
+    {
+      "name": "超长名称一二三四五六七八九十甲乙丙丁戊己庚辛",
+      "teachers": ["未知教师"],
+      "blocks": [{ "weekText": "1-16周", "dayText": "星期一", "sectionText": "1-2节", "location": "暂无教室" }]
+    },
+    {
+      "name": "超长名称二二三四五六七八九十甲乙丙丁戊己庚辛",
+      "teachers": ["待定"],
+      "blocks": [{ "weekText": "1-8周", "dayText": "星期二", "sectionText": "1-2节", "location": "无" }]
+    },
+    {
+      "name": "超长名称三二三四五六七八九十甲乙丙丁戊己庚辛",
+      "teachers": ["暂无"],
+      "blocks": [{ "weekText": "1-8周", "dayText": "星期三", "sectionText": "1-2节", "location": "未知地点" }]
+    },
+    {
+      "name": "超长名称四二三四五六七八九十甲乙丙丁戊己庚辛",
+      "teachers": [],
+      "blocks": [{ "weekText": "1-8周", "dayText": "星期四", "sectionText": "1-2节", "location": "" }]
+    },
+    {
+      "name": "长周次与备注课程",
+      "teachers": ["赵老师"],
+      "blocks": [
+        { "weekText": "很长很长的一段根本看不懂的周次描述写法测试超过二十字", "dayText": "星期五", "sectionText": "1-2节", "location": "主101" },
+        { "weekText": "1-10周(这是一个超级无敌长的教学备注说明文字超过二十字)", "dayText": "星期五", "sectionText": "3-4节", "location": "主102" },
+        { "weekText": "1-8周", "dayText": "星期八", "sectionText": "5-6节", "location": "主103" },
+        { "weekText": "1-8周", "dayText": "星期五", "sectionText": "25节", "location": "主104" }
+      ]
+    },
+    {
+      "name": "无时间超长名称实践环节一二三四五六七八九十甲乙丙丁",
+      "teachers": [],
+      "blocks": []
+    }
+  ]
+}

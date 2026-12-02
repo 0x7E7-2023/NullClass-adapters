@@ -1,0 +1,24 @@
+{
+  "semester": {
+    "yearTermID": "20261",
+    "yearTermName": "2026-2027学年第一学期",
+    "beginDate": "2026-08-31",
+    "beginWeek": 1,
+    "endWeek": 35,
+    "currYearTerm": 1
+  },
+  "items": [
+    {
+      "courName": "夜间工程实训",
+      "teachers": ["周老师"],
+      "roomId": "计算中心501",
+      "weekDay": 4,
+      "startSection": 12,
+      "endSection": 15,
+      "weekBegin": 1,
+      "weekEnd": 16,
+      "lessType": "全周"
+    }
+  ],
+  "now": "2026-09-01"
+}

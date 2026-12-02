@@ -1,0 +1,59 @@
+{
+  "specVersion": 1,
+  "key": "huat",
+  "name": "湖北汽车工业学院",
+  "initial": "H",
+  "version": "1.0.0",
+  "author": "上游 老考滤一下（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://cas.huat.edu.cn/authserver/login?service=http%3A%2F%2Fneweas.huat.edu.cn%2Flogin",
+  "scheduleUrlHint": "http://neweas.huat.edu.cn/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [
+    "neweas.huat.edu.cn"
+  ],
+  "fixtures": [
+    {
+      "name": "合成用例：basic-autumn · 秋季 11 节表（14:00 起）、2026-08-31 开学日与 20 周、多教师拼接、单周次课及同课连堂合并",
+      "extracted": "fixtures/basic-autumn.extracted.json",
+      "expected": "fixtures/basic-autumn.expected.json"
+    },
+    {
+      "name": "合成用例：summer-season-and-merge · 夏季 11 节表（14:30 起）、2026-03-04 回退周一 2026-03-02、18 周学期、重叠节次合并、不同教师不合并与同师不同教室分块",
+      "extracted": "fixtures/summer-season-and-merge.extracted.json",
+      "expected": "fixtures/summer-season-and-merge.expected.json"
+    },
+    {
+      "name": "合成用例：weeks-types-and-over30 · 全周/单周/双周/单/双/空/未知 lessType 展开、单周奇偶冲突跳过、部分超 30 周截断抬高至 30 及全超 30 周跳过提醒",
+      "extracted": "fixtures/weeks-types-and-over30.extracted.json",
+      "expected": "fixtures/weeks-types-and-over30.expected.json"
+    },
+    {
+      "name": "合成用例：period-h3 · 超 11 节 H3 补齐（第 12 节沿用内置 12 节 21:15-22:00、第 13 至 14 节顺推、第 15 节越 23:59 截停提醒）与学期 35 周截顶为 30 周",
+      "extracted": "fixtures/period-h3.extracted.json",
+      "expected": "fixtures/period-h3.expected.json"
+    },
+    {
+      "name": "合成用例：start-date-fallbacks · 缺学期名与非法开学日期 2026-02-30 及缺学期周数时按 now 2026-10-14 推算学期名称与周一 2026-10-12 及 20 周并提醒",
+      "extracted": "fixtures/start-date-fallbacks.extracted.json",
+      "expected": "fixtures/start-date-fallbacks.expected.json"
+    },
+    {
+      "name": "合成用例：placeholders-messy · 缺学期名按 yearTermID 20252 推算夏季学期与周一 2026-02-16、缺课名跳过、错星期/错节次/错周次计数跳过、占位词转 null 与数字教室 1-101 保留",
+      "extracted": "fixtures/placeholders-messy.extracted.json",
+      "expected": "fixtures/placeholders-messy.expected.json"
+    },
+    {
+      "name": "合成用例：long-warnings · 超过 20 字的长课名与未知单双周说明进提醒前经 shortName 截到 20 字且每条提醒不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：overflow · 触发 22 条核对提示，保留前 19 条，第 20 条替换为「另有 3 条核对提示没有显示，请以教务系统为准核对」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

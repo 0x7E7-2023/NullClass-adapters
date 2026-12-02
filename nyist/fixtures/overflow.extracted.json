@@ -1,0 +1,80 @@
+{
+  "term": {
+    "code": "2026-2027-1",
+    "text": ""
+  },
+  "rows": [
+    {
+      "kcmc": "正常课甲",
+      "tmc": "待定",
+      "croommc": "待定",
+      "xingqi": "1",
+      "djc": "11",
+      "zcstr": "1-4"
+    },
+    {
+      "kcmc": "正常课乙",
+      "tmc": "李老师",
+      "croommc": "1号楼",
+      "xingqi": "1",
+      "djc": "14",
+      "zcstr": "第3-4节,(1)1-4周(3组),31周"
+    },
+    {
+      "kcmc": "正常课丙",
+      "tmc": "王老师",
+      "croommc": "2号楼",
+      "xingqi": "2",
+      "djc": "1",
+      "zcstr": "4(单)"
+    },
+    {
+      "kcmc": "正常课丁",
+      "tmc": "张老师",
+      "croommc": "3号楼",
+      "xingqi": "3",
+      "djc": "1",
+      "zcstr": "单"
+    },
+    {
+      "kcmc": "",
+      "tmc": "张老师",
+      "croommc": "3号楼",
+      "xingqi": "4",
+      "djc": "1",
+      "zcstr": "1-4"
+    },
+    {
+      "kcmc": "坏星期课",
+      "tmc": "张老师",
+      "croommc": "3号楼",
+      "xingqi": "9",
+      "djc": "1",
+      "zcstr": "1-4"
+    },
+    {
+      "kcmc": "坏节次课",
+      "tmc": "张老师",
+      "croommc": "3号楼",
+      "xingqi": "4",
+      "djc": "25",
+      "zcstr": "1-4"
+    },
+    {
+      "kcmc": "超周课",
+      "tmc": "张老师",
+      "croommc": "3号楼",
+      "xingqi": "5",
+      "djc": "1",
+      "zcstr": "35"
+    }
+  ],
+  "weekData": {
+    "slots": [
+      { "jc": "1", "kssj": "10:00", "jssj": "09:00" }
+    ],
+    "weeks": [
+      { "zc": 1, "minrq": "2027-03-01 00:00:00" }
+    ]
+  }
+}

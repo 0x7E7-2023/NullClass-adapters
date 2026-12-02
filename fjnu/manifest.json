@@ -1,0 +1,57 @@
+{
+  "specVersion": 1,
+  "key": "fjnu",
+  "name": "福建师范大学（研究生）",
+  "initial": "F",
+  "version": "1.0.0",
+  "author": "上游 Hui0069（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://gedu.fjnu.edu.cn/cas/login?service=https%3A%2F%2Fgedu.fjnu.edu.cn%2Findex",
+  "scheduleUrlHint": "https://gedu.fjnu.edu.cn/index#/timeTable",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：basic · 12 节表（08:20-22:00）、rowspan 与 displaynone 占位格、同格多块、校区教室拼接与连续节合并",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：custom-col-and-missing-term · 第 8 列自定课程跳过并提醒（含超长课名截短）、缺学期按 now（2026-10-14）推算",
+      "extracted": "fixtures/custom-col-and-missing-term.extracted.json",
+      "expected": "fixtures/custom-col-and-missing-term.expected.json"
+    },
+    {
+      "name": "合成用例：weeks-forms · 全部/单/双/单周/双周与斜杠顿号波浪线区间、前后缀粘合、共N周剥离、单双交集为空跳过及超 30 周丢弃",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：period-h3 · 7 列表头、内置 12 节（22:00 结束）、第 13-14 节顺推（22:05-22:50 / 22:55-23:40）与第 15 节越 23:59 截停",
+      "extracted": "fixtures/period-h3.extracted.json",
+      "expected": "fixtures/period-h3.expected.json"
+    },
+    {
+      "name": "合成用例：placeholders-and-malformed · 校区/教室占位词先过滤再拼接、缺师缺地转 null、数字教室 3-204 保留、缺字段/重复键/表外块计数提醒",
+      "extracted": "fixtures/placeholders-and-malformed.extracted.json",
+      "expected": "fixtures/placeholders-and-malformed.expected.json"
+    },
+    {
+      "name": "合成用例：term-raise-and-merge · 第二学期锚定 2027-03-01、第 22 周抬高总周数至 22、同课不同师不合并、重叠合并与周次并集去重",
+      "extracted": "fixtures/term-raise-and-merge.extracted.json",
+      "expected": "fixtures/term-raise-and-merge.expected.json"
+    },
+    {
+      "name": "合成用例：long-warnings · 缺师/缺地/跳过/自定/交集为空长课名、长括号备注与长歧义周次全部经 shortName 截到 20 字且每条不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：overflow · 真实触发 21 条不同提醒，前 19 条正常展示，第 20 条替换为「另有 2 条提醒未列出」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

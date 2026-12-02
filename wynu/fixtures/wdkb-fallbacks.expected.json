@@ -1,0 +1,53 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "没能读到教务标记的当前学期，已按学期列表第 1 项导入（2026-2027学年第一学期），请核对学年学期",
+    "没能从教务读到开学日期，第 1 周已按本机日期所在周的周一推算为 2026-11-02，请在学期管理里核对",
+    "教务没有给出学期总周数，已按 20 周导入，请在学期管理里核对",
+    "课表里有第 30 周的课，超过原定的 20 周，学期总周数已按 30 周导入，请在学期管理里核对",
+    "教务给出的节次时间不完整或有冲突，已按学校默认的 13 节节次时间导入（第 1 节 08:00-08:45，第 13 节 21:20-22:05），请在学期管理里核对",
+    "没能取到调课记录，课表没有扣除调课变动，请以教务为准核对",
+    "有 1 门课没给上课教师、1 门课没给上课地点（例如 大学体育）：已照常导入，空着的项可在「编辑课程」里补上",
+    "有 2 个周次超过第 30 周，超出的部分没有导入"
+  ],
+  "terms": [{
+    "name": "2026-2027学年第一学期",
+    "firstDay": "2026-11-02",
+    "totalWeeks": 30,
+    "periodTimes": [
+      { "periodIndex": 1, "start": "08:00", "end": "08:45" },
+      { "periodIndex": 2, "start": "08:55", "end": "09:40" },
+      { "periodIndex": 3, "start": "09:55", "end": "10:40" },
+      { "periodIndex": 4, "start": "10:55", "end": "11:40" },
+      { "periodIndex": 5, "start": "11:50", "end": "12:35" },
+      { "periodIndex": 6, "start": "14:00", "end": "14:45" },
+      { "periodIndex": 7, "start": "14:55", "end": "15:40" },
+      { "periodIndex": 8, "start": "15:55", "end": "16:40" },
+      { "periodIndex": 9, "start": "16:55", "end": "17:40" },
+      { "periodIndex": 10, "start": "17:50", "end": "18:35" },
+      { "periodIndex": 11, "start": "19:30", "end": "20:15" },
+      { "periodIndex": 12, "start": "20:25", "end": "21:10" },
+      { "periodIndex": 13, "start": "21:20", "end": "22:05" }
+    ],
+    "courses": [
+      {
+        "name": "线性代数",
+        "teacher": "孙八",
+        "note": null,
+        "blocks": [
+          { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 30, "weekType": "ALL", "location": "博雅楼201" }
+        ]
+      },
+      {
+        "name": "大学体育",
+        "teacher": null,
+        "note": null,
+        "blocks": [
+          { "dayOfWeek": 2, "startPeriod": 5, "endPeriod": 6, "startWeek": 1, "endWeek": 8, "weekType": "ALL", "location": null }
+        ]
+      }
+    ]
+  }]
+}

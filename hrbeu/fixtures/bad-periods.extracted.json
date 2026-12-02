@@ -1,0 +1,13 @@
+{
+  "term": { "name": "2026-2027学年第一学期", "selection": "current", "startDate": "2026-09-09", "totalWeeks": "35" },
+  "today": "2026-11-03",
+  "courseRows": [
+    { "KBID": "B1", "KCM": "自动控制原理", "SKJS": "林一", "JASMC": "21B108", "SKXQ": 2, "KSJC": 1, "JSJC": 2, "SKZC": "1111111111111111" }
+  ],
+  "experimentRows": [],
+  "changeRows": [],
+  "periodRows": [
+    { "DM": "1", "KSSJ": "08:00", "JSSJ": "09:00" },
+    { "DM": "2", "KSSJ": "08:50", "JSSJ": "09:35" }
+  ]
+}

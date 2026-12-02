@@ -1,0 +1,33 @@
+{
+  "term": { "name": "2026-2027学年第一学期", "selection": "current", "startDate": "2026-09-07", "totalWeeks": "20" },
+  "today": "2026-11-03",
+  "courseRows": [
+    { "KBID": "O1", "KCM": "高等数学", "SKJS": "张三", "JASMC": "21B101", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "SKZC": "1111111111111111" }
+  ],
+  "experimentRows": [],
+  "changeRows": [
+    { "KBID": "U1", "KCM": "补课1", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U2", "KCM": "补课2", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U3", "KCM": "补课3", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U4", "KCM": "补课4", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U5", "KCM": "补课5", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U6", "KCM": "补课6", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U7", "KCM": "补课7", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U8", "KCM": "补课8", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U9", "KCM": "补课9", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U10", "KCM": "补课10", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U11", "KCM": "补课11", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U12", "KCM": "补课12", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U13", "KCM": "补课13", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U14", "KCM": "补课14", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U15", "KCM": "补课15", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U16", "KCM": "补课16", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U17", "KCM": "补课17", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U18", "KCM": "补课18", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U19", "KCM": "补课19", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U20", "KCM": "补课20", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U21", "KCM": "补课21", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" },
+    { "KBID": "U22", "KCM": "补课22", "SKZC": "1", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "TKLXDM": "02" }
+  ],
+  "periodRows": null
+}

@@ -1,0 +1,25 @@
+{
+  "today": "2026-09-10",
+  "term": {
+    "id": "301",
+    "label": null,
+    "pickedBy": "first"
+  },
+  "semesters": [
+    { "id": "301", "label": "A", "selected": false },
+    { "id": "302", "label": "B", "selected": false },
+    { "id": "303", "label": "C", "selected": false }
+  ],
+  "semesterMeta": null,
+  "lessons": [
+    {
+      "courseName": "毕业论文指导",
+      "teacher": "林教授",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1~22周 星期一 1~2节 狮子山 文学院 301"
+        }
+      }
+    }
+  ]
+}

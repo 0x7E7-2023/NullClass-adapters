@@ -1,0 +1,76 @@
+{
+  "semester": {
+    "code": "2026-2027-1",
+    "ksrq": "2026-09-02",
+    "source": "current"
+  },
+  "items": [
+    {
+      "weekCode": "8",
+      "courses": [
+        {
+          "courseName": "错星期课",
+          "teacherName": "甲",
+          "classroomName": "101",
+          "time": "1,2",
+          "weeks": "1-8"
+        }
+      ]
+    },
+    {
+      "weekCode": "2",
+      "courses": [
+        {
+          "courseName": "",
+          "teacherName": "乙",
+          "classroomName": "102",
+          "time": "1,2",
+          "weeks": "1-8"
+        },
+        {
+          "courseName": "待定试验课",
+          "teacherName": "丙",
+          "classroomName": "103",
+          "time": "<待定>",
+          "weeks": "1-8"
+        },
+        {
+          "courseName": "逆序节次课",
+          "teacherName": "丁",
+          "classroomName": "104",
+          "time": "4-2",
+          "weeks": "1-8"
+        },
+        {
+          "courseName": "教室周次混淆课",
+          "teacherName": "戊",
+          "classroomName": "105",
+          "time": "1,2",
+          "weeks": "3-204"
+        },
+        {
+          "courseName": "超周次课程",
+          "teacherName": "己",
+          "classroomName": "106",
+          "time": "3,4",
+          "weeks": "31-35周"
+        },
+        {
+          "courseName": "人工智能导论",
+          "teacherName": "未知教师",
+          "classroomName": "暂无教室",
+          "time": "1,2",
+          "weeks": "1-16"
+        },
+        {
+          "courseName": "机器学习",
+          "teacherName": "<待定>",
+          "classroomName": "未指定",
+          "time": "3,4",
+          "weeks": "1-12"
+        }
+      ]
+    }
+  ],
+  "now": "2026-09-02"
+}

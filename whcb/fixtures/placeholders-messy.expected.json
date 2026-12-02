@@ -1,0 +1,73 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "页面里没有写明学年学期名称，已先按「当前学期」导入，请在「学期管理」里改名",
+    "教务课表页面没有给出开学日期，第 1 周已按本周周一（2026-11-02）推算，请在「学期管理」里核对",
+    "教务课表页面没有给出学期总周数，已按 20 周导入，请在「学期管理」里核对",
+    "课表按固定的 12 节节次时间导入（第 1 节 08:10~08:55，第 12 节 19:55~20:40），学校如有调整请在「学期管理」里核对",
+    "有 2 门课没给上课教师、2 门课没给上课地点（例如 大学物理、大学化学）：已照常导入，空着的项可在「编辑课程」里补上",
+    "有 4 个周次超过第 30 周，超出的部分没有导入",
+    "有 1 条上课安排缺少课程名称，已跳过，如发现少课请核对教务课表",
+    "上课安排「缺周次课」因缺少有效周次已跳过，请对照教务核对",
+    "上课安排「超周丢弃课」因周次全部超过第 30 周已跳过，请对照教务核对",
+    "上课安排「非法星期课」因星期不在 1 至 7 范围内已跳过，请对照教务核对",
+    "上课安排「超节次课」因缺少有效节次或节次超出 1 至 20 节已跳过，请对照教务核对"
+  ],
+  "terms": [
+    {
+      "name": "当前学期",
+      "firstDay": "2026-11-02",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:10", "end": "08:55" },
+        { "periodIndex": 2, "start": "09:05", "end": "09:50" },
+        { "periodIndex": 3, "start": "10:10", "end": "10:55" },
+        { "periodIndex": 4, "start": "11:05", "end": "11:50" },
+        { "periodIndex": 5, "start": "12:00", "end": "12:45" },
+        { "periodIndex": 6, "start": "13:05", "end": "13:50" },
+        { "periodIndex": 7, "start": "14:00", "end": "14:45" },
+        { "periodIndex": 8, "start": "14:55", "end": "15:40" },
+        { "periodIndex": 9, "start": "16:00", "end": "16:45" },
+        { "periodIndex": 10, "start": "16:55", "end": "17:40" },
+        { "periodIndex": 11, "start": "19:00", "end": "19:45" },
+        { "periodIndex": 12, "start": "19:55", "end": "20:40" }
+      ],
+      "courses": [
+        {
+          "name": "大学物理",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "大学化学",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

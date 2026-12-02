@@ -1,0 +1,216 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "已按教务系统默认选中的学期（2026-2027学年第一学期）导入；要导入别的学期，请在教务系统里切到那个学期再点「提取课表」",
+    "教务系统没有给出开学日期，第 1 周按「第一学期 = 9 月 1 日所在周的周一」推算为 2026-08-31，请在学期管理里核对成学校实际开学日",
+    "课表里有第 22 周的课，超过 20 周，学期总周数已按 22 周导入，如与实际不符可在学期管理里改",
+    "节次时间已按秋冬时间（下午第 5 至 8 节 14:00 至 17:35）导入；学校换季到春夏时下午第 5 至 8 节会推迟半小时，届时请在学期管理里调整",
+    "有 1 处括号里只写了纯数字（如「(1)」「(1-2)」）：那是教学班序号不是周次，已忽略，请核对这几门课的周次",
+    "有 2 处周次里的括号备注（如「(3学分)」）不是周次，已忽略，请核对这几门课的周次",
+    "有 5 个周次超出 1-30 周，已丢弃（教务给出的周次不正常）",
+    "有 1 处周次里「单」「双」同时出现（如「1-16周(单双周)」），已按每周都上处理，请核对",
+    "有 1 处周次起止写反了（已自动按从小到大排列），请核对这几门课的周次"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 22,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:45" },
+        { "periodIndex": 2, "start": "08:50", "end": "09:35" },
+        { "periodIndex": 3, "start": "10:00", "end": "10:45" },
+        { "periodIndex": 4, "start": "10:50", "end": "11:35" },
+        { "periodIndex": 5, "start": "14:00", "end": "14:45" },
+        { "periodIndex": 6, "start": "14:50", "end": "15:35" },
+        { "periodIndex": 7, "start": "16:00", "end": "16:45" },
+        { "periodIndex": 8, "start": "16:50", "end": "17:35" },
+        { "periodIndex": 9, "start": "19:00", "end": "19:45" },
+        { "periodIndex": 10, "start": "19:50", "end": "20:35" }
+      ],
+      "courses": [
+        {
+          "name": "课A",
+          "teacher": "师1",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "室1" }
+          ]
+        },
+        {
+          "name": "课B",
+          "teacher": "师1",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "室1" },
+            { "dayOfWeek": 1, "startPeriod": 3, "endPeriod": 4, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "室1" }
+          ]
+        },
+        {
+          "name": "课C",
+          "teacher": "师1",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 5, "endPeriod": 6, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "室1" },
+            { "dayOfWeek": 1, "startPeriod": 5, "endPeriod": 6, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "室1" }
+          ]
+        },
+        {
+          "name": "课D",
+          "teacher": "师1",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 7, "endPeriod": 8, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "室1" },
+            { "dayOfWeek": 1, "startPeriod": 7, "endPeriod": 8, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "室1" }
+          ]
+        },
+        {
+          "name": "课E",
+          "teacher": "师2",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "室2" },
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "室2" }
+          ]
+        },
+        {
+          "name": "课F",
+          "teacher": "师2",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "室2" }
+          ]
+        },
+        {
+          "name": "课G",
+          "teacher": "师2",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 5, "endPeriod": 6, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "室2" },
+            { "dayOfWeek": 2, "startPeriod": 5, "endPeriod": 6, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "室2" }
+          ]
+        },
+        {
+          "name": "课H",
+          "teacher": "师2",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 7, "endPeriod": 8, "startWeek": 1, "endWeek": 9, "weekType": "ODD", "location": "室2" },
+            { "dayOfWeek": 2, "startPeriod": 7, "endPeriod": 8, "startWeek": 10, "endWeek": 16, "weekType": "ALL", "location": "室2" }
+          ]
+        },
+        {
+          "name": "课I",
+          "teacher": "师3",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "室3" },
+            { "dayOfWeek": 3, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "ALL", "location": "室3" }
+          ]
+        },
+        {
+          "name": "课J",
+          "teacher": "师3",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 3, "weekType": "ALL", "location": "室3" },
+            { "dayOfWeek": 3, "startPeriod": 3, "endPeriod": 4, "startWeek": 6, "endWeek": 8, "weekType": "EVEN", "location": "室3" }
+          ]
+        },
+        {
+          "name": "课K",
+          "teacher": "师3",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 5, "endPeriod": 6, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "室3" },
+            { "dayOfWeek": 3, "startPeriod": 5, "endPeriod": 6, "startWeek": 10, "endWeek": 10, "weekType": "ALL", "location": "室3" }
+          ]
+        },
+        {
+          "name": "课L",
+          "teacher": "师3",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 7, "endPeriod": 8, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": "室3" }
+          ]
+        },
+        {
+          "name": "课M",
+          "teacher": "师4",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "室4" }
+          ]
+        },
+        {
+          "name": "课N",
+          "teacher": "师4",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 3, "endPeriod": 4, "startWeek": 10, "endWeek": 16, "weekType": "ALL", "location": "室4" }
+          ]
+        },
+        {
+          "name": "课O",
+          "teacher": "师4",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 5, "endPeriod": 6, "startWeek": 1, "endWeek": 8, "weekType": "ALL", "location": "室4" }
+          ]
+        },
+        {
+          "name": "课P",
+          "teacher": "师4",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 7, "endPeriod": 8, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": "室4" }
+          ]
+        },
+        {
+          "name": "课Q",
+          "teacher": "师5",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 8, "weekType": "ALL", "location": "室5" },
+            { "dayOfWeek": 5, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "ALL", "location": "室5" }
+          ]
+        },
+        {
+          "name": "课R",
+          "teacher": "师5",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "室5" }
+          ]
+        },
+        {
+          "name": "课S",
+          "teacher": "师5",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 5, "endPeriod": 6, "startWeek": 1, "endWeek": 2, "weekType": "ALL", "location": "室5" }
+          ]
+        },
+        {
+          "name": "课T",
+          "teacher": "师5",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 7, "endPeriod": 8, "startWeek": 2, "endWeek": 6, "weekType": "ALL", "location": "室5" }
+          ]
+        },
+        {
+          "name": "课U",
+          "teacher": "师5",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 9, "endPeriod": 10, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "室5" },
+            { "dayOfWeek": 5, "startPeriod": 9, "endPeriod": 10, "startWeek": 10, "endWeek": 22, "weekType": "EVEN", "location": "室5" }
+          ]
+        }
+      ]
+    }
+  ]
+}

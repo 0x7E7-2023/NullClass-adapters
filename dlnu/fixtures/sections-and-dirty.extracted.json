@@ -1,0 +1,90 @@
+{
+  "term": {
+    "id": "2026-2027-1",
+    "name": "2026-2027学年第一学期",
+    "source": "current",
+    "count": 1
+  },
+  "campus": {
+    "id": "01",
+    "name": "开发区校区",
+    "source": "only",
+    "count": 1
+  },
+  "today": "2026-09-07",
+  "firstWeekDates": [
+    "2026-09-07"
+  ],
+  "teachingWeeks": {
+    "count": 20,
+    "maxWeek": 20
+  },
+  "rows": [
+    {
+      "courseName": "区间展开课",
+      "teacherName": "未知教师",
+      "location": "待定",
+      "classWeekDetails": "1-12周",
+      "classTime": "10104"
+    },
+    {
+      "courseName": "散列节次课",
+      "teacherName": "暂无老师",
+      "location": "暂无教室",
+      "classWeekDetails": "1-8周",
+      "classTime": "2010305"
+    },
+    {
+      "courseName": "多段详情课",
+      "teacherName": "钱老师",
+      "location": "实验楼A1",
+      "classWeekDetails": "2-10周",
+      "weekNoteDetail": "301, 302; 403、404",
+      "classTime": "30102"
+    },
+    {
+      "courseName": "回落编码课",
+      "teacherName": "孙老师",
+      "location": "无",
+      "classWeekDetails": "1-6周",
+      "weekNoteDetail": "501, bad",
+      "classTime": "50304"
+    },
+    {
+      "courseName": "",
+      "teacherName": "赵老师",
+      "location": "D101",
+      "classWeekDetails": "1-8周",
+      "classTime": "10506"
+    },
+    {
+      "courseName": "未知课程",
+      "teacherName": "赵老师",
+      "location": "D102",
+      "classWeekDetails": "1-8周",
+      "classTime": "10708"
+    },
+    {
+      "courseName": "缺节次课",
+      "teacherName": "李老师",
+      "location": "D103",
+      "classWeekDetails": "1-8周",
+      "weekNoteDetail": "",
+      "classTime": "12122"
+    },
+    {
+      "courseName": "全超周次课",
+      "teacherName": "周老师",
+      "location": "D104",
+      "classWeekDetails": "31-35周",
+      "classTime": "20708"
+    },
+    {
+      "courseName": "坏周次课",
+      "teacherName": "吴老师",
+      "location": "D105",
+      "classWeekDetails": "待定",
+      "classTime": "30708"
+    }
+  ]
+}

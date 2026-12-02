@@ -1,0 +1,57 @@
+{
+  "specVersion": 1,
+  "key": "cmc",
+  "name": "成都医学院",
+  "initial": "C",
+  "version": "1.0.0",
+  "author": "上游 linlinli000（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://jwweb.cmc.edu.cn/",
+  "scheduleUrlHint": "https://jwweb.cmc.edu.cn/new/student/xsgrkb/week.page",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表 · 学期取教务默认选中项，10 节节次时间照抄 businessHours，第 1 周日期取自 getDatesOfWeek，总周数默认 20 周；同师同地连堂 1-2 与 3-4 合并为 1-4、单双周行合并为全周、不同教师同名课分两条保留，完全重复行去重",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：按周场地与任选课标签 · 任选课按 kcflmc 艺术、kcdlmc 通识/专业拼后缀且不重复拼接，非任选课不加后缀；jxcdmc2 空教室名如 -3 归不用场地、畸形项跳过并计数、未覆盖 zc 周次用主地点补齐并提醒；bapjxcd=1 记不用场地且不提醒",
+      "extracted": "fixtures/venue-weeks-and-elective.extracted.json",
+      "expected": "fixtures/venue-weeks-and-elective.expected.json"
+    },
+    {
+      "name": "合成用例：周次多写法与异常行跳过 · 覆盖逗号/区间/单双前后缀/裸前置单双/整串末尾单双全局生效/共N周只剥备注/教学班序号/备注括号/超 30 周丢弃（总周数抬高至 30），并验证缺课名/越界星期/节次倒挂/全超 30 周/不可识别周次跳过并分类计数",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：节次冲突回落与 H3 顺推截停 · 同节次时间冲突时失效，课表含第 13~15 节（>12）输出内置 12 节并以 H3 顺推至第 14 节、第 15 节越过 23:59 截停并提醒，同时第 22 周课程将总周数抬高至 22",
+      "extracted": "fixtures/hours-conflict-and-h3.extracted.json",
+      "expected": "fixtures/hours-conflict-and-h3.expected.json"
+    },
+    {
+      "name": "合成用例：开学日合理性与休息行过滤 · source 为 first 时取列表首项并提醒，跨学期异常开学日被拒绝并回退到 2 月 20 日所在周周一 2027-02-15；节次表中 0 号与午休非编号休息行被跳过而保留有效 10 节；tasksFailed=true 降级提醒",
+      "extracted": "fixtures/start-date-checks.extracted.json",
+      "expected": "fixtures/start-date-checks.expected.json"
+    },
+    {
+      "name": "合成用例：占位词清洗、自定义时间核对与省略节次表 · hours 缺失且 maxPeriod<=12 时省略 periodTimes；startDateFailed 时按学期锚点推算周一；教师与地点占位词过滤后转 null（bapjxcd=1 转不用场地）；行自带 qssj/jssj 不一致与缺 pe 时提醒",
+      "extracted": "fixtures/placeholders-and-custom-time.extracted.json",
+      "expected": "fixtures/placeholders-and-custom-time.expected.json"
+    },
+    {
+      "name": "合成用例：超长动态原文截断与周一回退 · 超 20 字学期名、课名、周次原文与备注在进入 warnings 前全部由 shortName 截到 20 字内，所有提醒均不超过 200 字，周三开学日期正确回退到当周周一",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒满 20 条溢出截断 · 触发 22 条独立核对提示，前 19 条正常展示，第 20 条替换为「另有 3 条核对提示超出上限未显示，请对照教务系统核对」（N = 22 - 19）",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

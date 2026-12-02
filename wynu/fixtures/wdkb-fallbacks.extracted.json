@@ -1,0 +1,22 @@
+{
+  "mode": "wdkb",
+  "term": {
+    "name": "",
+    "code": "2026-2027-1",
+    "xn": "2026-2027",
+    "xq": "1",
+    "source": "first",
+    "startDate": "",
+    "totalWeeks": ""
+  },
+  "today": "2026-11-04",
+  "courseRows": [
+    { "KBID": "F1", "KCM": "线性代数", "SKJS": "暂无教师", "JSM": "孙八（外聘）", "JASMC": "博雅楼201", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "SKZC": "11111111111111111111111111111111" },
+    { "KBID": "F2", "KCM": "大学体育", "SKJS": "未知", "JSM": "无", "JASMC": "暂无教室", "SKXQ": 2, "KSJC": 5, "JSJC": 6, "SKZC": "11111111" }
+  ],
+  "changeRows": null,
+  "periodRows": [
+    { "DM": "1", "KSSJ": "08:00", "JSSJ": "08:45" },
+    { "DM": "3", "KSSJ": "09:55", "JSSJ": "10:40" }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "infoFailed": false,
+  "info": {
+    "termName": "2026-2027-1",
+    "schoolStartTime": "1999-01-01-长备注测试超出二十字字符截取校验",
+    "weekNum": 1,
+    "dateList": [
+      { "weekOrder": 18 }
+    ]
+  },
+  "items": [
+    {
+      "courseName": "新时代中国特色社会主义思想与当代青年发展专题研讨课程长名称甲",
+      "teacherName": "赵老师",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "101",
+      "dayOfWeek": 1,
+      "beginSection": "待定",
+      "endSection": 2,
+      "weekDescription": "011111111"
+    },
+    {
+      "courseName": "数字媒体艺术创作与视觉传达交互体验综合课程长名称丁",
+      "teacherName": "钱老师",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "102",
+      "dayOfWeek": 1,
+      "beginSection": 3,
+      "endSection": 4,
+      "weekDescription": "错误周次编码甲乙丙丁戊己庚辛壬癸子丑寅卯辰"
+    },
+    {
+      "courseName": "高等量子力学与现代物理前沿专题研究进阶导论课程长名称丙",
+      "teacherName": "孙老师",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "103",
+      "dayOfWeek": 1,
+      "beginSection": 5,
+      "endSection": 6,
+      "weekDescription": "000000000000000000000000000000011"
+    },
+    {
+      "courseName": "跨学科综合创新设计与实践应用能力培养训练课程长名称乙",
+      "teacherName": "未知",
+      "campus": "",
+      "buildingName": "暂无",
+      "classroomName": "",
+      "dayOfWeek": 2,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "011111111"
+    }
+  ],
+  "now": "2026-09-01"
+}

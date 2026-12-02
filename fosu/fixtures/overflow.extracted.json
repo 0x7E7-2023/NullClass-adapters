@@ -1,0 +1,78 @@
+{
+  "now": "2026-09-14",
+  "term": {
+    "code": null,
+    "name": null
+  },
+  "cols": 9,
+  "remarks": "期末考试周不排课",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "text": "星期二", "parts": [] },
+      { "col": 2, "span": 1, "text": "星期三", "parts": [] },
+      { "col": 3, "span": 1, "text": "星期四", "parts": [] },
+      { "col": 4, "span": 1, "text": "星期一", "parts": [] },
+      { "col": 5, "span": 1, "text": "星期一", "parts": [] },
+      { "col": 6, "span": 1, "text": "星期一", "parts": [] },
+      { "col": 7, "span": 1, "text": "星期五", "parts": [] },
+      { "col": 8, "span": 1, "text": "星期一", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第一大节", "parts": [] },
+      {
+        "col": 4,
+        "span": 2,
+        "text": "",
+        "parts": [
+          "缺师课<br/><font title=\"周次(节次)\">1-35(周)(1)(实验)</font><br/><font title=\"教室\">教学楼101[01-02]节</font>"
+        ]
+      },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "晚课A<br/><font title=\"老师\">张老师</font><br/><font title=\"周次(节次)\">1-16(周)</font><br/><font title=\"教室\">教学楼102[15-16]节</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "晚课B<br/><font title=\"老师\">李老师</font><br/><font title=\"周次(节次)\">1-16(周)[17节]</font><br/><font title=\"教室\">教学楼103</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "悬空课<br/><font title=\"老师\">王老师</font>---------------------无周次课<br/><font title=\"周次(节次)\">暂无</font>"
+        ]
+      },
+      {
+        "col": 7,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "孤立标记课<br/><font title=\"周次(节次)\">单</font>---------------------歧义课<br/><font title=\"老师\">陈老师</font><br/><font title=\"周次(节次)\">1-8(单双)[03-04节]</font><br/><font title=\"教室\">教学楼104</font>"
+        ]
+      },
+      {
+        "col": 6,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "游离格<br/><font title=\"老师\">赵老师</font><br/><font title=\"周次(节次)\">1-16(周)[03-04节]</font>"
+        ]
+      },
+      {
+        "span": 1,
+        "text": "",
+        "parts": []
+      }
+    ]
+  ]
+}

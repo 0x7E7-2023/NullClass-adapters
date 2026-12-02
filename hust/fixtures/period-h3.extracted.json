@@ -1,0 +1,22 @@
+{
+  "academicYear": 2025,
+  "semester": 1,
+  "termCode": "20251",
+  "today": "2025-09-01",
+  "courses": [
+    {
+      "KCMC": "晚间综合实验",
+      "tr": [
+        {
+          "XQS": "4",
+          "QSJC": "13",
+          "JSJC": "15",
+          "QSZC": "1",
+          "JSZC": "16",
+          "XM": "周老师",
+          "JSMC": "计算中心 501"
+        }
+      ]
+    }
+  ]
+}

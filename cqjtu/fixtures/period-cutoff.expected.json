@@ -1,0 +1,67 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "学校课表页面未提供教学周历且未识别出学期代码，开学日期已按最近的周一（2026-09-14）推算，请在「学期管理」里核对",
+    "课表页上找不到学年学期信息，已按当前日期推算学期名称为「2026-2027学年第一学期」，请在「学期管理」里核对",
+    "教务页面没有给出学期总周数，已按 20 周计，请在「学期管理」里核对",
+    "节次时间按教务页面每大节的起止时间均分推算，学校如有课间调整，请在「学期管理」里核对",
+    "课表用到了第 11 节，推算出的节次时间只有 10 节，已按上一节下课后课间 5 分钟、每节 45 分钟顺推补上，请在「学期管理」里核对",
+    "课表用到了第 12 节及以后，顺推的时间会越过当天 23:59，这些节次没有补上时间（课程已导入），请在「学期管理」里补上"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-14",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:20", "end": "09:10" },
+        { "periodIndex": 2, "start": "09:10", "end": "10:00" },
+        { "periodIndex": 3, "start": "10:20", "end": "11:10" },
+        { "periodIndex": 4, "start": "11:10", "end": "12:00" },
+        { "periodIndex": 5, "start": "14:00", "end": "14:50" },
+        { "periodIndex": 6, "start": "14:50", "end": "15:40" },
+        { "periodIndex": 7, "start": "16:00", "end": "16:50" },
+        { "periodIndex": 8, "start": "16:50", "end": "17:40" },
+        { "periodIndex": 9, "start": "21:00", "end": "21:50" },
+        { "periodIndex": 10, "start": "21:50", "end": "22:40" },
+        { "periodIndex": 11, "start": "22:45", "end": "23:30" }
+      ],
+      "courses": [
+        {
+          "name": "晚课A",
+          "teacher": "张老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 11,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "明德楼101"
+            }
+          ]
+        },
+        {
+          "name": "晚课B",
+          "teacher": "李老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 12,
+              "endPeriod": 12,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "明德楼102"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

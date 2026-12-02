@@ -1,0 +1,51 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "学校课表页面未提供教学周历，开学日期已按学期锚点推算为 2026-09-07，请在「学期管理」里核对",
+    "教务页面没有给出学期总周数，已按 20 周计，请在「学期管理」里核对",
+    "未能从课表里读出有效的节次时间，已改用空课默认节次时间，请在「学期管理」里核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 20,
+      "courses": [
+        {
+          "name": "交通规划",
+          "teacher": "林老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "明德楼202"
+            }
+          ]
+        },
+        {
+          "name": "运输组织学",
+          "teacher": "徐老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "博学楼108"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

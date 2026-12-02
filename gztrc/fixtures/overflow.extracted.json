@@ -1,0 +1,83 @@
+{
+  "semester": {
+    "code": "",
+    "ksrq": "",
+    "source": "list"
+  },
+  "items": [
+    {
+      "weekCode": "9",
+      "courses": [
+        {
+          "courseName": "错星期课乙",
+          "teacherName": "乙",
+          "classroomName": "101",
+          "time": "1,2",
+          "weeks": "1-8"
+        }
+      ]
+    },
+    {
+      "weekCode": "2",
+      "courses": [
+        {
+          "courseName": "",
+          "teacherName": "空",
+          "classroomName": "102",
+          "time": "1,2",
+          "weeks": "1-8"
+        },
+        {
+          "courseName": "停排待定课甲",
+          "teacherName": "甲",
+          "classroomName": "103",
+          "time": "待定",
+          "weeks": "1-8"
+        },
+        {
+          "courseName": "错节次课丙",
+          "teacherName": "丙",
+          "classroomName": "104",
+          "time": "5-2",
+          "weeks": "1-8"
+        },
+        {
+          "courseName": "错周次课丁",
+          "teacherName": "丁",
+          "classroomName": "105",
+          "time": "1,2",
+          "weeks": "10-5周"
+        },
+        {
+          "courseName": "超周次课戊",
+          "teacherName": "戊",
+          "classroomName": "106",
+          "time": "1,2",
+          "weeks": "32-36周"
+        },
+        {
+          "courseName": "停排待定课己",
+          "teacherName": "己",
+          "classroomName": "107",
+          "time": "待定",
+          "weeks": "1-8"
+        },
+        {
+          "courseName": "错节次课庚",
+          "teacherName": "庚",
+          "classroomName": "108",
+          "time": "5-2",
+          "weeks": "1-8"
+        },
+        {
+          "courseName": "晚间实训课",
+          "teacherName": "",
+          "classroomName": "",
+          "time": "11,12,13,14",
+          "weeks": "28-32周"
+        }
+      ]
+    }
+  ],
+  "now": "2026-10-14"
+}

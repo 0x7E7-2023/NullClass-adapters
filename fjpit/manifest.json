@@ -1,0 +1,64 @@
+{
+  "specVersion": 1,
+  "key": "fjpit",
+  "name": "福建信息职业技术学院",
+  "initial": "F",
+  "version": "1.0.0",
+  "author": "上游 Panda君（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://jw.fjpit.com/#/auth/login",
+  "scheduleUrlHint": "https://jw.fjpit.com/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [
+    "jw-api.fjpit.com"
+  ],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表 · 剔除午休与晚休后节次重编号、非周一开学日回退对齐周一、同周相邻节次合并与多周切段",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：节次读取失败与部分周失败 · scheduleTimeFailed 省略节次且不折算节号、第 2 与 5 周失败提醒、缺开学日按本机日期推算周一",
+      "extracted": "fixtures/schedule-time-failed-and-partial.extracted.json",
+      "expected": "fixtures/schedule-time-failed-and-partial.expected.json"
+    },
+    {
+      "name": "合成用例：超 30 周与单双多段周次 · 总周数 32 截断到 30、第 31 周课表丢弃提醒、单周隔周与多段周次切分",
+      "extracted": "fixtures/weeks-and-over30.extracted.json",
+      "expected": "fixtures/weeks-and-over30.expected.json"
+    },
+    {
+      "name": "合成用例：休息行重编号与 H3 顺推 · 剔除午休晚休重编号为 10 节、第 11 至 14 节顺推补齐、第 15 节越 23:59 截停并提醒",
+      "extracted": "fixtures/period-h3.extracted.json",
+      "expected": "fixtures/period-h3.expected.json"
+    },
+    {
+      "name": "合成用例：异常节次时间回落 · 时间倒挂冲突整张作废且不使用错误映射折算课程节次、省略节次时间并提醒",
+      "extracted": "fixtures/invalid-timeslots-fallback.extracted.json",
+      "expected": "fixtures/invalid-timeslots-fallback.expected.json"
+    },
+    {
+      "name": "合成用例：占位词与脏数据 · 无 label 回退学期代码推导、占位词转 null 并汇总、缺课名与非法星期或节次计数跳过、同课不同教师不合并",
+      "extracted": "fixtures/placeholders-messy.extracted.json",
+      "expected": "fixtures/placeholders-messy.expected.json"
+    },
+    {
+      "name": "合成用例：缺学期信息兜底 · 缺失学期名称与代码时按当前日期推算学期名称并提醒",
+      "extracted": "fixtures/no-term-fallback.extracted.json",
+      "expected": "fixtures/no-term-fallback.expected.json"
+    },
+    {
+      "name": "合成用例：长文本提醒截短 · 超过 20 字课名在丢课提醒与缺教师地点提醒里统一截到 20 字且单条不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒满 20 条溢出 · 共 25 条核对提示保留前 19 条，第 20 条替换为「另有 6 条核对提示没有显示…」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

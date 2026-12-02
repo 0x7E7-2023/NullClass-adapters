@@ -1,0 +1,24 @@
+{
+  "semester": {
+    "yearTermID": "",
+    "yearTermName": "",
+    "beginDate": "2026-02-30",
+    "beginWeek": null,
+    "endWeek": null,
+    "currYearTerm": 1
+  },
+  "items": [
+    {
+      "courName": "编译原理",
+      "teachers": ["吴老师"],
+      "roomId": "6305",
+      "weekDay": 2,
+      "startSection": 1,
+      "endSection": 2,
+      "weekBegin": 1,
+      "weekEnd": 16,
+      "lessType": "全周"
+    }
+  ],
+  "now": "2026-10-14"
+}

@@ -1,0 +1,26 @@
+{
+  "term": {
+    "xn": "2026",
+    "xq": "0",
+    "source": "api"
+  },
+  "hasTable": true,
+  "cells": [
+    {
+      "d": 4,
+      "courses": [
+        [
+          "数据结构",
+          "周老师",
+          "1-16 [9-10]",
+          "机房401"
+        ]
+      ]
+    }
+  ],
+  "v14": {
+    "slots": [],
+    "dates": []
+  },
+  "calendar": null
+}

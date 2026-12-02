@@ -1,0 +1,74 @@
+{
+  "now": "2026-09-16",
+  "term": null,
+  "filtered": true,
+  "headerLabels": 5,
+  "mergedCells": 1,
+  "unmappedCells": 1,
+  "remarks": "期末考试周不排课",
+  "items": [
+    {
+      "day": 1,
+      "rowLabel": "01~02节",
+      "name": "缺师缺地课",
+      "tchSpans": ["01~02节", "教师：未知"],
+      "tchText": "01~02节 教师：未知",
+      "weekText": "1-35周(1)(实验)",
+      "roomText": "暂无"
+    },
+    {
+      "day": 2,
+      "rowLabel": "12~14节",
+      "name": "晚间实验",
+      "tchSpans": ["12~14节", "教师：张老师"],
+      "tchText": "12~14节 教师：张老师",
+      "weekText": "1-16周",
+      "roomText": "实验楼102"
+    },
+    {
+      "day": 3,
+      "rowLabel": "01~02节",
+      "name": "",
+      "tchSpans": ["01~02节", "教师：李老师"],
+      "tchText": "01~02节 教师：李老师",
+      "weekText": "1-16周",
+      "roomText": "教学楼101"
+    },
+    {
+      "day": 8,
+      "rowLabel": "01~02节",
+      "name": "越界星期课",
+      "tchSpans": ["01~02节", "教师：王老师"],
+      "tchText": "01~02节 教师：王老师",
+      "weekText": "1-16周",
+      "roomText": "教学楼102"
+    },
+    {
+      "day": 4,
+      "rowLabel": "03~04节",
+      "name": "无节次课",
+      "tchSpans": ["学分:2", "教师：赵老师"],
+      "tchText": "学分:2 教师：赵老师",
+      "weekText": "1-16周",
+      "roomText": "教学楼103"
+    },
+    {
+      "day": 4,
+      "rowLabel": "51~52节",
+      "name": "超节课",
+      "tchSpans": ["51~52节", "教师：钱老师"],
+      "tchText": "51~52节 教师：钱老师",
+      "weekText": "1-16周",
+      "roomText": "教学楼104"
+    },
+    {
+      "day": 5,
+      "rowLabel": "03~04节",
+      "name": "孤立标记课",
+      "tchSpans": ["03~04节", "教师：孙老师"],
+      "tchText": "03~04节 教师：孙老师",
+      "weekText": "单",
+      "roomText": "教学楼105"
+    }
+  ]
+}

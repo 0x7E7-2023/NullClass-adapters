@@ -1,0 +1,38 @@
+{
+  "semester": {
+    "yearTerm": "2026-2027-1",
+    "firstWeekDate": "09/07",
+    "weekList": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+    "failedWeeks": [],
+    "timeSlotsFailed": false
+  },
+  "timeSlots": [
+    { "sessionNum": 1, "startTime": "08:00", "endTime": "08:45" },
+    { "sessionNum": 2, "startTime": "08:55", "endTime": "09:40" },
+    { "sessionNum": 3, "startTime": "10:00", "endTime": "10:45" },
+    { "sessionNum": 4, "startTime": "10:55", "endTime": "11:40" }
+  ],
+  "events": [
+    {
+      "eventName": "高等现代计算机图形学与交互可视化导论进阶实践课程第一学期",
+      "memberName": "暂无",
+      "address": "待定",
+      "weekDay": 1,
+      "sessionStart": 1,
+      "sessionLast": 2,
+      "sessionList": [1, 2],
+      "weekList": [1, 2, 3, 4, 5, 6, 7, 8]
+    },
+    {
+      "eventName": "面向复杂系统的软件工程全周期架构设计与质量保障课程",
+      "memberName": "王老师",
+      "address": "B201",
+      "weekDay": 9,
+      "sessionStart": 3,
+      "sessionLast": 2,
+      "sessionList": [3, 4],
+      "weekList": [1, 2, 3, 4, 5, 6, 7, 8]
+    }
+  ],
+  "now": "2026-09-10"
+}

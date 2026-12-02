@@ -1,0 +1,63 @@
+{
+  "year": "",
+  "term": "",
+  "today": "2026-09-10",
+  "campusChoice": null,
+  "bigSections": [],
+  "slotTexts": [
+    "第1节 08:00 - 08:45",
+    "第3节 10:00 - 10:45"
+  ],
+  "weekInfo": {
+    "weekOptions": [],
+    "currentWeek": 0,
+    "td0Text": "2026-02-30"
+  },
+  "courses": [
+    {
+      "name": "",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "1-4周", "dayText": "星期一", "sectionText": "1-2节", "location": "R1" }]
+    },
+    {
+      "name": "A课",
+      "teachers": [],
+      "blocks": [
+        { "weekText": "1-4周", "dayText": "星期九", "sectionText": "1-2节", "location": "R2" },
+        { "weekText": "1-4周", "dayText": "星期一", "sectionText": "未知节次", "location": "R2" },
+        { "weekText": "第一周", "dayText": "星期一", "sectionText": "1-2节", "location": "R2" },
+        { "weekText": "1-4周", "dayText": "星期二", "sectionText": "12节", "location": "" }
+      ]
+    },
+    {
+      "name": "B课",
+      "teachers": ["乙"],
+      "blocks": [
+        { "weekText": "1-4周(1)", "dayText": "星期三", "sectionText": "13-14节", "location": "R3" },
+        { "weekText": "1-4周(3学分)", "dayText": "星期四", "sectionText": "15节", "location": "R4" },
+        { "weekText": "1-4周,31周", "dayText": "星期五", "sectionText": "1-2节", "location": "R5" },
+        { "weekText": "1-4周,单", "dayText": "星期六", "sectionText": "1-2节", "location": "R6" }
+      ]
+    },
+    {
+      "name": "C课",
+      "teachers": ["丙"],
+      "blocks": [
+        { "weekText": "单,1-4周", "dayText": "星期日", "sectionText": "1-2节", "location": "R7" }
+      ]
+    },
+    {
+      "name": "D课",
+      "teachers": ["丁"],
+      "blocks": [
+        { "weekText": "单", "dayText": "星期一", "sectionText": "3-4节", "location": "R8" },
+        { "weekText": "1-4周(单双)", "dayText": "星期二", "sectionText": "3-4节", "location": "R9" }
+      ]
+    },
+    {
+      "name": "毕业设计",
+      "teachers": [],
+      "blocks": []
+    }
+  ]
+}

@@ -1,0 +1,56 @@
+{
+  "term": "2026年秋季",
+  "inferredTerm": "2026-2027-1",
+  "settingFailed": false,
+  "timeSlots": [
+    { "lessonNumber": 1, "startTime": "08:00", "endTime": "08:45" },
+    { "lessonNumber": 2, "startTime": "08:55", "endTime": "09:40" },
+    { "lessonNumber": 3, "startTime": "10:00", "endTime": "10:45" },
+    { "lessonNumber": 4, "startTime": "10:55", "endTime": "11:40" },
+    { "lessonNumber": 5, "startTime": "14:00", "endTime": "14:45" },
+    { "lessonNumber": 6, "startTime": "14:55", "endTime": "15:40" },
+    { "lessonNumber": 7, "startTime": "16:00", "endTime": "16:45" },
+    { "lessonNumber": 8, "startTime": "16:55", "endTime": "17:40" },
+    { "lessonNumber": 9, "startTime": "19:00", "endTime": "19:45" },
+    { "lessonNumber": 10, "startTime": "19:55", "endTime": "20:40" }
+  ],
+  "items": [
+    {
+      "courseName": "<待定>",
+      "classTimeRange": "1-16周 周一 1-2节",
+      "teachers": ["张老师"],
+      "classroomName": "101"
+    },
+    {
+      "courseName": "空安排课",
+      "classTimeRange": "",
+      "teachers": ["李老师"],
+      "classroomName": "102"
+    },
+    {
+      "courseName": "待定状态课",
+      "classTimeRange": "待定",
+      "teachers": ["王老师"],
+      "classroomName": "103"
+    },
+    {
+      "courseName": "数字教室课",
+      "classTimeRange": "3-204 周四 1-2节",
+      "teachers": ["赵老师"],
+      "classroomName": "3-204"
+    },
+    {
+      "courseName": "自然语言处理",
+      "classTimeRange": "1-16周 周一 1-2节；1-16周 周八 3-4节；1-16周 周二 5-3节；1-16周 周三 待定",
+      "teachers": ["未知", "暂无教师"],
+      "classroomName": "待定教室"
+    },
+    {
+      "courseName": "计算机视觉",
+      "classTimeRange": "1-16周 周五 3-4节",
+      "teachers": ["<待定>"],
+      "classroomName": "无"
+    }
+  ],
+  "now": "2026-09-09"
+}

@@ -1,0 +1,130 @@
+{
+  "infoFailed": true,
+  "info": null,
+  "items": [
+    {
+      "courseName": "",
+      "teacherName": "甲",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "101",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "01111"
+    },
+    {
+      "courseName": "停排待定课甲",
+      "teacherName": "甲",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "102",
+      "dayOfWeek": 1,
+      "beginSection": "待定",
+      "endSection": 2,
+      "weekDescription": "01111"
+    },
+    {
+      "courseName": "错星期课乙",
+      "teacherName": "乙",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "103",
+      "dayOfWeek": 9,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "01111"
+    },
+    {
+      "courseName": "错节次课丙",
+      "teacherName": "丙",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "104",
+      "dayOfWeek": 1,
+      "beginSection": 5,
+      "endSection": 2,
+      "weekDescription": "01111"
+    },
+    {
+      "courseName": "错周次课丁",
+      "teacherName": "丁",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "105",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "bad"
+    },
+    {
+      "courseName": "超周次课戊",
+      "teacherName": "戊",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "106",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "000000000000000000000000000000011"
+    },
+    {
+      "courseName": "停排待定课己",
+      "teacherName": "己",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "107",
+      "dayOfWeek": 1,
+      "beginSection": "待定",
+      "endSection": 2,
+      "weekDescription": "01111"
+    },
+    {
+      "courseName": "错节次课庚",
+      "teacherName": "庚",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "108",
+      "dayOfWeek": 1,
+      "beginSection": 6,
+      "endSection": 3,
+      "weekDescription": "01111"
+    },
+    {
+      "courseName": "错周次课辛",
+      "teacherName": "辛",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "109",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "0"
+    },
+    {
+      "courseName": "大学物理",
+      "teacherName": "陈老师",
+      "campus": "朝阳校区",
+      "buildingName": "东区",
+      "classroomName": "201",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "011111111",
+      "beginTime": "09:00",
+      "endTime": "09:40"
+    },
+    {
+      "courseName": "晚间实训课",
+      "teacherName": "周老师",
+      "campus": "朝阳校区",
+      "buildingName": "实训楼",
+      "classroomName": "301",
+      "dayOfWeek": 2,
+      "beginSection": 13,
+      "endSection": 16,
+      "weekDescription": "000000000000000000000000000011111"
+    }
+  ],
+  "now": "2026-10-14"
+}

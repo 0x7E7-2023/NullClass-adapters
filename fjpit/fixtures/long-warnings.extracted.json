@@ -1,0 +1,23 @@
+{
+  "semester": {
+    "value": "2026-2027-1",
+    "label": "2026-2027学年第一学期"
+  },
+  "config": {
+    "startDate": "2026-09-07",
+    "totalWeeks": 18
+  },
+  "timeSlots": [
+    { "jcdm": 1, "jcmc": "第1节", "jcskkssj": "08:00", "jcskjssj": "08:45" },
+    { "jcdm": 2, "jcmc": "第2节", "jcskkssj": "08:55", "jcskjssj": "09:40" },
+    { "jcdm": 3, "jcmc": "第3节", "jcskkssj": "10:00", "jcskjssj": "10:45" },
+    { "jcdm": 4, "jcmc": "第4节", "jcskkssj": "10:55", "jcskjssj": "11:40" }
+  ],
+  "scheduleTimeFailed": false,
+  "entries": [
+    { "week": 1, "day": 1, "startNode": 1, "endNode": 2, "course": "超长名称测试课程一二三四五六七八九十甲乙丙丁戊", "teacherName": "", "spaceName": "" },
+    { "week": 1, "day": 0, "startNode": 1, "endNode": 2, "course": "另一个超长课名测试一二三四五六七八九十甲乙丙丁", "teacherName": "杨老师", "spaceName": "C101" }
+  ],
+  "failedWeeks": [],
+  "now": "2026-09-07"
+}

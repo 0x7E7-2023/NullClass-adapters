@@ -1,0 +1,29 @@
+{
+  "today": "2026-09-10",
+  "term": {
+    "id": "302",
+    "label": "2026-2027学年第一学期全校通识教育选修课专用长名称测试学期",
+    "pickedBy": "first"
+  },
+  "semesters": [
+    { "id": "302", "label": "2026-2027学年第一学期全校通识教育选修课专用长名称测试学期", "selected": false },
+    { "id": "303", "label": "下一学期", "selected": false }
+  ],
+  "semesterMeta": null,
+  "lessons": [
+    {
+      "courseName": "马克思主义基本原理概论与新时代中国特色社会主义思想专题",
+      "teacher": null,
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1~22周 星期一 1~2节;\n这是一个非常非常长并且完全无法按照正常规则解析出来的排课时间地点备注信息"
+        }
+      }
+    },
+    {
+      "courseName": "习近平新时代中国特色社会主义思想概论社会实践专题课程",
+      "teacher": "陈教授",
+      "scheduleText": null
+    }
+  ]
+}

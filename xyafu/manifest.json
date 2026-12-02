@@ -1,0 +1,59 @@
+{
+  "specVersion": 1,
+  "key": "xyafu",
+  "name": "信阳农林学院",
+  "initial": "X",
+  "version": "1.0.0",
+  "author": "上游 glxgo（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://sso.xyafu.edu.cn/sso/login?service=https%3A%2F%2Fjwgl.xyafu.edu.cn%2Fcaslogin",
+  "scheduleUrlHint": "https://jwgl.xyafu.edu.cn/student/xkjg.wdkb.jsp?menucode=S20301",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [
+    "jwgl.xyafu.edu.cn"
+  ],
+  "fixtures": [
+    {
+      "name": "合成用例：basic-autumn · 秋冬季第一学期（08-31 开学日推算、秋冬 10 节表）、[01-02节] 与 [5] 单节、单双周与分段周次、同课连堂合并",
+      "extracted": "fixtures/basic-autumn.extracted.json",
+      "expected": "fixtures/basic-autumn.expected.json"
+    },
+    {
+      "name": "合成用例：spring-summer · 春夏季第二学期（xq=1 与学期名触发春夏 10 节表，下午 14:30 起）、page 实时切换来源与 2027-02-15 开学日推算",
+      "extracted": "fixtures/spring-summer.extracted.json",
+      "expected": "fixtures/spring-summer.expected.json"
+    },
+    {
+      "name": "合成用例：text-fallback · 无课程 div 格子 rawLines 兜底（上游单行格式、无地点单行格式、多行索引格式混排及两门无地点连续多行）",
+      "extracted": "fixtures/text-fallback.extracted.json",
+      "expected": "fixtures/text-fallback.expected.json"
+    },
+    {
+      "name": "合成用例：weeks-forms · 全写法周次 —— 单双前后缀、裸前置与粘合（单1-8周(双) 9-16周）、全角与空格、段首带第、共 N 周剥离、节次混入、序号/备注括号、单双同写、逆序区间、超范围丢弃与最晚周次抬高",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：h3-extend · 课表排到第 15 节时以校内 10 节为底按 H3 顺推至第 14 节并截停第 15 节（越过 23:59），且总周数超出 30 周截顶",
+      "extracted": "fixtures/h3-extend.extracted.json",
+      "expected": "fixtures/h3-extend.expected.json"
+    },
+    {
+      "name": "合成用例：missing-and-dirty · 缺教师/缺地点/双缺及占位词（未知教师/暂无教室/待定/无）转 null、多教师保留不合并、数字教室 1-101 保留、异常格子与各类读不出提醒、非 0/1 学期按 today 推算",
+      "extracted": "fixtures/missing-and-dirty.extracted.json",
+      "expected": "fixtures/missing-and-dirty.expected.json"
+    },
+    {
+      "name": "合成用例：long-warnings · 长课名、长备注、长后缀文字、长异常格子与长学期名全部经 shortName 截到 20 字且每条提醒不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：overflow · 触发 21 条提醒，前 19 条正常展示、第 20 条替换为「另有 2 条核对提示超出上限未显示…」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

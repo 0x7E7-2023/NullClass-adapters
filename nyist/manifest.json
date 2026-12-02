@@ -1,0 +1,57 @@
+{
+  "specVersion": 1,
+  "key": "nyist",
+  "name": "南阳理工学院",
+  "initial": "N",
+  "version": "1.0.0",
+  "author": "上游 阿巴怪（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://cas.nyist.edu.cn/cas/login?service=https%3A%2F%2Fngjw.nyist.edu.cn%2Fadmin%2Fcaslogin",
+  "scheduleUrlHint": "https://ngjw.nyist.edu.cn/admin/pkgl/xskb/queryKbForXsd",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": ["ngjw.nyist.edu.cn"],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表（教务节次时间+校历+连堂+零课间+单双周列表）",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：多教师 HTML 片段保序去重、「、」拼接与占位词（待定/未知/暂无）置 null",
+      "extracted": "fixtures/teachers-placeholders.extracted.json",
+      "expected": "fixtures/teachers-placeholders.expected.json"
+    },
+    {
+      "name": "合成用例：周次单双各种写法、「共 N 周」仅剥备注、混入节次与序号备注、空学期名回落",
+      "extracted": "fixtures/weeks-formats.extracted.json",
+      "expected": "fixtures/weeks-formats.expected.json"
+    },
+    {
+      "name": "合成用例：节次表回落本校 10 节表 + 第 11-12 节按 H3 顺推补齐",
+      "extracted": "fixtures/fallback-h3.extracted.json",
+      "expected": "fixtures/fallback-h3.expected.json"
+    },
+    {
+      "name": "合成用例：无校历推算开学日与 20 周、无节次表回落 10 节表",
+      "extracted": "fixtures/no-calendar.extracted.json",
+      "expected": "fixtures/no-calendar.expected.json"
+    },
+    {
+      "name": "合成用例：长课名提醒截短到 20 字且每条提醒不超过 200 字",
+      "extracted": "fixtures/long-name.extracted.json",
+      "expected": "fixtures/long-name.expected.json"
+    },
+    {
+      "name": "合成用例：按周合并节次与按节次签名归并周次、重复行去重、缺第 1 周日期按后续周倒推对齐周一、课表更晚抬高总周数",
+      "extracted": "fixtures/dup-merge.extracted.json",
+      "expected": "fixtures/dup-merge.expected.json"
+    },
+    {
+      "name": "合成用例：提醒满 20 条溢出计数准确（21 条保留前 19 条、第 20 条写另有 2 条未显示）",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

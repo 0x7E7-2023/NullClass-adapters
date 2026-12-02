@@ -1,0 +1,96 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "教务页面没有标明当前学期，已按「景德镇艺术职业大学 当前学期」导入；如果要导入别的学期，请先在教务系统里切到目标学期后再点「提取课表」",
+    "教务系统没有给出开学日期，第 1 周按「当前日期所在周的周一」推算为 2026-10-12，请在学期管理里核对成学校实际开学日",
+    "教务系统没有给出学期总周数，已按 20 周导入（课表里最晚排到第 16 周），如与实际不符可在学期管理里改",
+    "学校楼栋分「08:20 起」与「08:00 起」两套节次时间，已按多数课程选用 08:20 起节次时间；另有 1 门课程所在楼栋上课时间相差 10~20 分钟（如 形体训练），请在编辑课程或学期管理里留意"
+  ],
+  "terms": [
+    {
+      "name": "景德镇艺术职业大学 当前学期",
+      "firstDay": "2026-10-12",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:20", "end": "09:05" },
+        { "periodIndex": 2, "start": "09:15", "end": "10:00" },
+        { "periodIndex": 3, "start": "10:35", "end": "11:20" },
+        { "periodIndex": 4, "start": "11:30", "end": "12:15" },
+        { "periodIndex": 5, "start": "14:20", "end": "15:05" },
+        { "periodIndex": 6, "start": "15:15", "end": "16:00" },
+        { "periodIndex": 7, "start": "16:35", "end": "17:20" },
+        { "periodIndex": 8, "start": "17:30", "end": "18:15" },
+        { "periodIndex": 9, "start": "19:20", "end": "20:05" },
+        { "periodIndex": 10, "start": "20:15", "end": "21:00" }
+      ],
+      "courses": [
+        {
+          "name": "设计构成",
+          "teacher": "陈晨",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "上茶苑教6栋101"
+            }
+          ]
+        },
+        {
+          "name": "色彩学",
+          "teacher": "林静",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "芭蕉苑教14栋202"
+            }
+          ]
+        },
+        {
+          "name": "摄影基础",
+          "teacher": "赵阳",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "香樟苑教2栋305"
+            }
+          ]
+        },
+        {
+          "name": "形体训练",
+          "teacher": "孙磊",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 5,
+              "endPeriod": 6,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "梧桐苑101"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "term": {
+    "code": "X",
+    "label": "",
+    "source": "first"
+  },
+  "today": "2026-09-10",
+  "hours": [
+    { "jcdm": "2", "qssj": "08:55", "jssj": "09:40" }
+  ],
+  "dates": null,
+  "startDateFailed": true,
+  "tasks": [],
+  "tasksFailed": true,
+  "rows": [
+    {
+      "kcmc": "",
+      "teaxms": "教师甲",
+      "jxcdmc": "楼101",
+      "xq": 1,
+      "ps": 1,
+      "pe": 2,
+      "zc": "1-4"
+    },
+    {
+      "kcmc": "内科学",
+      "teaxms": "",
+      "jxcdmc": "",
+      "jxcdmc2": "楼102-1,坏项",
+      "xq": 1,
+      "ps": 1,
+      "pe": "",
+      "zc": "1-32(1)(3组)",
+      "qssj": "08:10:00",
+      "jssj": "09:00:00"
+    },
+    {
+      "kcmc": "外科学",
+      "teaxms": "待定",
+      "jxcdmc": "未知地点",
+      "xq": 2,
+      "ps": 13,
+      "pe": 15,
+      "zc": "1-4"
+    },
+    {
+      "kcmc": "孤立标记测试课",
+      "teaxms": "教师丙",
+      "jxcdmc": "楼301",
+      "xq": 4,
+      "ps": 5,
+      "pe": 6,
+      "zc": "单"
+    },
+    {
+      "kcmc": "妇产科学",
+      "teaxms": "教师乙",
+      "jxcdmc": "楼203",
+      "xq": 3,
+      "ps": 3,
+      "pe": 4,
+      "zc": "1-6(单双)"
+    }
+  ]
+}

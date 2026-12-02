@@ -1,0 +1,59 @@
+{
+  "specVersion": 1,
+  "key": "ahzyygz",
+  "name": "安徽中医药高等专科学校",
+  "initial": "A",
+  "version": "1.0.0",
+  "author": "上游 glxgo（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://authserver.ahzyygz.edu.cn/authserver/login?service=http://jwxt.ahzyygz.edu.cn/ahzyygzjw/caslogin",
+  "scheduleUrlHint": "http://jwxt.ahzyygz.edu.cn/ahzyygzjw/student/xkjg.wdkb.jsp?menucode=S20301",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [
+    "jwxt.ahzyygz.edu.cn"
+  ],
+  "fixtures": [
+    {
+      "name": "合成用例：basic · 单套 12 节表（含第 10-11 节零课间 20:00->20:00）、[01-02节] 兼容、单双周与分段周次、连堂合并",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：second-term · 学期来源 first、第二学期 2 月 20 日所在周周一（2027-02-15）推算、最晚 22 周抬高总周数",
+      "extracted": "fixtures/second-term.extracted.json",
+      "expected": "fixtures/second-term.expected.json"
+    },
+    {
+      "name": "合成用例：text-fallback · rawLines 多行 timeIndices 回落、缺课名跳过不产出未知课程并提醒、单行格式兼容",
+      "extracted": "fixtures/text-fallback.extracted.json",
+      "expected": "fixtures/text-fallback.expected.json"
+    },
+    {
+      "name": "合成用例：weeks-forms · 全写法周次 —— 单双前后缀、裸单双、无逗号连写与空格/全角逗号、段首带第、共 N 周剥离、混节次、序号与备注括号、逆序、超 30 周丢弃",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：h3-extend · 超过 12 节按 H3 顺推到第 13 节（22:35-23:20）并截停越过 23:59 的第 14 节",
+      "extracted": "fixtures/h3-extend.extracted.json",
+      "expected": "fixtures/h3-extend.expected.json"
+    },
+    {
+      "name": "合成用例：missing-and-dirty · 缺教师/缺地点/双缺及占位词转 null、两行教师合并与过滤占位词、数字地点 1-101 保留、各类读不出与 stray 提醒",
+      "extracted": "fixtures/missing-and-dirty.extracted.json",
+      "expected": "fixtures/missing-and-dirty.expected.json"
+    },
+    {
+      "name": "合成用例：long-warnings · 长课名、长备注、长后缀文字、长异常格子与长学期名全部经 shortName 截到 20 字且每条提醒不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：overflow · 触发 21 条提醒，前 19 条正常展示、第 20 条替换为「另有 2 条核对提示超出上限未显示…」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

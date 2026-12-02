@@ -1,0 +1,122 @@
+{
+  "infoFailed": false,
+  "info": {
+    "termName": "2026-2027-1",
+    "schoolStartTime": "2026-09-02",
+    "weekNum": 1,
+    "dateList": []
+  },
+  "items": [
+    {
+      "courseName": "",
+      "teacherName": "甲",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "101",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "0111"
+    },
+    {
+      "courseName": "未知课程",
+      "teacherName": "乙",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "102",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "0111"
+    },
+    {
+      "courseName": "待定实训",
+      "teacherName": "丙",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "103",
+      "dayOfWeek": 1,
+      "beginSection": "待定",
+      "endSection": 2,
+      "weekDescription": "0111"
+    },
+    {
+      "courseName": "错星期课",
+      "teacherName": "丁",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "104",
+      "dayOfWeek": 8,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "0111"
+    },
+    {
+      "courseName": "错节次课",
+      "teacherName": "戊",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "105",
+      "dayOfWeek": 2,
+      "beginSection": 4,
+      "endSection": 2,
+      "weekDescription": "0111"
+    },
+    {
+      "courseName": "非法周次一",
+      "teacherName": "己",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "106",
+      "dayOfWeek": 2,
+      "beginSection": 3,
+      "endSection": 4,
+      "weekDescription": "01201"
+    },
+    {
+      "courseName": "非法周次二",
+      "teacherName": "庚",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "107",
+      "dayOfWeek": 2,
+      "beginSection": 3,
+      "endSection": 4,
+      "weekDescription": "1"
+    },
+    {
+      "courseName": "空周次课",
+      "teacherName": "辛",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "108",
+      "dayOfWeek": 2,
+      "beginSection": 3,
+      "endSection": 4,
+      "weekDescription": "10000"
+    },
+    {
+      "courseName": "离散数学",
+      "teacherName": "未知教师",
+      "campus": "暂无",
+      "buildingName": "未安排",
+      "classroomName": "空",
+      "dayOfWeek": 3,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "01111"
+    },
+    {
+      "courseName": "操作系统",
+      "teacherName": "空 李老师 暂无 张老师",
+      "campus": "朝阳校区",
+      "buildingName": "未知",
+      "classroomName": "105",
+      "dayOfWeek": 4,
+      "beginSection": 5,
+      "endSection": 6,
+      "weekDescription": "01111"
+    }
+  ],
+  "now": "2026-09-02"
+}

@@ -1,0 +1,98 @@
+{
+  "semester": {
+    "yearTerm": "2026-2027-2",
+    "firstWeekDate": "02/30",
+    "weekList": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+    "failedWeeks": [],
+    "timeSlotsFailed": false
+  },
+  "timeSlots": [
+    { "sessionNum": 1, "startTime": "08:00", "endTime": "08:45" },
+    { "sessionNum": 2, "startTime": "08:55", "endTime": "09:40" },
+    { "sessionNum": 3, "startTime": "10:00", "endTime": "10:45" },
+    { "sessionNum": 4, "startTime": "10:55", "endTime": "11:40" }
+  ],
+  "events": [
+    {
+      "eventName": "未知",
+      "memberName": "张老师",
+      "address": "A101",
+      "weekDay": 1,
+      "sessionStart": 1,
+      "sessionLast": 2,
+      "sessionList": [1, 2],
+      "weekList": [1, 2]
+    },
+    {
+      "eventName": "正常课",
+      "memberName": "张老师",
+      "address": "A101",
+      "weekDay": 1,
+      "sessionStart": 1,
+      "sessionLast": 2,
+      "sessionList": [1, 2],
+      "weekList": [1, 2, 3, 4]
+    },
+    {
+      "eventName": "正常课",
+      "memberName": "张老师",
+      "address": "A101",
+      "weekDay": 8,
+      "sessionStart": 1,
+      "sessionLast": 2,
+      "sessionList": [1, 2],
+      "weekList": [1]
+    },
+    {
+      "eventName": "无效节次课",
+      "memberName": "李老师",
+      "address": "B102",
+      "weekDay": 1,
+      "sessionStart": 1,
+      "sessionLast": 2,
+      "sessionList": [1, 25],
+      "weekList": [1]
+    },
+    {
+      "eventName": "无周次课",
+      "memberName": "王老师",
+      "address": "C103",
+      "weekDay": 2,
+      "sessionStart": 1,
+      "sessionLast": 2,
+      "sessionList": [1, 2],
+      "weekList": []
+    },
+    {
+      "eventName": "实验导论",
+      "memberName": "<待定>",
+      "address": "暂无教室",
+      "weekDay": 3,
+      "sessionStart": 3,
+      "sessionLast": 2,
+      "sessionList": [3, 4],
+      "weekList": [1, 2, 3, 4]
+    },
+    {
+      "eventName": "工程制图",
+      "memberName": "未知教师",
+      "address": "空",
+      "weekDay": 4,
+      "sessionStart": 1,
+      "sessionLast": 2,
+      "sessionList": [1, 2],
+      "weekList": [1, 2, 3, 4]
+    },
+    {
+      "eventName": "创新实践",
+      "memberName": "未指定",
+      "address": "未安排",
+      "weekDay": 5,
+      "sessionStart": 3,
+      "sessionLast": 2,
+      "sessionList": [3, 4],
+      "weekList": [1, 2, 3, 4]
+    }
+  ],
+  "now": "2027-02-20"
+}

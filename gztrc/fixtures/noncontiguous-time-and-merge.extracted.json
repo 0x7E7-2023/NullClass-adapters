@@ -1,0 +1,48 @@
+{
+  "semester": {
+    "code": "2026-2027-2",
+    "ksrq": "2027-02-22",
+    "source": "current"
+  },
+  "items": [
+    {
+      "weekCode": "2",
+      "courses": [
+        {
+          "courseName": "数据结构",
+          "teacherName": "陈老师",
+          "classroomName": "明德楼 301",
+          "time": "1,2,5,6",
+          "weeks": "1-16"
+        },
+        {
+          "courseName": "数据结构",
+          "teacherName": "周老师",
+          "classroomName": "明德楼 301",
+          "time": "1,2",
+          "weeks": "1-16"
+        }
+      ]
+    },
+    {
+      "weekCode": "4",
+      "courses": [
+        {
+          "courseName": "数据库实验",
+          "teacherName": "刘老师",
+          "classroomName": "实验楼 205",
+          "time": "3",
+          "weeks": "1-4;7-8"
+        },
+        {
+          "courseName": "数据库实验",
+          "teacherName": "刘老师",
+          "classroomName": "实验楼 205",
+          "time": "4",
+          "weeks": "1-4"
+        }
+      ]
+    }
+  ],
+  "now": "2027-02-22"
+}

@@ -1,0 +1,53 @@
+{
+  "infoFailed": false,
+  "info": {
+    "termName": "2026-2027-1",
+    "schoolStartTime": "2026-08-31",
+    "weekNum": 1,
+    "dateList": [
+      { "weekOrder": 18 }
+    ]
+  },
+  "items": [
+    {
+      "courseName": "数值分析",
+      "teacherName": "吴老师",
+      "campus": "朝阳校区",
+      "buildingName": "东区",
+      "classroomName": "204",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "011111111",
+      "beginTime": "08:05",
+      "endTime": "09:40"
+    },
+    {
+      "courseName": "计算方法",
+      "teacherName": "郑老师",
+      "campus": "朝阳校区",
+      "buildingName": "东区",
+      "classroomName": "205",
+      "dayOfWeek": 2,
+      "beginSection": 3,
+      "endSection": 4,
+      "weekDescription": "011111111",
+      "beginTime": "bad",
+      "endTime": "25:00"
+    },
+    {
+      "courseName": "晚间研讨",
+      "teacherName": "冯老师",
+      "campus": "朝阳校区",
+      "buildingName": "西区",
+      "classroomName": "302",
+      "dayOfWeek": 3,
+      "beginSection": 13,
+      "endSection": 13,
+      "weekDescription": "011111111",
+      "beginTime": "21:25",
+      "endTime": "22:10"
+    }
+  ],
+  "now": "2026-09-01"
+}

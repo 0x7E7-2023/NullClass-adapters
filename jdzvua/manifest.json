@@ -1,0 +1,57 @@
+{
+  "specVersion": 1,
+  "key": "jdzvua",
+  "name": "景德镇艺术职业大学",
+  "initial": "J",
+  "version": "1.0.0",
+  "author": "上游 Haooz（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://jwc.jdzvua.edu.cn/",
+  "scheduleUrlHint": "https://jwc.jdzvua.edu.cn/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：basic-group-b · B 组多数楼栋（08:00 起 10 节表）、(景艺 与 (景艺)) 地点归一、分号对解析与当前日期周一开学日推算",
+      "extracted": "fixtures/basic-group-b.extracted.json",
+      "expected": "fixtures/basic-group-b.expected.json"
+    },
+    {
+      "name": "合成用例：group-a-mixed · A 组多数楼栋（08:20 起 10 节表）与混入 B 组课程差时提醒",
+      "extracted": "fixtures/group-a-mixed.extracted.json",
+      "expected": "fixtures/group-a-mixed.expected.json"
+    },
+    {
+      "name": "合成用例：weeks-forms · 空格与逗号多段周次、单双周前缀/后缀/裸前置粘合、共 N 周与序号/备注括号、逆序区间及超 30 周丢弃与总周数抬高",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：h3-extend · rowspan 超出 10 节按 H3 顺推至第 11-13 节、第 14 节越过 23:59 截停提醒及总周数上限 30 周截顶",
+      "extracted": "fixtures/h3-extend.extracted.json",
+      "expected": "fixtures/h3-extend.expected.json"
+    },
+    {
+      "name": "合成用例：placeholders-messy · 残缺分号对与孤立括号块、非法 TD 坐标、缺失逗号、空教师与占位词（未知/待定/暂无/无）转 null、数字教室保留",
+      "extracted": "fixtures/placeholders-messy.extracted.json",
+      "expected": "fixtures/placeholders-messy.expected.json"
+    },
+    {
+      "name": "合成用例：long-warnings · 长课名、长学期名、长残缺块与长备注原文全部经 shortName 截到 20 字且每条提醒不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：overflow · 触发 21 条提醒，前 19 条正常展示、第 20 条替换为「另有 2 条核对提示超出上限未显示，请以教务系统为准核对」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    },
+    {
+      "name": "合成用例：dedupe · 同名同师同地同星期跨格多周与相邻节次合并、不同教师分开保留、无括号编码整串作课名",
+      "extracted": "fixtures/dedupe.extracted.json",
+      "expected": "fixtures/dedupe.expected.json"
+    }
+  ]
+}

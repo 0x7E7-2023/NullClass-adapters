@@ -1,0 +1,125 @@
+{
+  "mode": "print",
+  "campus": "呈贡校区",
+  "today": "2026-09-10",
+  "term": {
+    "id": "701",
+    "label": null,
+    "pickedBy": "first"
+  },
+  "semesters": [
+    { "id": "701", "label": "A", "selected": false },
+    { "id": "702", "label": "B", "selected": false }
+  ],
+  "semesterMeta": null,
+  "indexedIds": [701, 702, 703],
+  "publishedIds": [701],
+  "unpublishedCount": 2,
+  "indexLessons": [
+    { "id": 701, "code": "C701" },
+    { "id": 702, "code": "DUP" },
+    { "id": 703, "code": "DUP" }
+  ],
+  "activities": [
+    {
+      "lessonId": 701,
+      "lessonCode": "C701",
+      "courseName": "课程甲",
+      "weekday": 1,
+      "startUnit": 14,
+      "endUnit": 17,
+      "weekIndexes": [1, 22, 32],
+      "teachers": [],
+      "campus": null,
+      "room": null
+    },
+    {
+      "lessonId": 701,
+      "lessonCode": "C701",
+      "courseName": "课程乙",
+      "weekday": 2,
+      "startUnit": 18,
+      "endUnit": 19,
+      "weekIndexes": [1],
+      "teachers": ["陈老师"],
+      "campus": "呈贡校区",
+      "room": "101"
+    },
+    {
+      "lessonId": 999,
+      "lessonCode": "NOPE",
+      "courseName": "缺号课程",
+      "weekday": 3,
+      "startUnit": 1,
+      "endUnit": 2,
+      "weekIndexes": [1],
+      "teachers": ["李老师"],
+      "campus": "呈贡校区",
+      "room": "102"
+    },
+    {
+      "lessonId": null,
+      "lessonCode": "DUP",
+      "courseName": "重号课程",
+      "weekday": 3,
+      "startUnit": 3,
+      "endUnit": 4,
+      "weekIndexes": [1],
+      "teachers": ["王老师"],
+      "campus": "呈贡校区",
+      "room": "103"
+    },
+    {
+      "lessonId": 701,
+      "lessonCode": "C701",
+      "courseName": null,
+      "weekday": 4,
+      "startUnit": 1,
+      "endUnit": 2,
+      "weekIndexes": [1],
+      "teachers": ["赵老师"],
+      "campus": "呈贡校区",
+      "room": "104"
+    },
+    {
+      "lessonId": 701,
+      "lessonCode": "C701",
+      "courseName": "坏星期",
+      "weekday": 8,
+      "startUnit": 1,
+      "endUnit": 2,
+      "weekIndexes": [1],
+      "teachers": ["赵老师"],
+      "campus": "呈贡校区",
+      "room": "105"
+    },
+    {
+      "lessonId": 701,
+      "lessonCode": "C701",
+      "courseName": "坏节次",
+      "weekday": 4,
+      "startUnit": 5,
+      "endUnit": 2,
+      "weekIndexes": [1],
+      "teachers": ["赵老师"],
+      "campus": "呈贡校区",
+      "room": "106"
+    },
+    {
+      "lessonId": 701,
+      "lessonCode": "C701",
+      "courseName": "坏周次",
+      "weekday": 5,
+      "startUnit": 1,
+      "endUnit": 2,
+      "weekIndexes": [],
+      "teachers": ["赵老师"],
+      "campus": "呈贡校区",
+      "room": "107"
+    }
+  ],
+  "courseUnitList": [
+    { "indexNo": 1, "startTime": "08:00", "endTime": "08:45" },
+    { "indexNo": 3, "startTime": "09:50", "endTime": "10:35" }
+  ]
+}

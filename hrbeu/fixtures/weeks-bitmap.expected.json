@@ -1,0 +1,42 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "已导入教务标记的当前学期（2026-2027学年第一学期）；如需导入其他学期请核对学年学期",
+    "课表里有第 30 周的课，超过原定的 20 周，学期总周数已按 30 周导入，请在学期管理里核对",
+    "已按教务给出的节次时间导入（共 4 节），学校调整后请在学期管理里核对",
+    "有 2 个周次超过第 30 周，超出的部分没有导入"
+  ],
+  "terms": [{
+    "name": "2026-2027学年第一学期",
+    "firstDay": "2026-09-07",
+    "totalWeeks": 30,
+    "periodTimes": [
+      { "periodIndex": 1, "start": "08:00", "end": "08:45" },
+      { "periodIndex": 2, "start": "08:50", "end": "09:35" },
+      { "periodIndex": 3, "start": "09:55", "end": "10:40" },
+      { "periodIndex": 4, "start": "10:45", "end": "11:30" }
+    ],
+    "courses": [
+      {
+        "name": "离散数学",
+        "teacher": "刘一",
+        "note": null,
+        "blocks": [
+          { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 3, "weekType": "ALL", "location": "21B102" },
+          { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 6, "endWeek": 7, "weekType": "ALL", "location": "21B102" },
+          { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 9, "endWeek": 13, "weekType": "ODD", "location": "21B102" }
+        ]
+      },
+      {
+        "name": "数字逻辑",
+        "teacher": "陈二",
+        "note": null,
+        "blocks": [
+          { "dayOfWeek": 2, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 30, "weekType": "ALL", "location": "21B205" }
+        ]
+      }
+    ]
+  }]
+}

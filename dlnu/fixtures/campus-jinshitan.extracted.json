@@ -1,0 +1,52 @@
+{
+  "term": {
+    "id": "2026-2027-1",
+    "name": "2026-2027学年第一学期",
+    "source": "first",
+    "count": 2
+  },
+  "campus": {
+    "id": "02",
+    "name": "金石滩校区",
+    "source": "default",
+    "count": 2
+  },
+  "today": "2026-09-01",
+  "firstWeekDates": [
+    "2026-09-09",
+    "2026-09-10"
+  ],
+  "teachingWeeks": {
+    "count": 18,
+    "maxWeek": 19
+  },
+  "rows": [
+    {
+      "courseName": "海洋生物学",
+      "teacherName": "周老师",
+      "location": "实验楼201",
+      "classWeekDetails": "1-16周",
+      "classTime": "10102",
+      "startTime": "08:00",
+      "endTIme": "09:40"
+    },
+    {
+      "courseName": "海洋化学",
+      "teacherName": "吴老师",
+      "location": "实验楼202",
+      "classWeekDetails": "1-16周",
+      "classTime": "30506",
+      "startTime": "13:30",
+      "endTime": "15:00"
+    },
+    {
+      "courseName": "生物统计",
+      "teacherName": "郑老师",
+      "location": "教学楼301",
+      "classWeekDetails": "2-16(双)周",
+      "classTime": "40910",
+      "startTime": "18:35",
+      "endTime": "20:05"
+    }
+  ]
+}

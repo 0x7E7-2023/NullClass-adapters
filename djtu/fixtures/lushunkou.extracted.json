@@ -1,0 +1,36 @@
+{
+  "year": "46",
+  "term": "1",
+  "today": "2027-03-10",
+  "campusChoice": 1,
+  "bigSections": [],
+  "slotTexts": null,
+  "weekInfo": {
+    "weekOptions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+    "currentWeek": 3,
+    "td0Text": "2027-03-10"
+  },
+  "courses": [
+    {
+      "name": "机械制图",
+      "teachers": ["陈老师"],
+      "blocks": [
+        { "weekText": "1-16周", "dayText": "星期一", "sectionText": "1-2节", "location": "旅顺J101" }
+      ]
+    },
+    {
+      "name": "材料力学",
+      "teachers": ["周老师"],
+      "blocks": [
+        { "weekText": "1-18周", "dayText": "星期三", "sectionText": "5-6节", "location": "旅顺J205" }
+      ]
+    },
+    {
+      "name": "工程伦理",
+      "teachers": ["吴老师"],
+      "blocks": [
+        { "weekText": "1-10周", "dayText": "星期五", "sectionText": "9-11节", "location": "旅顺报告厅" }
+      ]
+    }
+  ]
+}

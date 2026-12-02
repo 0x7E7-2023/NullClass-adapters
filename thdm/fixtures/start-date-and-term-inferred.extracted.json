@@ -1,0 +1,23 @@
+{
+  "semester": {
+    "code": "",
+    "ksrq": null,
+    "source": "inferred"
+  },
+  "queryWeeks": [],
+  "over30QueryWeeks": true,
+  "failedWeeks": [],
+  "slots": [
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 2,
+      "courses": [
+        { "courseName": "程序设计", "teacherName": "李老师", "classroomName": "实训楼101", "weeks": "1-22" }
+      ]
+    }
+  ],
+  "now": "2026-10-14"
+}

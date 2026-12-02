@@ -1,0 +1,94 @@
+{
+  "term": {
+    "id": "2026-2027-1",
+    "name": "2026-2027学年第一学期",
+    "source": "current",
+    "count": 1
+  },
+  "campus": {
+    "id": "01",
+    "name": "开发区校区",
+    "source": "only",
+    "count": 1
+  },
+  "today": "2026-09-07",
+  "firstWeekDates": [
+    "2026-09-07"
+  ],
+  "teachingWeeks": {
+    "count": 35,
+    "maxWeek": 35
+  },
+  "rows": [
+    {
+      "courseName": "裸前粘合课",
+      "teacherName": "甲老师",
+      "location": "C101",
+      "classWeekDetails": "单1-8周(双) 9-16周",
+      "classTime": "10102"
+    },
+    {
+      "courseName": "后缀无逗课",
+      "teacherName": "乙老师",
+      "location": "C102",
+      "classWeekDetails": "1-8周(单) 9-16周(双)",
+      "classTime": "10304"
+    },
+    {
+      "courseName": "双括粘连课",
+      "teacherName": "丙老师",
+      "location": "C103",
+      "classWeekDetails": "(单)1-8周(双)9-16周",
+      "classTime": "20102"
+    },
+    {
+      "courseName": "全角逗号课",
+      "teacherName": "丁老师",
+      "location": "C104",
+      "classWeekDetails": "(单)1-8周，(双)9-16周",
+      "classTime": "20304"
+    },
+    {
+      "courseName": "第字前缀课",
+      "teacherName": "戊老师",
+      "location": "C105",
+      "classWeekDetails": "(单)第1-8周",
+      "classTime": "30102"
+    },
+    {
+      "courseName": "首单后全课",
+      "teacherName": "己老师",
+      "location": "C106",
+      "classWeekDetails": "(单)1-8周,9-16周",
+      "classTime": "30304"
+    },
+    {
+      "courseName": "混节共周课",
+      "teacherName": "庚老师",
+      "location": "C107",
+      "classWeekDetails": "第3-4节,1-16周 共16周,18周",
+      "classTime": "40102"
+    },
+    {
+      "courseName": "括注序号课",
+      "teacherName": "辛老师",
+      "location": "C108",
+      "classWeekDetails": "10-16周(3学分), 1-4周(1)",
+      "classTime": "40304"
+    },
+    {
+      "courseName": "逆序双标课",
+      "teacherName": "壬老师",
+      "location": "C109",
+      "classWeekDetails": "8-1周(单双周)",
+      "classTime": "50102"
+    },
+    {
+      "courseName": "超三十周课",
+      "teacherName": "癸老师",
+      "location": "C110",
+      "classWeekDetails": "28-33周",
+      "classTime": "50304"
+    }
+  ]
+}

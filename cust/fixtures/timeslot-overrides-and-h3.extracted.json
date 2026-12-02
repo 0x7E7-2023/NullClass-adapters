@@ -1,0 +1,51 @@
+{
+  "infoFailed": false,
+  "info": {
+    "termName": "2026-2027-1",
+    "schoolStartTime": "2026-08-31",
+    "weekNum": 1,
+    "dateList": [
+      { "weekOrder": 18 }
+    ]
+  },
+  "items": [
+    {
+      "courseName": "高等数学实验",
+      "teacherName": "陈老师",
+      "campus": "朝阳校区",
+      "buildingName": "实验楼",
+      "classroomName": "108",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "011111111",
+      "beginTime": "08:05",
+      "endTime": "09:40"
+    },
+    {
+      "courseName": "工程实训",
+      "teacherName": "周老师",
+      "campus": "朝阳校区",
+      "buildingName": "实训中心",
+      "classroomName": "201",
+      "dayOfWeek": 2,
+      "beginSection": 5,
+      "endSection": 6,
+      "weekDescription": "011111111",
+      "beginTime": "13:35",
+      "endTime": "15:10"
+    },
+    {
+      "courseName": "晚间天文观测",
+      "teacherName": "吴老师",
+      "campus": "朝阳校区",
+      "buildingName": "",
+      "classroomName": "观测台",
+      "dayOfWeek": 4,
+      "beginSection": 13,
+      "endSection": 16,
+      "weekDescription": "011111111"
+    }
+  ],
+  "now": "2026-09-01"
+}

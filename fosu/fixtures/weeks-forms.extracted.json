@@ -1,0 +1,125 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1",
+    "source": "selected",
+    "count": 2
+  },
+  "cols": 8,
+  "remarks": "",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "th": true, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "th": true, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "th": true, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "th": true, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "th": true, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "th": true, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第一大节", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "标准周<br/><font title=\"老师\">甲</font><br/><font title=\"周次(节次)\">1-16(周)</font><br/><font title=\"教室\">A101</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "离散周<br/><font title=\"老师\">乙</font><br/><font title=\"周次(节次)\">1,3,5(周)</font><br/><font title=\"教室\">A102</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "末尾单周<br/><font title=\"老师\">丙</font><br/><font title=\"周次(节次)\">1-9,11-16(单周)</font><br/><font title=\"教室\">A103</font>"
+        ]
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "末尾双周<br/><font title=\"老师\">丁</font><br/><font title=\"周次(节次)\">2-8,10-14周(双)</font><br/><font title=\"教室\">A104</font>"
+        ]
+      },
+      {
+        "col": 5,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "裸前置混写<br/><font title=\"老师\">戊</font><br/><font title=\"周次(节次)\">单1-8周(双) 9-16周</font><br/><font title=\"教室\">A105</font>"
+        ]
+      },
+      {
+        "col": 6,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "括号前置无逗号<br/><font title=\"老师\">己</font><br/><font title=\"周次(节次)\">(单)1-8周(双)9-16周</font><br/><font title=\"教室\">A106</font>"
+        ]
+      },
+      {
+        "col": 7,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "后置混写<br/><font title=\"老师\">庚</font><br/><font title=\"周次(节次)\">1-8周(单) 9-16周(双)</font><br/><font title=\"教室\">A107</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第二大节", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "全角逗号单双<br/><font title=\"老师\">辛</font><br/><font title=\"周次(节次)\">(单)1-8周，(双)9-16周</font><br/><font title=\"教室\">B101</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "前置带第与全周<br/><font title=\"老师\">壬</font><br/><font title=\"周次(节次)\">(单)第1-8周,9-16周</font><br/><font title=\"教室\">B102</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "共周与波浪<br/><font title=\"老师\">癸</font><br/><font title=\"周次(节次)\">1~8周(共8周),10~16周</font><br/><font title=\"教室\">B103</font>"
+        ]
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "单周与数字教室<br/><font title=\"老师\">子</font><br/>第3周<br/><font title=\"教室\">3-204</font>"
+        ]
+      },
+      {
+        "col": 5,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "双数字教室防吞<br/><font title=\"老师\">丑</font><br/>1-101 2-12周<br/><font title=\"教室\">1-101</font>"
+        ]
+      }
+    ]
+  ]
+}

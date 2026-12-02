@@ -1,0 +1,78 @@
+{
+  "now": "2026-03-04",
+  "term": {
+    "code": "2025-2026-2",
+    "name": "2025-2026-2"
+  },
+  "filtered": false,
+  "cols": 8,
+  "remarks": "",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(1,2小节) 08:20-09:55", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">高等数学</font><br/><font title=\"教师\">张老师</font><br/><font title=\"周次(节次)\">1-22(周)[01-04节]</font><br/><font title=\"教室\">明德楼101</font>",
+          "<font data-kbtc=\"1\">高等数学</font><br/><font title=\"教师\">张老师</font><br/><font title=\"周次(节次)\">1-22(周)[01-04节]</font><br/><font title=\"教室\">明德楼101</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">大学物理</font><br/><font title=\"教师\">王老师</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font><br/><font title=\"教室\">实验楼201</font><br/>---------------------<br/><font data-kbtc=\"1\">大学物理</font><br/><font title=\"教师\">李老师</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font><br/><font title=\"教室\">实验楼201</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(3,4小节) 10:15-11:50", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">高等数学</font><br/><font title=\"教师\">张老师</font><br/><font title=\"周次(节次)\">1-22(周)[04-06节]</font><br/><font title=\"教室\">明德楼101</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(5,6小节) 14:00-15:35", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(7,8小节) 16:00-17:35", "parts": [] },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">概率论</font><br/><font title=\"教师\">赵老师</font><br/><font title=\"周次(节次)\">1-16(周)[07节]</font><br/><font title=\"教室\">博学楼303</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(9,10小节) 19:00-20:35", "parts": [] },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">概率论</font><br/><font title=\"教师\">赵老师</font><br/><font title=\"周次(节次)\">1-16(周)[08-09节]</font><br/><font title=\"教室\">博学楼303</font>"
+        ]
+      }
+    ]
+  ]
+}

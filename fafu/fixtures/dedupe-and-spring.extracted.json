@@ -1,0 +1,64 @@
+{
+  "now": "2027-03-01",
+  "term": {
+    "xn": "2026",
+    "xq": "2",
+    "name": "2026-2027学年第二学期",
+    "source": "first"
+  },
+  "cells": [
+    {
+      "rowSectionStart": 1,
+      "rowSpan": 2,
+      "dayByRect": 1,
+      "colIndex": 1,
+      "lines": [
+        "有机化学",
+        "周一第1,2节{第1-8周}",
+        "杨老师",
+        "实验楼A101"
+      ]
+    },
+    {
+      "rowSectionStart": 3,
+      "rowSpan": 2,
+      "dayByRect": 1,
+      "colIndex": 1,
+      "lines": [
+        "有机化学",
+        "周一第3,4节{第1-8周}",
+        "杨老师",
+        "实验楼A101"
+      ]
+    },
+    {
+      "rowSectionStart": 5,
+      "rowSpan": 2,
+      "dayByRect": 3,
+      "colIndex": 3,
+      "lines": [
+        "有机化学",
+        "周三第5,6节{第1-10周}",
+        "杨老师",
+        "实验楼A101",
+        "",
+        "有机化学",
+        "周三第5,6节{第11-22周}",
+        "杨老师",
+        "实验楼A101"
+      ]
+    },
+    {
+      "rowSectionStart": 1,
+      "rowSpan": 2,
+      "dayByRect": 4,
+      "colIndex": 4,
+      "lines": [
+        "有机化学",
+        "周四第1,2节{第1-16周}",
+        "朱老师",
+        "实验楼A102"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,50 @@
+{
+  "term": "2026-2027-1",
+  "inferredTerm": "2026-2027-1",
+  "settingFailed": false,
+  "timeSlots": [
+    { "lessonNumber": 1, "startTime": "08:00", "endTime": "08:45" },
+    { "lessonNumber": 2, "startTime": "08:55", "endTime": "09:40" },
+    { "lessonNumber": 3, "startTime": "10:00", "endTime": "10:45" },
+    { "lessonNumber": 4, "startTime": "10:55", "endTime": "11:40" },
+    { "lessonNumber": 5, "startTime": "14:00", "endTime": "14:45" },
+    { "lessonNumber": 6, "startTime": "14:55", "endTime": "15:40" },
+    { "lessonNumber": 7, "startTime": "16:00", "endTime": "16:45" },
+    { "lessonNumber": 8, "startTime": "16:55", "endTime": "17:40" },
+    { "lessonNumber": 9, "startTime": "19:00", "endTime": "19:45" },
+    { "lessonNumber": 10, "startTime": "19:55", "endTime": "20:40" }
+  ],
+  "items": [
+    {
+      "courseName": "机器学习",
+      "classTimeRange": "1-8周 周一 1-2节；9-16周 周四 3-4节；1-8周 周五 1,2,5,6节",
+      "teachers": ["陈老师"],
+      "classroomName": "里仁楼 B102"
+    },
+    {
+      "courseName": "机器学习",
+      "classTimeRange": "1-8周 周一 3-4节",
+      "teachers": ["陈老师"],
+      "classroomName": "里仁楼 B102"
+    },
+    {
+      "courseName": "机器学习",
+      "classTimeRange": "1-8周 周一 1-2节",
+      "teachers": ["周老师"],
+      "classroomName": "里仁楼 B102"
+    },
+    {
+      "courseName": "机器学习",
+      "classTimeRange": "1-8周 周一 1-2节",
+      "teachers": ["王老师"],
+      "classroomName": "里仁楼 B102"
+    },
+    {
+      "courseName": "专业实践",
+      "classTimeRange": "1-8周 周二 1-2节；5-12周 周二 3-4节",
+      "teachers": ["刘老师"],
+      "classroomName": "实验楼 401"
+    }
+  ],
+  "now": "2026-09-10"
+}

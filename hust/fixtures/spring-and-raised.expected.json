@@ -1,0 +1,62 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "已按当前时间自动选择 2026 年春季学期 导入；如需导入其他学期，请在学期管理里核对",
+    "教务系统没有给出开学日期，已按 2026-02-20 所在周的周一推算为 2026-02-16，请在学期管理里核对",
+    "教务系统没有给出学期总周数，已按 20 周导入，请在学期管理里核对",
+    "课表里有第 24 周的课，超过默认的 20 周，学期总周数已按 24 周导入，请在学期管理里核对",
+    "教务系统没有给出节次时间，将使用空课默认 12 节节次时间，请在学期管理里核对"
+  ],
+  "terms": [
+    {
+      "name": "2026 年春季学期",
+      "firstDay": "2026-02-16",
+      "totalWeeks": 24,
+      "courses": [
+        {
+          "name": "数据结构",
+          "teacher": "李老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 24,
+              "weekType": "ALL",
+              "location": "南一楼 201"
+            },
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "东十二楼 105"
+            }
+          ]
+        },
+        {
+          "name": "数据结构",
+          "teacher": "王老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "南一楼 201"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

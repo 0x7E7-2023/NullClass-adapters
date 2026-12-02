@@ -1,0 +1,56 @@
+{
+  "specVersion": 1,
+  "key": "fzacc",
+  "name": "福州英华职业学院",
+  "initial": "F",
+  "version": "1.0.0",
+  "author": "上游 Panda君（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://jwxt.fzacc.com/fzyhjw/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：basic · V14 节次时间与开学日完整（08-31）、[01-02节] 兼容、单双周与分段周次、连堂合并",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：school-calendar · V14 无日期时改用校历第 1 周首个日期回退至周一（2027-02-24 -> 2027-02-22）、页面选中第二学期、V14 后接内置第 11-12 节、最晚 22 周抬高总周数",
+      "extracted": "fixtures/school-calendar.extracted.json",
+      "expected": "fixtures/school-calendar.expected.json"
+    },
+    {
+      "name": "合成用例：no-v14 · V14 与校历均不可用且 maxPeriod <= 12 时省略 periodTimes 让应用用默认 12 节并提醒、开学日按第一学期锚点推算",
+      "extracted": "fixtures/no-v14.extracted.json",
+      "expected": "fixtures/no-v14.expected.json"
+    },
+    {
+      "name": "合成用例：h3-extend · V14 节次表不合法且 maxPeriod = 15 时以内置 12 节为底按 H3 顺推到第 14 节并截停第 15 节（越过 23:59）、无效 V14 与校历日期回退推算",
+      "extracted": "fixtures/h3-extend.extracted.json",
+      "expected": "fixtures/h3-extend.expected.json"
+    },
+    {
+      "name": "合成用例：weeks-forms · 全写法周次 —— 单双前后缀、无逗号与空格/全角逗号分隔、段首带第、共 N 周剥离、周次混节次、教学班序号、备注括号、单双同写、逆序区间、超范围丢弃",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：missing-fields · 缺教师/缺地点/双缺及占位词（未知教师/暂无教室/待定/无）转 null、两行教师合并与过滤占位词、数字地点 1-101 保留、各类读不出与多余文字提醒",
+      "extracted": "fixtures/missing-fields.extracted.json",
+      "expected": "fixtures/missing-fields.expected.json"
+    },
+    {
+      "name": "合成用例：long-warnings · 长课名、长备注、长后缀文字、长异常格子与长学期名全部经 shortName 截到 20 字且每条提醒不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：overflow · 触发 22 条提醒，前 19 条正常展示、第 20 条替换为「另有 3 条核对提示超出上限未显示…」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

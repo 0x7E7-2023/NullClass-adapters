@@ -1,0 +1,80 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "只导入了教务系统里当前选中的学期（2026-2027学年第一学期）；要导入别的学期，请在教务页面里切到那个学期再点「提取课表」",
+    "学期总周数取自教务校历（16 周），如与实际不符可在学期管理里改",
+    "有 2 门课没有教师信息（例如 离散数学、形势与政策），教师可在本门课的「编辑课程」里补充",
+    "有 3 门课没有教室信息（例如 大学物理、线性代数、离散数学），教室可在本门课的「编辑课程」里补充"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 16,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:45" },
+        { "periodIndex": 2, "start": "08:55", "end": "09:40" },
+        { "periodIndex": 3, "start": "10:10", "end": "10:55" },
+        { "periodIndex": 4, "start": "11:05", "end": "11:50" },
+        { "periodIndex": 5, "start": "14:30", "end": "15:15" },
+        { "periodIndex": 6, "start": "15:15", "end": "16:00" },
+        { "periodIndex": 7, "start": "16:30", "end": "17:15" },
+        { "periodIndex": 8, "start": "17:15", "end": "18:00" },
+        { "periodIndex": 9, "start": "19:00", "end": "19:45" },
+        { "periodIndex": 10, "start": "19:55", "end": "20:40" }
+      ],
+      "courses": [
+        {
+          "name": "数据结构",
+          "teacher": "赵正阳、张霄",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 1, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": "东区 实验楼A201" }
+          ]
+        },
+        {
+          "name": "大学物理",
+          "teacher": "孙八",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 1, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": null }
+          ]
+        },
+        {
+          "name": "线性代数",
+          "teacher": "王建国",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 1, "endPeriod": 1, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": null }
+          ]
+        },
+        {
+          "name": "离散数学",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 1, "endPeriod": 1, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": null }
+          ]
+        },
+        {
+          "name": "形势与政策",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 1, "endPeriod": 1, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": "3号楼301" }
+          ]
+        },
+        {
+          "name": "计算机导论",
+          "teacher": "赵六、钱七",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 6, "startPeriod": 1, "endPeriod": 1, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": "4号楼402" }
+          ]
+        }
+      ]
+    }
+  ]
+}

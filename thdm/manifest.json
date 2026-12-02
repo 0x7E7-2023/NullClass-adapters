@@ -1,0 +1,57 @@
+{
+  "specVersion": 1,
+  "key": "thdm",
+  "name": "南昌科技职业大学",
+  "initial": "N",
+  "version": "1.0.0",
+  "author": "上游 HOLLOWDREAM（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "http://jw.tellhowedu.com:19995/",
+  "scheduleUrlHint": "http://jw.tellhowedu.com:19995/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表 · 单节连续节次时间表、跨周合并、同日连堂合并与同课不同教师不合并",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：块级节次时间与周次回落 · 1_2/3_4 块级编码省略残缺时间表、空周次回落当前周、部分周失败与星期映射",
+      "extracted": "fixtures/block-timecode-fallback.extracted.json",
+      "expected": "fixtures/block-timecode-fallback.expected.json"
+    },
+    {
+      "name": "合成用例：周次多种写法 · 裸单双、括号单双、整串末尾单双、共N周、节次学分序号剥离与超 30 周截断",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：H3 节次顺推 · 10 节表先衔接内置 11-12 节再顺推 13-14 节、第 15 节越过 23:59 截停并提醒",
+      "extracted": "fixtures/period-h3.extracted.json",
+      "expected": "fixtures/period-h3.expected.json"
+    },
+    {
+      "name": "合成用例：推算学期与开学日 · 学期与开学日期缺失按当前日期推算周一、缺周次按 20 周并由第 22 周课抬高",
+      "extracted": "fixtures/start-date-and-term-inferred.extracted.json",
+      "expected": "fixtures/start-date-and-term-inferred.expected.json"
+    },
+    {
+      "name": "合成用例：占位词与脏数据 · 不合理开学日推算、冲突节次时间省略、占位词转 null 与 4 类残缺跳过",
+      "extracted": "fixtures/placeholders-messy.extracted.json",
+      "expected": "fixtures/placeholders-messy.expected.json"
+    },
+    {
+      "name": "合成用例：长文本提醒截短 · 超长课名、超长异常周次与超长开学日期进提醒均截到 20 字，单条不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒满 20 条溢出 · 共 24 条核对提示保留前 19 条，第 20 条准确汇总另有 5 条未显示",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

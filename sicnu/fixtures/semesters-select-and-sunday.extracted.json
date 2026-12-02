@@ -1,0 +1,27 @@
+{
+  "term": {
+    "id": "202",
+    "label": "2026-2027学年第一学期",
+    "pickedBy": "selected"
+  },
+  "semesters": [
+    { "id": "202", "label": "2026-2027学年第一学期", "selected": true },
+    { "id": "201", "label": "2025-2026学年第二学期", "selected": false }
+  ],
+  "semesterMeta": {
+    "startDate": "2026-09-07",
+    "endDate": "2027-01-24",
+    "weekStartOnSunday": true
+  },
+  "lessons": [
+    {
+      "courseName": "中国近现代史纲要",
+      "teacher": "陈芳",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1~18周 星期日 10~11节 狮子山 七教 205;\n1~18周 星期二 6~7节 狮子山 七教 205"
+        }
+      }
+    }
+  ]
+}

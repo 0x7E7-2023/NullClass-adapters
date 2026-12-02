@@ -1,0 +1,22 @@
+{
+  "semester": {
+    "code": "2026-2027-1",
+    "ksrq": "",
+    "source": "list"
+  },
+  "items": [
+    {
+      "weekCode": "2",
+      "courses": [
+        {
+          "courseName": "高等代数",
+          "teacherName": "王老师",
+          "classroomName": "理学院 101",
+          "time": "1,2",
+          "weeks": "22-24周"
+        }
+      ]
+    }
+  ],
+  "now": "2026-09-10"
+}

@@ -1,0 +1,67 @@
+{
+  "specVersion": 1,
+  "key": "cqjtu",
+  "name": "重庆交通大学",
+  "initial": "C",
+  "version": "1.0.0",
+  "author": "上游 烛谛（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://jwgln.cqjtu.edu.cn/jsxsd/sso.jsp",
+  "scheduleUrlHint": "https://jwgln.cqjtu.edu.cn/jsxsd/xskb/xskb_list.do",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本 · tbody 结构、kbtc 课名、th 公式均分推导 10 节作息（08:20-20:40）、相邻合并（1-6 与 5-8）与第 1 学期 09-08 周一锚点（2026-09-07）",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：无 tbody 与全隐藏 div.kbcontent 回落 —— 直接 table>tr、全部 div.kbcontent 带 display:none 时回落读取、多门课 ----- 拆分、单节 [04节] 与缺教师交 null",
+      "extracted": "fixtures/no-tbody-and-hidden-kb.extracted.json",
+      "expected": "fixtures/no-tbody-and-hidden-kb.expected.json"
+    },
+    {
+      "name": "合成用例：周次全写法与数字教室防吞并 —— 1-16(周)、1,3,5(周)、1-9,11-16(单周)、2-8,10-14(双周)、单1-8周(双) 9-16周、1-8周(单)9-16周(双)、(单)1-8周(双)9-16周、(单)1-8周，(双)9-16周、(单)第1-8周、(单)1-8周,9-16周、1-8周(共8周),9-16周、1~8,10~16、第3周与裸文本教室 1-101 防吞并",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：缺节次时间回落 —— th 仅写 (1,2小节) 无起止时刻时省略 periodTimes 由应用补默认节次表并提醒",
+      "extracted": "fixtures/period-missing.extracted.json",
+      "expected": "fixtures/period-missing.expected.json"
+    },
+    {
+      "name": "合成用例：超节 H3 补齐 —— th 推导出 8 节（17:40 下课），第 9-10 节接上内置 12 节表（19:00-20:40），第 11-12 节接不上内置第 11 节 20:20 而顺推（20:45-21:30 / 21:35-22:20）",
+      "extracted": "fixtures/period-h3.extracted.json",
+      "expected": "fixtures/period-h3.expected.json"
+    },
+    {
+      "name": "合成用例：H3 越过 23:59 截停与无学期名按日期推算 —— th 第 10 节 22:40 下课，第 11 节顺推 22:45-23:30，第 12 节越过 23:59 停止并提醒；缺 #xnxq01id 时按 now 推算学期名与周一开学日",
+      "extracted": "fixtures/period-cutoff.extracted.json",
+      "expected": "fixtures/period-cutoff.expected.json"
+    },
+    {
+      "name": "合成用例：占位词与脏行 —— 未知/待定/暂无/无/未指定/未知教师/暂无老师/暂无教室/未知地点/待定教师/待定教室交 null；缺课名/缺周次/缺节次/超 50 节跳过点名；[01-02节,05-06节] 拆条；(1)/(实验)/超 30 周与课表备注",
+      "extracted": "fixtures/placeholders-messy.extracted.json",
+      "expected": "fixtures/placeholders-messy.expected.json"
+    },
+    {
+      "name": "合成用例：长课名与长原文截短 —— 缺教师/缺教室长课名、未认出长课名、长备注、长歧义周次段全部截到 20 字，每条提醒不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：warn 满 20 条溢出 —— 真实触发 21 条不同提醒，前 19 条正常展示，第 20 条替换为「另有 2 条提醒未列出」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    },
+    {
+      "name": "合成用例：同课不同师拆分、重叠合并与第 2 学期抬高 —— 同课不同教师分两条、同格重复去重、1-4 与 4-6 合并为 1-6、2025-2026-2 锚定 2026-03-02 周一、第 22 周将总周数抬高至 22",
+      "extracted": "fixtures/dedupe-and-spring.extracted.json",
+      "expected": "fixtures/dedupe-and-spring.expected.json"
+    }
+  ]
+}

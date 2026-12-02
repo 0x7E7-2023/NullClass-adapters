@@ -1,0 +1,34 @@
+{
+  "semester": {
+    "code": "2026-2027-1",
+    "ksrq": "2026-08-31",
+    "source": "current"
+  },
+  "items": [
+    {
+      "weekCode": "2",
+      "courses": [
+        {
+          "courseName": "工程实训",
+          "teacherName": "张工",
+          "classroomName": "实训中心",
+          "time": "11,12,13",
+          "weeks": "1-12"
+        }
+      ]
+    },
+    {
+      "weekCode": "3",
+      "courses": [
+        {
+          "courseName": "天文观测",
+          "teacherName": "李教授",
+          "classroomName": "观测台",
+          "time": "13,14",
+          "weeks": "1-8"
+        }
+      ]
+    }
+  ],
+  "now": "2026-09-01"
+}

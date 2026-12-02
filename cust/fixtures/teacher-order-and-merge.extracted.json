@@ -1,0 +1,80 @@
+{
+  "infoFailed": false,
+  "info": {
+    "termName": "2026-2027 学年第二学期",
+    "schoolStartTime": "2027-03-01",
+    "weekNum": 1,
+    "dateList": [
+      { "weekOrder": 16 }
+    ]
+  },
+  "items": [
+    {
+      "courseName": "软件工程导论",
+      "teacherName": "张老师 李老师 张老师",
+      "campus": "朝阳校区",
+      "buildingName": "东区",
+      "classroomName": "301",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "01111"
+    },
+    {
+      "courseName": "软件工程导论",
+      "teacherName": "李老师 张老师",
+      "campus": "朝阳校区",
+      "buildingName": "东区",
+      "classroomName": "301",
+      "dayOfWeek": 1,
+      "beginSection": 3,
+      "endSection": 4,
+      "weekDescription": "01111"
+    },
+    {
+      "courseName": "软件工程导论",
+      "teacherName": "李老师 张老师",
+      "campus": "朝阳校区",
+      "buildingName": "东区",
+      "classroomName": "301",
+      "dayOfWeek": 3,
+      "beginSection": 5,
+      "endSection": 6,
+      "weekDescription": "000001111"
+    },
+    {
+      "courseName": "数据结构",
+      "teacherName": "王老师",
+      "campus": "朝阳校区",
+      "buildingName": "西区",
+      "classroomName": "102",
+      "dayOfWeek": 2,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "011111111"
+    },
+    {
+      "courseName": "数据结构",
+      "teacherName": "王老师",
+      "campus": "朝阳校区",
+      "buildingName": "西区",
+      "classroomName": "102",
+      "dayOfWeek": 2,
+      "beginSection": 2,
+      "endSection": 3,
+      "weekDescription": "011111111"
+    },
+    {
+      "courseName": "数据结构",
+      "teacherName": "赵老师",
+      "campus": "朝阳校区",
+      "buildingName": "西区",
+      "classroomName": "102",
+      "dayOfWeek": 2,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "011111111"
+    }
+  ],
+  "now": "2027-03-02"
+}

@@ -1,0 +1,24 @@
+{
+  "term": "2026-2027-1",
+  "inferredTerm": "2026-2027-1",
+  "settingFailed": false,
+  "timeSlots": [
+    { "lessonNumber": 1, "startTime": "08:00", "endTime": "09:00" },
+    { "lessonNumber": 2, "startTime": "08:50", "endTime": "09:40" }
+  ],
+  "items": [
+    {
+      "courseName": "工程伦理",
+      "classTimeRange": "1-16周 周一 11-12节",
+      "teachers": ["陈教授"],
+      "classroomName": "主楼 101"
+    },
+    {
+      "courseName": "系统架构",
+      "classTimeRange": "1-16周 周二 13-15节",
+      "teachers": ["林教授"],
+      "classroomName": "主楼 102"
+    }
+  ],
+  "now": "2026-09-10"
+}

@@ -1,0 +1,38 @@
+{
+  "semester": {
+    "value": "2026-2027-1",
+    "label": "2026-2027学年第一学期"
+  },
+  "config": {
+    "startDate": "",
+    "totalWeeks": 32
+  },
+  "timeSlots": null,
+  "scheduleTimeFailed": true,
+  "entries": [
+    { "week": 1, "day": 1, "startNode": 1, "endNode": 2, "course": "正常课程01", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 2, "day": 1, "startNode": 1, "endNode": 2, "course": "正常课程01", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效01", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效02", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效03", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效04", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效05", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效06", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效07", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效08", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效09", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效10", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效11", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效12", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效13", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效14", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效15", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效16", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效17", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效18", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效19", "teacherName": "张老师", "spaceName": "A101" },
+    { "week": 1, "day": 9, "startNode": 1, "endNode": 2, "course": "测试无效20", "teacherName": "张老师", "spaceName": "A101" }
+  ],
+  "failedWeeks": [3],
+  "now": "2026-11-04"
+}

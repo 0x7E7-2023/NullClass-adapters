@@ -1,0 +1,57 @@
+{
+  "specVersion": 1,
+  "key": "whcb",
+  "name": "武汉船舶职业技术学院",
+  "initial": "W",
+  "version": "1.0.0",
+  "author": "上游 一丝不旺（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "http://jw.wspc.edu.cn/jwapp/sys/wdkb/*default/index.do?EMAP_LANG=zh#/xskcb",
+  "scheduleUrlHint": "http://jw.wspc.edu.cn/jwapp/sys/wdkb/*default/index.do?EMAP_LANG=zh#/xskcb",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表 · 12 节固定节次时间、课程编码剥离、单元格节次属性与常规地点",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：节次回落 · 单元格为 1-1 或缺失时从地点文字提节次并防数字教室误判",
+      "extracted": "fixtures/section-fallback.extracted.json",
+      "expected": "fixtures/section-fallback.expected.json"
+    },
+    {
+      "name": "合成用例：周次多写法 · 单双前后缀、裸单双、多段与共 N 周剥离，第 31 周起丢弃并抬高总周数",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：节次顺推 · 第 13 至 15 节按课间 5 分钟每节 45 分钟顺推，第 16 节起越 23:59 截停提醒",
+      "extracted": "fixtures/h3-extend.extracted.json",
+      "expected": "fixtures/h3-extend.expected.json"
+    },
+    {
+      "name": "合成用例：脏行与占位 · 缺课名、缺周次、非法星期、超范围节次跳过，占位教师与教室转空",
+      "extracted": "fixtures/placeholders-messy.extracted.json",
+      "expected": "fixtures/placeholders-messy.expected.json"
+    },
+    {
+      "name": "合成用例：长名截短 · 超 20 字课名、学期名与括号备注在提醒中统一截短到 20 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒溢出 · 共 21 条提醒时保留前 19 条，第 20 条汇总另有 2 条核对提示",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    },
+    {
+      "name": "合成用例：合并去重 · 多单元格同课去重合并周次与相邻重叠节次，不同教师分开保留",
+      "extracted": "fixtures/dedupe.extracted.json",
+      "expected": "fixtures/dedupe.expected.json"
+    }
+  ]
+}

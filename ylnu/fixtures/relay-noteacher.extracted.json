@@ -1,0 +1,67 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1"
+  },
+  "screenTermMissing": false,
+  "cols": 8,
+  "remarks": "",
+  "calendar": {
+    "found": true,
+    "rows": [
+      [
+        { "col": 0, "text": "周次" },
+        { "col": 1, "text": "一" },
+        { "col": 2, "text": "二" }
+      ],
+      [
+        { "col": 0, "text": "1" },
+        { "col": 1, "title": "2026-09-07", "text": "7" }
+      ],
+      [
+        { "col": 0, "text": "18" },
+        { "col": 1, "title": "2027-01-04", "text": "4" }
+      ]
+    ]
+  },
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第1-2节", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>专业导论</font><br/><font title=\"教师\">甲老师</font><br/><font title=\"周次(节次)\">1-8(周)[01-02节]</font><br/><font title=\"教室\">知行楼101</font>-----<font>专业导论</font><br/><font title=\"教师\">乙老师</font><br/><font title=\"周次(节次)\">9-16(周)[01-02节]</font><br/><font title=\"教室\">知行楼101</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>创新创业实践</font><br/><font title=\"周次(节次)\">1-16(周)[05节]</font><br/><font title=\"教室\">实训楼202</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>大学化学</font><br/><font title=\"教师\">丙老师</font><br/><font title=\"周次(节次)\">1-16(周)[01-04节]</font><br/><font title=\"教室\">化学楼105</font>-----<font>大学化学</font><br/><font title=\"教师\">丙老师</font><br/><font title=\"周次(节次)\">1-16(周)[04-06节]</font><br/><font title=\"教室\">化学楼105</font>"
+        ]
+      }
+    ]
+  ]
+}

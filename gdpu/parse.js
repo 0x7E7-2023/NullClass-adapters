@@ -1,10 +1,10 @@
 (function () {
-    // 广东药科大学教务适配器（正方教务，jwglxt 根路径，经学校 WebVPN 访问）—— 第二步：教务原始数据 → 空课课表载荷。
+    // 广东药科大学教务适配器（正方教务，jwglxt 根路径，支持校园网直连与学校 WebVPN 访问）—— 第二步：教务原始数据 -> 空课课表载荷。
     //
     // 移植自 shiguang_warehouse 的 GDPU/gdpu_01.js
-    //   https://github.com/XingHeYuZhuan/shiguang_warehouse  （MIT，作者 星河欲转）
-    //   上游快照 19a65bf07a3e998fcfc69cee692387cdc0523c1a（2026-10-19 拉取）
-    //   本校脚本最后一次修改 80e30cf（2026-09-23）
+    //   https://github.com/XingHeYuZhuan/shiguang_warehouse  （MIT，作者 星河欲转、morangsu）
+    //   上游快照 30a1a15（2026-12-01 拉取）
+    //   本校脚本最近修改 095ab63（2026-11-26）、f2ad7fd（2026-11-29）
     //
     // 上游在同一段脚本里算周次、拼课程、存配置；这里只做纯转换（不碰页面、不发请求，CI 用 Rhino 实跑），
     // 取数全部在 extract.js 里，交出来的是教务行对象里 parse 用得到的字段（kbList / sjkList），外加校区作息、校区选择与学期周次校历。
@@ -34,7 +34,9 @@
     //      （dropExactDuplicates；上游只跟当前合并中的那条比，漏掉合并后才出现的重复行，这里修正）。
     //      见 mergeStageOne / mergeStageTwo。先把每行收成 entry 再合并，不丢课、不改任何一周的安排
     //   ⑨ 上游的导出流程（开场弹窗、学年学期选择、saveImportedCourses / saveCourseConfig / savePresetTimeSlots、
-    //      showToast / notifyTaskCompletion）全部不移植：这些是「拾光」的桥能力，空课由宿主负责保存，适配器只交载荷
+    //      showToast / notifyTaskCompletion）、deriveDurations、缺教师/地点丢课、校历失败阻断全部不移植：详见 AUDIT.md
+    //   ⑩ 跟进 1.0.3：weeksOf 显式剥离「周数：」「第」；calendarInfo 支持无 zs/zsmc 的纯日期数组；
+    //      校历超过 20 周（含暑假跨度实测 27 周）时基准周数按 20 周计（仅课表最晚周更晚时抬高）并写明提醒
     var data = JSON.parse(typeof __ncInput === 'undefined' ? '{}' : __ncInput);
     var term = data.term || {};
     var raw = data.raw || {};
@@ -339,6 +341,8 @@
         // 同批统一修正：周次里常夹着「共8周」这类课程总周数备注，它不是上课周次，只剥备注本身；
         // 不能从第一个「共」一路删到行尾 —— 「1-8周(共8周),9-16周」后面的 9-16 周会被一起吞掉
         cleaned = cleaned.replace(/共\s*[0-9]+\s*周?/g, '');
+        // 跟进上游 095ab63：显式剥离「周数：」「周数:」前缀与「第」字（「第6周」「第1周至第8周」「周数：1-16周」）
+        cleaned = cleaned.replace(/周数\s*[:：]\s*/g, '').replace(/第/g, '');
         // ④ 第一步：破折号（半角 / 全角 / 波浪 / 减号 / 汉字「至」「到」）连同两侧空白 → 半角 '-'，
         //    "1 -16周(单)" / "1- 16周" / "1～16周" / "1至16周" 都归成标准形态。**不要在这里删掉全部空白**。
         cleaned = cleaned.replace(/\s*[-～－−–—~至到]\s*/g, '-');
@@ -508,22 +512,46 @@
     }
 
     // ---------- 教务的学期周次校历与作息时间（extract.js 另取的，取不到就是 null） ----------
-    // 校历：一行一周，zs / zsmc = 第几周，日期字段各部署叫法不一（zrq / zcrq / rq / ksrq）
+    // 校历：一行一周，zs / zsmc = 第几周，日期字段各部署叫法不一（zrq / zcrq / rq / ksrq）；
+    // 若全部校历行均无 zs / zsmc 但为非空日期数组（上游实测格式），则按数组下标 i + 1 读第 1 周 rq 与总周数 list.length
     function calendarInfo(value) {
         var list = rowsIn(value);
         var info = { firstIso: null, weeks: 0, rejectedIso: null };
-        for (var i = 0; i < list.length; i++) {
-            var row = list[i] || {};
-            var week = intOf(row.zs);
+        var hasWeekField = false;
+        var i, row, week, iso;
+        for (i = 0; i < list.length; i++) {
+            row = list[i] || {};
+            week = intOf(row.zs);
             if (week === null) week = intOf(row.zsmc);
-            var iso = isoOfAny(row.zrq) || isoOfAny(row.zcrq) || isoOfAny(row.rq) || isoOfAny(row.ksrq);
-            if (week === null || week < 1 || !iso) continue;
-            if (week > info.weeks) info.weeks = week;
-            if (week === 1) {
+            if (week !== null && week >= 1) { hasWeekField = true; break; }
+        }
+        if (hasWeekField) {
+            for (i = 0; i < list.length; i++) {
+                row = list[i] || {};
+                week = intOf(row.zs);
+                if (week === null) week = intOf(row.zsmc);
+                iso = isoOfAny(row.zrq) || isoOfAny(row.zcrq) || isoOfAny(row.rq) || isoOfAny(row.ksrq);
+                if (week === null || week < 1 || !iso) continue;
+                if (week > info.weeks) info.weeks = week;
+                if (week === 1) {
+                    if (plausibleStart(iso)) info.firstIso = iso;
+                    else info.rejectedIso = iso;
+                }
+            }
+            return info;
+        }
+        var dateRows = 0;
+        for (i = 0; i < list.length; i++) {
+            row = list[i] || {};
+            iso = isoOfAny(row.zrq) || isoOfAny(row.zcrq) || isoOfAny(row.rq) || isoOfAny(row.ksrq);
+            if (!iso) continue;
+            dateRows++;
+            if (i === 0) {
                 if (plausibleStart(iso)) info.firstIso = iso;
                 else info.rejectedIso = iso;
             }
         }
+        if (dateRows > 0) info.weeks = list.length;
         return info;
     }
 
@@ -772,10 +800,14 @@
         start = estimateStart(todayIso);
     }
 
-    // 正文接口不给总周数（上游直接写死 20）。校历给得出就先用校历，但课表里更晚的周次
-    // 必须放得下（endWeek 超过 totalWeeks 会被载荷校验拒掉），抬高时单独说明。
+    // 正文接口不给总周数（上游直接写死 20）。校历给得出且不超过 20 周时用校历；
+    // 第二学期含暑假校历实测返回 27 周，超过 20 周时基准周数取 20（仅当课表最晚周更晚时抬高）并写明提醒。
     var calendarWeeks = calendar.weeks > 0 ? calendar.weeks : 0;
-    var totalWeeks = calendarWeeks > 0 ? calendarWeeks : SCHOOL_TOTAL_WEEKS;
+    var calendarSpanCapped = calendarWeeks > SCHOOL_TOTAL_WEEKS;
+    var baseWeeks = calendarWeeks > 0
+        ? (calendarSpanCapped ? SCHOOL_TOTAL_WEEKS : calendarWeeks)
+        : SCHOOL_TOTAL_WEEKS;
+    var totalWeeks = baseWeeks;
     var raisedBySchedule = false;
     var clamped = false;
     if (maxWeek > totalWeeks) { totalWeeks = maxWeek; raisedBySchedule = true; }
@@ -852,7 +884,17 @@
         );
     }
 
-    if (raisedBySchedule && calendarWeeks > 0) {
+    if (calendarSpanCapped && raisedBySchedule) {
+        warn(
+            '教务校历显示共 ' + calendarWeeks + ' 周（可能包含假期跨度），课表里有第 ' + maxWeek +
+            ' 周的课，已按 ' + totalWeeks + ' 周导入，如与实际不符可在学期管理里改'
+        );
+    } else if (calendarSpanCapped) {
+        warn(
+            '教务校历显示共 ' + calendarWeeks + ' 周（可能包含假期跨度），已按常规 ' + totalWeeks +
+            ' 周导入（课表最晚排到第 ' + maxWeek + ' 周），如与实际不符可在学期管理里改'
+        );
+    } else if (raisedBySchedule && calendarWeeks > 0) {
         warn(
             '教务校历写的一学期是 ' + calendarWeeks + ' 周，课表里有第 ' + maxWeek + ' 周的课，已按 ' +
             totalWeeks + ' 周导入（否则第 ' + (calendarWeeks + 1) + ' 周起的课放不下）'

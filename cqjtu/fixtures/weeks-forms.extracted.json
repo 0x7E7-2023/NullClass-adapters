@@ -1,0 +1,124 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1"
+  },
+  "filtered": false,
+  "cols": 8,
+  "remarks": "",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(1,2小节) 08:20-09:55", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">周次课A</font><br/><font title=\"教师\">师甲</font><br/><font title=\"周次(节次)\">单1-8周(双) 9-16周[01-02节]</font><br/><font title=\"教室\">1-101</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">周次课B</font><br/><font title=\"教师\">师乙</font><br/><font title=\"周次(节次)\">1-8周(单)9-16周(双)[01-02节]</font><br/><font title=\"教室\">3-204</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">周次课C</font><br/><font title=\"教师\">师丙</font><br/><font title=\"周次(节次)\">(单)1-8周(双)9-16周[01-02节]</font><br/><font title=\"教室\">教103</font>"
+        ]
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">周次课D</font><br/><font title=\"教师\">师丁</font><br/><font title=\"周次(节次)\">(单)1-8周，(双)9-16周[01-02节]</font><br/><font title=\"教室\">教104</font>"
+        ]
+      },
+      {
+        "col": 5,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">周次课E</font><br/><font title=\"教师\">师戊</font><br/><font title=\"周次(节次)\">(单)第1-8周[01-02节]</font><br/><font title=\"教室\">教105</font>"
+        ]
+      },
+      {
+        "col": 6,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">周次课F</font><br/><font title=\"教师\">师己</font><br/><font title=\"周次(节次)\">(单)1-8周,9-16周[01-02节]</font><br/><font title=\"教室\">教106</font>"
+        ]
+      },
+      {
+        "col": 7,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">周次课G</font><br/><font title=\"教师\">师庚</font><br/><font title=\"周次(节次)\">1-8周(共8周),9-16周[01-02节]</font><br/><font title=\"教室\">教107</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(3,4小节) 10:15-11:50", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">周次课H</font><br/><font title=\"教师\">师辛</font><br/><font title=\"周次(节次)\">1~8,10~16[03-04节]</font><br/><font title=\"教室\">教201</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">周次课I</font><br/><font title=\"教师\">师壬</font><br/><font title=\"周次(节次)\">第3周[03-04节]</font><br/><font title=\"教室\">教202</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">周次课J</font><br/><font title=\"教师\">师癸</font><br/>1-101 1-16周[03-04节]"
+        ]
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">周次课K</font><br/><font title=\"教师\">师子</font><br/><font title=\"周次(节次)\">1-9,11-16(单周)[01-02节]</font><br/><font title=\"教室\">教203</font>"
+        ]
+      },
+      {
+        "col": 5,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">周次课L</font><br/><font title=\"教师\">师丑</font><br/><font title=\"周次(节次)\">2-8,10-14(双周)[03-04节]</font><br/><font title=\"教室\">教204</font>"
+        ]
+      }
+    ]
+  ]
+}

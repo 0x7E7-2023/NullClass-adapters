@@ -1,0 +1,44 @@
+{
+  "term": {
+    "id": "201",
+    "label": "2026-2027学年第一学期",
+    "pickedBy": "selected"
+  },
+  "semesters": [
+    { "id": "201", "label": "2026-2027学年第一学期", "selected": true }
+  ],
+  "semesterMeta": {
+    "startDate": "2026-09-07",
+    "endDate": "2027-06-07",
+    "weekStartOnSunday": false
+  },
+  "lessons": [
+    {
+      "courseName": "夜间实验",
+      "teacher": "郑涛",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1~8周 星期一 14~17节 成龙 实验楼 101"
+        }
+      }
+    },
+    {
+      "courseName": "超晚讨论",
+      "teacher": "冯华",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1~4周 星期二 16~19节 成龙 实验楼 102"
+        }
+      }
+    },
+    {
+      "courseName": "全超节次",
+      "teacher": "韩雪",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1~4周 星期三 18~19节 成龙 实验楼 103"
+        }
+      }
+    }
+  ]
+}

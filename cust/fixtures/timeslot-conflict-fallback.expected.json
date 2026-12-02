@@ -1,0 +1,81 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "部分课程的上下课时间与朝阳校区节次时间冲突或格式异常，已回退为默认 12 节时间，请在「学期管理」里核对",
+    "课表用到了第 13 节，学校节次时间只到第 12 节，已按课间 5 分钟、每节 45 分钟补上时间，请在「学期管理」里核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027 学年第一学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 18,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:45" },
+        { "periodIndex": 2, "start": "08:55", "end": "09:35" },
+        { "periodIndex": 3, "start": "10:05", "end": "10:50" },
+        { "periodIndex": 4, "start": "11:00", "end": "11:40" },
+        { "periodIndex": 5, "start": "13:30", "end": "14:15" },
+        { "periodIndex": 6, "start": "14:25", "end": "15:05" },
+        { "periodIndex": 7, "start": "15:35", "end": "16:20" },
+        { "periodIndex": 8, "start": "16:30", "end": "17:10" },
+        { "periodIndex": 9, "start": "18:00", "end": "18:45" },
+        { "periodIndex": 10, "start": "18:45", "end": "19:35" },
+        { "periodIndex": 11, "start": "19:45", "end": "20:30" },
+        { "periodIndex": 12, "start": "20:30", "end": "21:20" },
+        { "periodIndex": 13, "start": "21:25", "end": "22:10" }
+      ],
+      "courses": [
+        {
+          "name": "数值分析",
+          "teacher": "吴老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "朝阳校区 东区 204"
+            }
+          ]
+        },
+        {
+          "name": "计算方法",
+          "teacher": "郑老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "朝阳校区 东区 205"
+            }
+          ]
+        },
+        {
+          "name": "晚间研讨",
+          "teacher": "冯老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 13,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "朝阳校区 西区 302"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

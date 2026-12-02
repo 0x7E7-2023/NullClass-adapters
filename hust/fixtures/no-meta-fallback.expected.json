@@ -1,0 +1,36 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "没能读到学年学期信息，已按当前日期记为 2026 年秋季学期，请在学期管理里核对",
+    "教务系统没有给出开学日期，已按当前日期所在周的周一推算为 2026-10-12，请在学期管理里核对",
+    "教务系统没有给出学期总周数，已按 20 周导入，请在学期管理里核对",
+    "教务系统没有给出节次时间，将使用空课默认 12 节节次时间，请在学期管理里核对"
+  ],
+  "terms": [
+    {
+      "name": "2026 年秋季学期",
+      "firstDay": "2026-10-12",
+      "totalWeeks": 20,
+      "courses": [
+        {
+          "name": "编译原理",
+          "teacher": "吴老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "东九楼 C203"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

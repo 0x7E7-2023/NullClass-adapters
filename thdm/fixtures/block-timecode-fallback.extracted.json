@@ -1,0 +1,53 @@
+{
+  "semester": {
+    "code": "2026-2027-1",
+    "ksrq": "2026-09-07",
+    "source": "api"
+  },
+  "queryWeeks": [1, 2, 3, 4, 5],
+  "over30QueryWeeks": false,
+  "failedWeeks": [2, 4],
+  "slots": [
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "08:30",
+      "endTime": "10:10",
+      "weekCode": "1",
+      "courses": [
+        { "courseName": "体育与健康", "teacherName": "周教练", "classroomName": "田径场", "weeks": "" }
+      ]
+    },
+    {
+      "queryWeek": 3,
+      "timeCode": "1_2",
+      "startTime": "08:30",
+      "endTime": "10:10",
+      "weekCode": "1",
+      "courses": [
+        { "courseName": "体育与健康", "teacherName": "周教练", "classroomName": "田径场", "weeks": "" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "3_4",
+      "startTime": "10:30",
+      "endTime": "12:10",
+      "weekCode": "2",
+      "courses": [
+        { "courseName": "计算机基础", "teacherName": "陈老师", "classroomName": "机房201", "weeks": "1-5" }
+      ]
+    },
+    {
+      "queryWeek": 5,
+      "timeCode": "5_6",
+      "startTime": "14:00",
+      "endTime": "15:40",
+      "weekCode": 7,
+      "courses": [
+        { "courseName": "创新创业", "teacherName": "刘老师", "classroomName": "阶梯教室1", "weeks": "5" }
+      ]
+    }
+  ],
+  "now": "2026-09-10"
+}

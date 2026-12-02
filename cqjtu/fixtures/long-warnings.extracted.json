@@ -1,0 +1,61 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1"
+  },
+  "filtered": true,
+  "cols": 8,
+  "remarks": "这是一个超过了二十个字的超级无敌长的教务课表备注说明内容",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(1,2小节) 08:20-09:55", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">大学计算机基础与高级程序设计实践实训课程一</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font>",
+          "<font data-kbtc=\"1\">交通运输系统规划与综合运输组织优化方法课二</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">道路勘测设计与桥梁结构抗震分析专题研讨课三</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font>",
+          "<font data-kbtc=\"1\">土木工程材料力学性能测试与工程结构实验课四</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">未能识别周次的超长课程名称示例第一门课程甲</font><br/><font title=\"教师\">张老师</font>",
+          "<font data-kbtc=\"1\">未能识别周次的超长课程名称示例第二门课程乙</font><br/><font title=\"教师\">李老师</font>",
+          "<font data-kbtc=\"1\">未能识别周次的超长课程名称示例第三门课程丙</font><br/><font title=\"教师\">王老师</font>"
+        ]
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">普通课</font><br/><font title=\"教师\">赵老师</font><br/><font title=\"周次(节次)\">1-8单双非常长长长长长长长长长长长长长长[01-02节]</font><br/><font title=\"教室\">明德楼104</font>"
+        ]
+      }
+    ]
+  ]
+}

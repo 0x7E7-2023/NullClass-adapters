@@ -1,0 +1,108 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "学校课表页面未提供教学周历，开学日期已按学期锚点推算为 2026-09-07，请在「学期管理」里核对",
+    "当前页面选定了单个周次，导入的可能不是整学期课表，请在课表页把周次切回「全部」后核对",
+    "教务页面没有给出学期总周数，已按 20 周计，请在「学期管理」里核对",
+    "节次时间按教务页面每大节的起止时间均分推算，学校如有课间调整，请在「学期管理」里核对",
+    "教务课表下面还有备注「这是一个超过了二十个字的超级无敌长的教…」：没排定时间的课程不会出现在导入结果里，请回教务核对后手动添加",
+    "有 3 个上课安排没能认出来，已跳过（没认出周次 3 个）。教务页面的写法可能有变化，欢迎反馈。包含：未能识别周次的超长课程名称示例第一门课…——没认出周次；未能识别周次的超长课程名称示例第二门课…——没认出周次；未能识别周次的超长课程名称示例第三门课…——没认出周次",
+    "有 4 门课没给上课教师、4 门课没给上课地点（例如 大学计算机基础与高级程序设计实践实训课…、交通运输系统规划与综合运输组织优化方法…、道路勘测设计与桥梁结构抗震分析专题研讨… 等）：已照常导入，教师或地点暂时空着，可在「编辑课程」里补上",
+    "有 1 处周次里的单双 / 隔周标记认不出来（1-8单双非常长长长长长长长长长长长长…），这些周次已按「每周都上」处理，请核对导入结果"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:20", "end": "09:05" },
+        { "periodIndex": 2, "start": "09:10", "end": "09:55" }
+      ],
+      "courses": [
+        {
+          "name": "大学计算机基础与高级程序设计实践实训课程一",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "交通运输系统规划与综合运输组织优化方法课二",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "道路勘测设计与桥梁结构抗震分析专题研讨课三",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "土木工程材料力学性能测试与工程结构实验课四",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "普通课",
+          "teacher": "赵老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "明德楼104"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

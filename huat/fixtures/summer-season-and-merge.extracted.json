@@ -1,0 +1,68 @@
+{
+  "semester": {
+    "yearTermID": "20252",
+    "yearTermName": "2025-2026学年第二学期",
+    "beginDate": "2026-03-04",
+    "beginWeek": 1,
+    "endWeek": 18,
+    "currYearTerm": 1
+  },
+  "items": [
+    {
+      "courName": "工程力学",
+      "teachers": ["王老师"],
+      "roomId": "3302",
+      "weekDay": 2,
+      "startSection": 5,
+      "endSection": 6,
+      "weekBegin": 1,
+      "weekEnd": 16,
+      "lessType": "全周"
+    },
+    {
+      "courName": "工程力学",
+      "teachers": ["王老师"],
+      "roomId": "3302",
+      "weekDay": 2,
+      "startSection": 6,
+      "endSection": 7,
+      "weekBegin": 1,
+      "weekEnd": 16,
+      "lessType": "全周"
+    },
+    {
+      "courName": "工程力学",
+      "teachers": ["赵老师"],
+      "roomId": "3302",
+      "weekDay": 2,
+      "startSection": 5,
+      "endSection": 6,
+      "weekBegin": 1,
+      "weekEnd": 16,
+      "lessType": "全周"
+    },
+    {
+      "courName": "大学物理实验",
+      "teachers": ["刘老师"],
+      "roomId": "实验楼201",
+      "weekDay": 4,
+      "startSection": 9,
+      "endSection": 10,
+      "weekBegin": 1,
+      "weekEnd": 8,
+      "lessType": "全周"
+    },
+    {
+      "courName": "大学物理实验",
+      "teachers": ["刘老师"],
+      "roomId": "实验楼205",
+      "weekDay": 4,
+      "startSection": 11,
+      "endSection": 11,
+      "weekBegin": 1,
+      "weekEnd": 8,
+      "lessType": "全周"
+    }
+  ],
+  "now": "2026-03-05"
+}

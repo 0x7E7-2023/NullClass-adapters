@@ -1,0 +1,131 @@
+{
+  "selectedSemester": {
+    "id": "202601",
+    "xqmc": "2026年秋季学期"
+  },
+  "items": [
+    {
+      "kcmc": "待定",
+      "kcMc": "学术伦理",
+      "xqEntity": {
+        "ksrq": "2026-08-31",
+        "jsrq": "2027-01-15",
+        "xqmc": "2026年秋季学期"
+      },
+      "jss": [
+        {
+          "js_Xm": "<待定>",
+          "jsmc": "暂无教室",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 8,
+          "skzc_Dm": "",
+          "sjms": "星期一 1,2,5,6节"
+        }
+      ]
+    },
+    {
+      "kcmc": "教育测量",
+      "kcMc": "教育测量",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "暂无教师",
+          "jsmc": "城北校区 201",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 12,
+          "skzc_Dm": "",
+          "sjms": "星期三 第3、4、7~8节"
+        }
+      ]
+    },
+    {
+      "kcmc": "学术规范",
+      "kcMc": "学术规范",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "林老师",
+          "jsmc": "未知地点",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 10,
+          "skzc_Dm": "",
+          "sjms": "星期五 ９－１０节"
+        }
+      ]
+    },
+    {
+      "kcmc": "部分匹配课",
+      "kcMc": "部分匹配课",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "胡老师",
+          "jsmc": "城北校区 101",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 8,
+          "skzc_Dm": "",
+          "sjms": "星期二 1-2节；星期四 待定"
+        }
+      ]
+    },
+    {
+      "kcmc": "逆序节次课",
+      "kcMc": "逆序节次课",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "胡老师",
+          "jsmc": "城北校区 102",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 8,
+          "skzc_Dm": "",
+          "sjms": "星期二 4-2节"
+        }
+      ]
+    },
+    {
+      "kcmc": "越界节次课",
+      "kcMc": "越界节次课",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "胡老师",
+          "jsmc": "城北校区 103",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 8,
+          "skzc_Dm": "",
+          "sjms": "星期二 25节"
+        }
+      ]
+    },
+    {
+      "kcmc": "无",
+      "kcMc": "暂无",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "胡老师",
+          "jsmc": "城北校区 104",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 8,
+          "skzc_Dm": "",
+          "sjms": "星期四 1-2节"
+        }
+      ]
+    },
+    {
+      "kcmc": "空安排课",
+      "kcMc": "空安排课",
+      "xqEntity": null,
+      "jss": []
+    }
+  ],
+  "now": "2026-09-01"
+}

@@ -1,0 +1,59 @@
+{
+  "specVersion": 1,
+  "key": "ysu",
+  "name": "燕山大学（研究生）",
+  "initial": "Y",
+  "version": "1.0.0",
+  "author": "上游 Haooz（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://cer.ysu.edu.cn/authserver/login?service=https%3A%2F%2Fyjsxt.ysu.edu.cn%2Fapi%2FcasLogin%2Fysu",
+  "scheduleUrlHint": "https://yjsxt.ysu.edu.cn/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [
+    "yjsxt.ysu.edu.cn"
+  ],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表 · 2026-2027-1 学期 2026-09-01 回退周一 2026-08-31、重复行去重、多人教师拼接、周日课程与有效 10 节节次时间",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：多段与不连续节次拆段 · 分号拆段、1,2,5,6 连续拆段、同课同师同地同周合并连堂、同安排不同教师去重保留且独立不合并",
+      "extracted": "fixtures/multi-segments-and-noncontiguous.extracted.json",
+      "expected": "fixtures/multi-segments-and-noncontiguous.expected.json"
+    },
+    {
+      "name": "合成用例：多种周次写法与超 30 周 · 裸单双含周字前后缀、括号单双、整串末尾全局单双、共 N 周与学分序号剥离、第 31-32 周截断抬高至 30 周与全超跳过",
+      "extracted": "fixtures/weeks-forms-and-over30.extracted.json",
+      "expected": "fixtures/weeks-forms-and-over30.expected.json"
+    },
+    {
+      "name": "合成用例：节次时间非法回落与 H3 顺推 · 节次重叠校验失败回落内置 12 节表（08:00-22:00），第 13-14 节顺推补齐、第 15 节越 23:59 截停提醒",
+      "extracted": "fixtures/timeslots-fallback-and-h3.extracted.json",
+      "expected": "fixtures/timeslots-fallback-and-h3.expected.json"
+    },
+    {
+      "name": "合成用例：春季学期与 1 月推算 · 1 月推断学期未命中列表首项时取春季学期 2025-2026-2（2026-02-20 回退周一 2026-02-16）、第 24 周抬高至 24 周、空节次表省略 periodTimes",
+      "extracted": "fixtures/spring-term-and-january.extracted.json",
+      "expected": "fixtures/spring-term-and-january.expected.json"
+    },
+    {
+      "name": "合成用例：占位词与脏数据 · 非标准学期串按 now 推算周一、缺课名/空安排/待定/越界星期/逆序节次/3-204 数字教室跳过提醒、教师与教室占位词转 null",
+      "extracted": "fixtures/placeholders-messy.extracted.json",
+      "expected": "fixtures/placeholders-messy.expected.json"
+    },
+    {
+      "name": "合成用例：长文本提醒截短 · 超长学期名、超 20 字课名与超长无效周次原文进提醒前统一截到 20 字且单条不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒满 20 条溢出 · 触发 22 条核对提示，保留前 19 条，第 20 条替换为「另有 3 条核对提示没有显示，请以教务为准核对」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

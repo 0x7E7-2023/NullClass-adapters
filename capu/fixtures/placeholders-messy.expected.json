@@ -1,0 +1,45 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "教务给出的学期总周数超过 30 周（共 32 周），已按 30 周导入，请在「学期管理」里核对",
+    "教务给出的节次时间不完整或有冲突，已改用默认节次时间导入，请在「学期管理」里核对",
+    "有 3 条上课安排的上课时间没能对上节次时间，已按教务给出的节次号导入，请在「学期管理」里核对",
+    "有 4 条课表安排数据不全（缺课程名 1 条、缺星期或星期不在 1-7 1 条、缺节次或节次超出 1-20 节 1 条、缺周次或周次全超出 1-30 周 1 条），已跳过，如发现少课请反馈",
+    "有 3 门课没给上课教师、2 门课没给上课地点（例如 航空英语、创新实践、工程训练）：已照常导入，空着的项可在「编辑课程」里补上"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027 学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 30,
+      "courses": [
+        {
+          "name": "航空英语",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 8, "weekType": "ALL", "location": null }
+          ]
+        },
+        {
+          "name": "创新实践",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 8, "weekType": "ALL", "location": null }
+          ]
+        },
+        {
+          "name": "工程训练",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 8, "weekType": "ALL", "location": "龙泉校区" }
+          ]
+        }
+      ]
+    }
+  ]
+}

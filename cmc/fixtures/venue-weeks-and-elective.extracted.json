@@ -1,0 +1,86 @@
+{
+  "term": {
+    "code": "202601",
+    "label": "2026-2027学年第一学期",
+    "source": "page"
+  },
+  "today": "2026-09-10",
+  "hours": [
+    { "jcdm": "1", "qssj": "08:00", "jssj": "08:45" },
+    { "jcdm": "2", "qssj": "08:55", "jssj": "09:40" },
+    { "jcdm": "3", "qssj": "10:00", "jssj": "10:45" },
+    { "jcdm": "4", "qssj": "10:55", "jssj": "11:40" },
+    { "jcdm": "5", "qssj": "14:00", "jssj": "14:45" },
+    { "jcdm": "6", "qssj": "14:55", "jssj": "15:40" },
+    { "jcdm": "7", "qssj": "16:00", "jssj": "16:45" },
+    { "jcdm": "8", "qssj": "16:55", "jssj": "17:40" },
+    { "jcdm": "9", "qssj": "18:30", "jssj": "19:15" },
+    { "jcdm": "10", "qssj": "19:25", "jssj": "20:10" }
+  ],
+  "dates": [
+    { "xqmc": "1", "rq": "2026-09-07" }
+  ],
+  "startDateFailed": false,
+  "tasks": [
+    { "kcrwdm": "K1", "xdfsmc": "任选", "kcflmc": "公共艺术类", "kcdlmc": "通识教育" },
+    { "kcrwdm": "K2", "xdfsmc": "任选", "kcflmc": "人文素质", "kcdlmc": "通识教育选修" },
+    { "kcrwdm": "K3", "xdfsmc": "任选", "kcflmc": "专业拓展", "kcdlmc": "专业选修" },
+    { "kcrwdm": "K4", "xdfsmc": "任选", "kcflmc": "公共艺术类", "kcdlmc": "通识" },
+    { "kcrwdm": "K5", "xdfsmc": "必修", "kcflmc": "艺术", "kcdlmc": "通识" }
+  ],
+  "tasksFailed": false,
+  "rows": [
+    {
+      "kcmc": "音乐鉴赏",
+      "kcrwdm": "K1",
+      "teaxms": "周甲",
+      "jxcdmc": "综合楼101",
+      "jxcdmc2": "实验楼3-204-1,实验楼3-204-2,-3,坏格式项",
+      "xq": 1,
+      "ps": 1,
+      "pe": 2,
+      "zc": "1-4"
+    },
+    {
+      "kcmc": "医学伦理",
+      "kcrwdm": "K2",
+      "teaxms": "吴乙",
+      "jxcdmc": "",
+      "bapjxcd": "1",
+      "xq": 2,
+      "ps": 3,
+      "pe": 4,
+      "zc": "1-8"
+    },
+    {
+      "kcmc": "临床技能",
+      "kcrwdm": "K3",
+      "teaxms": "郑丙",
+      "jxcdmc": "技能中心201",
+      "xq": 3,
+      "ps": 5,
+      "pe": 6,
+      "zc": "1-6"
+    },
+    {
+      "kcmc": "合唱团(艺术)",
+      "kcrwdm": "K4",
+      "teaxms": "冯丁",
+      "jxcdmc": "礼堂",
+      "xq": 4,
+      "ps": 7,
+      "pe": 8,
+      "zc": "1-4"
+    },
+    {
+      "kcmc": "病理学",
+      "kcrwdm": "K5",
+      "teaxms": "陈戊",
+      "jxcdmc": "教学楼102",
+      "xq": 5,
+      "ps": 9,
+      "pe": 10,
+      "zc": "1-12"
+    }
+  ]
+}

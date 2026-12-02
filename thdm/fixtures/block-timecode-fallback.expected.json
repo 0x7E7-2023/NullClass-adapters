@@ -1,0 +1,66 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "教务给出的节次时间是按多节合并标注的，无法直接拆出每节时间，已改用默认节次时间导入，请在「学期管理」里核对",
+    "第 2、4 周课表读取失败或超时，这些周次的排课可能不完整，请以教务为准核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027 学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 5,
+      "courses": [
+        {
+          "name": "计算机基础",
+          "teacher": "陈老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 5,
+              "weekType": "ALL",
+              "location": "机房201"
+            }
+          ]
+        },
+        {
+          "name": "创新创业",
+          "teacher": "刘老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 6,
+              "startPeriod": 5,
+              "endPeriod": 6,
+              "startWeek": 5,
+              "endWeek": 5,
+              "weekType": "ALL",
+              "location": "阶梯教室1"
+            }
+          ]
+        },
+        {
+          "name": "体育与健康",
+          "teacher": "周教练",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 7,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 3,
+              "weekType": "ODD",
+              "location": "田径场"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,171 @@
+{
+  "selectedSemester": {
+    "id": "202601",
+    "xqmc": "2026年秋季学期"
+  },
+  "items": [
+    {
+      "kcmc": "城西主课甲",
+      "kcMc": "城西主课甲",
+      "xqEntity": {
+        "ksrq": "2026-09-02",
+        "jsrq": "",
+        "xqmc": "2026年秋季学期"
+      },
+      "jss": [
+        {
+          "js_Xm": "张老师",
+          "jsmc": "城西校区 101",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 25,
+          "skzc_Dm": "",
+          "sjms": "星期一 5-6节"
+        }
+      ]
+    },
+    {
+      "kcmc": "城西主课乙",
+      "kcMc": "城西主课乙",
+      "xqEntity": {
+        "ksrq": "2026-09-04",
+        "jsrq": "",
+        "xqmc": "2026年秋季学期"
+      },
+      "jss": [
+        {
+          "js_Xm": "李老师",
+          "jsmc": "城西校区 102",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 31,
+          "skzc_Dm": "",
+          "sjms": "星期二 10-14节"
+        }
+      ]
+    },
+    {
+      "kcmc": "城北混课",
+      "kcMc": "城北混课",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "王老师",
+          "jsmc": "城北校区 201",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 16,
+          "skzc_Dm": "",
+          "sjms": "星期三 5-6节"
+        }
+      ]
+    },
+    {
+      "kcmc": "未知地点课",
+      "kcMc": "未知地点课",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "待定",
+          "jsmc": "未知",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 16,
+          "skzc_Dm": "",
+          "sjms": "星期四 5-6节"
+        },
+        {
+          "js_Xm": "赵老师",
+          "jsmc": "城西校区 103",
+          "lxfs": "9",
+          "kszc": 1,
+          "jszc": 5,
+          "skzc_Dm": "",
+          "sjms": "星期五 1-2节"
+        },
+        {
+          "js_Xm": "赵老师",
+          "jsmc": "城西校区 103",
+          "lxfs": "0",
+          "kszc": 10,
+          "jszc": 5,
+          "skzc_Dm": "",
+          "sjms": "星期五 3-4节"
+        },
+        {
+          "js_Xm": "赵老师",
+          "jsmc": "城西校区 103",
+          "lxfs": "4",
+          "kszc": null,
+          "jszc": null,
+          "skzc_Dm": "31-35",
+          "sjms": "星期五 5-6节"
+        },
+        {
+          "js_Xm": "赵老师",
+          "jsmc": "城西校区 103",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 8,
+          "skzc_Dm": "",
+          "sjms": "无星期"
+        }
+      ]
+    },
+    {
+      "kcmc": "双校区课",
+      "kcMc": "双校区课",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "钱老师",
+          "jsmc": "城北校区与城西校区 301",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 16,
+          "skzc_Dm": "",
+          "sjms": "星期六 1-2节"
+        }
+      ]
+    },
+    {
+      "kcmc": "未知",
+      "kcMc": "",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "孙老师",
+          "jsmc": "城西校区 104",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 8,
+          "skzc_Dm": "",
+          "sjms": "星期日 1-2节"
+        }
+      ]
+    },
+    {
+      "kcmc": "空安排课",
+      "kcMc": "空安排课",
+      "xqEntity": null,
+      "jss": []
+    },
+    {
+      "kcmc": "待定课",
+      "kcMc": "待定课",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "孙老师",
+          "jsmc": "城西校区 105",
+          "lxfs": "4",
+          "kszc": null,
+          "jszc": null,
+          "skzc_Dm": "待定",
+          "sjms": "星期日 3-4节"
+        }
+      ]
+    }
+  ],
+  "now": "2026-09-02"
+}

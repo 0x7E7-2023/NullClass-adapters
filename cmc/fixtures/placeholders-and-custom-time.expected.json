@@ -1,0 +1,90 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "导入的是教务系统默认的学期（2026-2027学年第一学期）；要导入别的学期，请先在教务课表页里切换到那个学期，再点「提取课表」",
+    "没能取到教务系统的第 1 周日期，已按9 月 1 日所在周的周一推算为 2026-08-31，请在学期管理里核对成学校实际开学日",
+    "教务系统没有给出学期总周数，已按 20 周导入（课表最晚排到第 8 周），请在学期管理里核对",
+    "教务系统没有给出节次时间，将使用空课默认 12 节节次时间，请在学期管理里核对",
+    "有 1 门课的上课时间与导入的节次时间不一致（例如 局部解剖学）：已按节次导入，请在教务系统核对",
+    "有 1 门课没给上课教师（例如 医学微生物学）：已照常导入，教师暂时空着，可在「编辑课程」里补上",
+    "有 2 门课的教师为占位文字（例如 局部解剖学、组织胚胎学）：已留空，可在「编辑课程」里补上",
+    "有 1 门课没给上课地点（例如 医学免疫学）：已照常导入，地点暂时空着，可在「编辑课程」里补上",
+    "有 1 门课的上课地点为占位文字（例如 局部解剖学）：已留空，可在「编辑课程」里补上",
+    "有 1 门课没给结束节次（例如 医学免疫学），已按只上开始那一节导入，请在「编辑课程」里核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 20,
+      "courses": [
+        {
+          "name": "局部解剖学",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "组织胚胎学",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "不用场地"
+            }
+          ]
+        },
+        {
+          "name": "医学免疫学",
+          "teacher": "赵甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 5,
+              "endPeriod": 5,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "医学微生物学",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 7,
+              "endPeriod": 8,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "基础楼302"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

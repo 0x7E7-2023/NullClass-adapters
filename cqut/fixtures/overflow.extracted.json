@@ -1,0 +1,41 @@
+{
+  "semester": {
+    "yearTerm": "2026-2027-1",
+    "firstWeekDate": "09/09",
+    "weekList": [],
+    "failedWeeks": [2],
+    "timeSlotsFailed": true
+  },
+  "timeSlots": null,
+  "events": [
+    {
+      "eventName": "高等数学",
+      "memberName": "未知",
+      "address": "A101",
+      "weekDay": 1,
+      "sessionStart": 1,
+      "sessionLast": 2,
+      "sessionList": [1, 2],
+      "weekList": [1, 2, 3, 4]
+    },
+    { "eventName": "失效课程01", "memberName": "师01", "address": "室01", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程02", "memberName": "师02", "address": "室02", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程03", "memberName": "师03", "address": "室03", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程04", "memberName": "师04", "address": "室04", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程05", "memberName": "师05", "address": "室05", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程06", "memberName": "师06", "address": "室06", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程07", "memberName": "师07", "address": "室07", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程08", "memberName": "师08", "address": "室08", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程09", "memberName": "师09", "address": "室09", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程10", "memberName": "师10", "address": "室10", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程11", "memberName": "师11", "address": "室11", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程12", "memberName": "师12", "address": "室12", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程13", "memberName": "师13", "address": "室13", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程14", "memberName": "师14", "address": "室14", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程15", "memberName": "师15", "address": "室15", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程16", "memberName": "师16", "address": "室16", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程17", "memberName": "师17", "address": "室17", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] },
+    { "eventName": "失效课程18", "memberName": "师18", "address": "室18", "weekDay": 9, "sessionStart": 1, "sessionLast": 2, "sessionList": [1, 2], "weekList": [1] }
+  ],
+  "now": "2026-09-10"
+}

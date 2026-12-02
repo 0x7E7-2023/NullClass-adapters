@@ -1,0 +1,62 @@
+{
+  "specVersion": 1,
+  "key": "fosu",
+  "name": "佛山大学",
+  "initial": "F",
+  "version": "1.0.0",
+  "author": "上游 e7g（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://100.fosu.edu.cn/",
+  "scheduleUrlHint": "https://100.fosu.edu.cn/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本 · 第X大节行标签、教室内 [01-02]节/[01-02-03]节剥离、周次内 [03-04节]、14 节默认节次时间（08:00-21:30）与第 1 学期 9 月第二个周一推算（2026-09-14）",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：pendingCourse 衔接与悬空提醒 · 同名无周次分段把教师衔接给紧邻后续块，换课与末尾悬空分段记入提醒不静默丢课，含无 title font 与第 7 大节",
+      "extracted": "fixtures/pending-and-hidden-kb.extracted.json",
+      "expected": "fixtures/pending-and-hidden-kb.expected.json"
+    },
+    {
+      "name": "合成用例：周次全写法与数字教室防吞并 · 整串末尾 (单周)/周(双)、裸前置 单1-8周(双) 9-16周、括号前置粘合、(单)1-8周,9-16周、共 N 周、波浪线与裸文本教室 3-204/1-101 防吞并",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：H3 节次顺推与越 23:59 截停 · 14 节表后第 15-16 节按 5 分钟课间 45 分钟顺推（21:35-23:10），第 17 节越过 23:59 截停并提醒",
+      "extracted": "fixtures/period-h3.extracted.json",
+      "expected": "fixtures/period-h3.expected.json"
+    },
+    {
+      "name": "合成用例：占位词与脏块 · 待定/<待定>/未知/暂无/无/未指定等占位词先清洗再回落备用字段并转 null，四类脏块计数点名、(1)/(实验)/超 30 周丢弃、多段节次拆条与课表备注",
+      "extracted": "fixtures/placeholders-messy.extracted.json",
+      "expected": "fixtures/placeholders-messy.expected.json"
+    },
+    {
+      "name": "合成用例：第 2 学期推算、22 周抬高与合并规则 · 2025-2026-2 锚定 3 月第二个周一（2026-03-09）、22 周抬高总周数、同课不同教师不合并、同师相邻/重叠合并、同格去重与周次并集",
+      "extracted": "fixtures/spring-and-merge.extracted.json",
+      "expected": "fixtures/spring-and-merge.expected.json"
+    },
+    {
+      "name": "合成用例：长课名与长原文截短 · 缺教师/缺地点/跳过/悬空长课名、长备注与长歧义周次段全部截到 20 字，每条提醒不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：warn 满 20 条溢出 · 真实触发 21 条不同提醒，前 19 条正常展示，第 20 条替换为「另有 2 条提醒未列出」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    },
+    {
+      "name": "合成用例：无学期兜底 · 缺 #xnxq01id 时按提取日（2026-10-14）推算学期名与所在周周一（2026-10-12）",
+      "extracted": "fixtures/no-term-now.extracted.json",
+      "expected": "fixtures/no-term-now.expected.json"
+    }
+  ]
+}

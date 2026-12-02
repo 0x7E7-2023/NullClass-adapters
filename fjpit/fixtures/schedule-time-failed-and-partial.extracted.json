@@ -1,0 +1,20 @@
+{
+  "semester": {
+    "value": "2026-2027-1",
+    "label": "2026-2027学年第一学期"
+  },
+  "config": {
+    "startDate": "",
+    "totalWeeks": 16
+  },
+  "timeSlots": null,
+  "scheduleTimeFailed": true,
+  "entries": [
+    { "week": 1, "day": 1, "startNode": 1, "endNode": 2, "course": "数字电路", "teacherName": "陈老师", "spaceName": "电工楼102" },
+    { "week": 3, "day": 1, "startNode": 1, "endNode": 2, "course": "数字电路", "teacherName": "陈老师", "spaceName": "电工楼102" },
+    { "week": 4, "day": 1, "startNode": 1, "endNode": 2, "course": "数字电路", "teacherName": "陈老师", "spaceName": "电工楼102" },
+    { "week": 1, "day": 3, "startNode": 6, "endNode": 7, "course": "体育", "teacherName": "赵老师", "spaceName": "操场" }
+  ],
+  "failedWeeks": [5, 2],
+  "now": "2026-10-14"
+}

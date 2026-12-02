@@ -1,0 +1,70 @@
+{
+  "term": {
+    "code": "2026-2027-2"
+  },
+  "today": "2026-11-04",
+  "sectionList": [],
+  "sectionFailed": true,
+  "termWeeks": [],
+  "weeksFailed": true,
+  "arrangedList": [
+    {
+      "courseCode": "ENG101",
+      "courseName": "大学英语",
+      "teachClassId": "E01",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "beginTime": "08:30",
+      "endTime": "10:10",
+      "week": "1111111111111111",
+      "campusName": "龙泉校区",
+      "placeName": "外语楼102",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "1-16周 <a>刘老师</a>" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    },
+    {
+      "courseCode": "CS102",
+      "courseName": "计算机基础",
+      "teachClassId": "C02",
+      "dayOfWeek": 3,
+      "beginSection": 3,
+      "endSection": 4,
+      "beginTime": "",
+      "endTime": "",
+      "week": "11111111",
+      "campusName": "",
+      "placeName": "机房204",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "1-8周 <a>周老师</a>" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    },
+    {
+      "courseCode": "BAD01",
+      "courseName": "无效节次课",
+      "teachClassId": "B01",
+      "dayOfWeek": 5,
+      "beginSection": 0,
+      "endSection": 0,
+      "beginTime": "",
+      "endTime": "",
+      "week": "1111",
+      "campusName": "",
+      "placeName": "A101",
+      "tags": [],
+      "cellWeekTeacherClassroomDetail": [
+        { "text": "1-4周 <a>郑老师</a>" }
+      ],
+      "multiCourseTitleDetail": [],
+      "titleDetail": []
+    }
+  ],
+  "skippedWeeks": [3, 4]
+}

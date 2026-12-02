@@ -1,0 +1,26 @@
+{
+  "term": {
+    "id": "2026-2027-1",
+    "name": "2026-2027学年第一学期",
+    "source": "current",
+    "count": 1
+  },
+  "campus": {
+    "id": "99",
+    "name": "新校区",
+    "source": "only",
+    "count": 1
+  },
+  "today": "2026-10-14",
+  "firstWeekDates": null,
+  "teachingWeeks": null,
+  "rows": [
+    {
+      "courseName": "晚间实验课",
+      "teacherName": "陈老师",
+      "location": "实验楼9",
+      "classWeekDetails": "1-24周",
+      "weekNoteDetail": "113,114,115"
+    }
+  ]
+}

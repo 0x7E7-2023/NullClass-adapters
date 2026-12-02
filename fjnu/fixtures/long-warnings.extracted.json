@@ -1,0 +1,99 @@
+{
+  "now": "2026-10-14",
+  "semesterName": null,
+  "headers": ["周一", "周二", "周三", "周四", "周五", "周六", "周日", "自定"],
+  "totalTddivCount": 5,
+  "rows": [
+    {
+      "sectionLabel": "第1节",
+      "cells": [
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "大数据分析与人工智能前沿理论研究与实践导论"],
+                ["校区", "暂无"],
+                ["教室", "无"],
+                ["起始周", "1-8(超级无敌长且超过二十个汉字的括号教学备注说明)"],
+                ["单双周", "全部"],
+                ["教师", "待定"]
+              ]
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "云计算与分布式存储架构设计原理及应用实践课程"],
+                ["校区", "旗山"],
+                ["教室", "知明101"],
+                ["起始周", "1-8周隔双单超长标记内容展示文本一定超过二十个字"],
+                ["单双周", "全部"],
+                ["教师", "陈教授"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "自然语言处理与知识图谱构建方法研究专题课程"],
+                ["校区", "旗山"],
+                ["教室", "知明102"],
+                ["起始周", "3-204"],
+                ["单双周", "全部"],
+                ["教师", "李教授"]
+              ]
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "计算机视觉与模式识别核心算法分析高级研讨课"],
+                ["校区", "旗山"],
+                ["教室", "知明103"],
+                ["起始周", "2,4,6"],
+                ["单双周", "单"],
+                ["教师", "王教授"]
+              ]
+            }
+          ]
+        },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "学术伦理与科研规范及论文写作技巧专题讲座课程"],
+                ["校区", "旗山"],
+                ["教室", "报告厅"],
+                ["起始周", "1-8"],
+                ["单双周", "全部"],
+                ["教师", "赵教授"]
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,103 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "导入的是教务系统默认的学期（2026-2027学年第一学期）；要导入别的学期，请先在教务课表页里切换到那个学期，再点「提取课表」",
+    "开学日期取自教务系统：第 1 周从 2026-09-07 开始，请在学期管理里核对",
+    "教务系统没有给出学期总周数；课表最晚排到第 30 周，超过 20 周，已按 30 周导入，请在学期管理里核对",
+    "有 5 行课表信息不全（缺课程名称 1 行、星期无效 1 行、节次无效 1 行、周次为空或全超 1~30 周 2 行、未识别周次如「31-35、待定」），已跳过，如发现少课请对照教务系统核对",
+    "有 1 处括号里只写了数字序号（如 (1)、(1-2)），已按教学班序号忽略，请核对周次",
+    "有 1 处周次里的括号备注（如 (3组)）不是周次，已忽略，请核对周次",
+    "有 7 个周次超出 1~30 周范围，已丢弃，请对照教务系统核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 30,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:45" },
+        { "periodIndex": 2, "start": "08:55", "end": "09:40" },
+        { "periodIndex": 3, "start": "10:00", "end": "10:45" },
+        { "periodIndex": 4, "start": "10:55", "end": "11:40" },
+        { "periodIndex": 5, "start": "14:00", "end": "14:45" },
+        { "periodIndex": 6, "start": "14:55", "end": "15:40" },
+        { "periodIndex": 7, "start": "16:00", "end": "16:45" },
+        { "periodIndex": 8, "start": "16:55", "end": "17:40" }
+      ],
+      "courses": [
+        {
+          "name": "课程A",
+          "teacher": "师甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "楼101" },
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "楼101" }
+          ]
+        },
+        {
+          "name": "课程B",
+          "teacher": "师乙",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "楼102" },
+            { "dayOfWeek": 1, "startPeriod": 3, "endPeriod": 4, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "楼102" }
+          ]
+        },
+        {
+          "name": "课程C",
+          "teacher": "师丙",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "楼103" },
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "楼103" }
+          ]
+        },
+        {
+          "name": "课程D",
+          "teacher": "师丁",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 9, "weekType": "ODD", "location": "楼104" },
+            { "dayOfWeek": 2, "startPeriod": 3, "endPeriod": 4, "startWeek": 10, "endWeek": 16, "weekType": "ALL", "location": "楼104" }
+          ]
+        },
+        {
+          "name": "课程E",
+          "teacher": "师戊",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 5, "weekType": "ODD", "location": "楼105" },
+            { "dayOfWeek": 3, "startPeriod": 1, "endPeriod": 2, "startWeek": 9, "endWeek": 15, "weekType": "ODD", "location": "楼105" }
+          ]
+        },
+        {
+          "name": "课程F",
+          "teacher": "师己",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "楼106" },
+            { "dayOfWeek": 3, "startPeriod": 3, "endPeriod": 4, "startWeek": 6, "endWeek": 8, "weekType": "ALL", "location": "楼106" }
+          ]
+        },
+        {
+          "name": "课程G",
+          "teacher": "师庚",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "楼107" }
+          ]
+        },
+        {
+          "name": "课程H",
+          "teacher": "师辛",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 30, "weekType": "ALL", "location": "楼108" }
+          ]
+        }
+      ]
+    }
+  ]
+}

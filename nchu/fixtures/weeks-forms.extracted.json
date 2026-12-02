@@ -1,0 +1,133 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1",
+    "source": "selected",
+    "count": 1
+  },
+  "filtered": false,
+  "headerLabels": 7,
+  "mergedCells": 0,
+  "unmappedCells": 0,
+  "remarks": "",
+  "items": [
+    {
+      "day": 1,
+      "rowLabel": "01~02节",
+      "name": "周次课A",
+      "tchSpans": ["01~02节", "教师：师甲"],
+      "tchText": "01~02节 教师：师甲",
+      "weekText": "单1-8周(双) 9-16周 星期一",
+      "roomText": "1-101"
+    },
+    {
+      "day": 2,
+      "rowLabel": "01~02节",
+      "name": "周次课B",
+      "tchSpans": ["01~02节", "教师：师乙"],
+      "tchText": "01~02节 教师：师乙",
+      "weekText": "1-8周(单)9-16周(双) 周二",
+      "roomText": "3-204"
+    },
+    {
+      "day": 3,
+      "rowLabel": "01~02节",
+      "name": "周次课C",
+      "tchSpans": ["01~02节", "教师：师丙"],
+      "tchText": "01~02节 教师：师丙",
+      "weekText": "(单)1-8周(双)9-16周 星期三",
+      "roomText": "教103"
+    },
+    {
+      "day": 4,
+      "rowLabel": "01~02节",
+      "name": "周次课D",
+      "tchSpans": ["01~02节", "教师：师丁"],
+      "tchText": "01~02节 教师：师丁",
+      "weekText": "(单)1-8周，(双)9-16周 周四",
+      "roomText": "教104"
+    },
+    {
+      "day": 5,
+      "rowLabel": "01~02节",
+      "name": "周次课E",
+      "tchSpans": ["01~02节", "教师：师戊"],
+      "tchText": "01~02节 教师：师戊",
+      "weekText": "(单)第1-8周 星期五",
+      "roomText": "教105"
+    },
+    {
+      "day": 6,
+      "rowLabel": "01~02节",
+      "name": "周次课F",
+      "tchSpans": ["01~02节", "教师：师己"],
+      "tchText": "01~02节 教师：师己",
+      "weekText": "(单)1-8周,9-16周 星期六",
+      "roomText": "教106"
+    },
+    {
+      "day": 7,
+      "rowLabel": "01~02节",
+      "name": "周次课G",
+      "tchSpans": ["01~02节", "教师：师庚"],
+      "tchText": "01~02节 教师：师庚",
+      "weekText": "1-8周(共8周),9-16周 星期日",
+      "roomText": "教107"
+    },
+    {
+      "day": 1,
+      "rowLabel": "03~04节",
+      "name": "周次课H",
+      "tchSpans": ["03~04节", "教师：师辛"],
+      "tchText": "03~04节 教师：师辛",
+      "weekText": "1~8,10~16周 周一",
+      "roomText": "教201"
+    },
+    {
+      "day": 2,
+      "rowLabel": "03~04节",
+      "name": "周次课I",
+      "tchSpans": ["03~04节", "教师：师壬"],
+      "tchText": "03~04节 教师：师壬",
+      "weekText": "第3周 星期二",
+      "roomText": "教202"
+    },
+    {
+      "day": 3,
+      "rowLabel": "03~04节",
+      "name": "周次课J",
+      "tchSpans": ["03~04节", "教师：师癸"],
+      "tchText": "03~04节 教师：师癸",
+      "weekText": "3-204 第1-16周 星期三",
+      "roomText": "3-204"
+    },
+    {
+      "day": 4,
+      "rowLabel": "03~04节",
+      "name": "周次课K",
+      "tchSpans": ["03~04节", "教师：师子"],
+      "tchText": "03~04节 教师：师子",
+      "weekText": "1-9,11-16(单周) 星期四",
+      "roomText": "教203"
+    },
+    {
+      "day": 5,
+      "rowLabel": "03~04节",
+      "name": "周次课L",
+      "tchSpans": ["03~04节", "教师：师丑"],
+      "tchText": "03~04节 教师：师丑",
+      "weekText": "2-8,10-14(双周) 周五",
+      "roomText": "教204"
+    },
+    {
+      "day": 6,
+      "rowLabel": "03~04节",
+      "name": "周次课M",
+      "tchSpans": ["03~04节", "教师：师寅"],
+      "tchText": "03~04节 教师：师寅",
+      "weekText": "第4-6,8-19周 星期六",
+      "roomText": "教205"
+    }
+  ]
+}

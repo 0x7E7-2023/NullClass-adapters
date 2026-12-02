@@ -1,0 +1,70 @@
+{
+  "now": "2027-03-10",
+  "term": {
+    "code": "2026-2027-2",
+    "name": "2026-2027-2",
+    "source": "selected",
+    "count": 2
+  },
+  "filtered": false,
+  "headerLabels": 7,
+  "mergedCells": 0,
+  "unmappedCells": 0,
+  "remarks": "",
+  "items": [
+    {
+      "day": 1,
+      "rowLabel": "01~02节",
+      "name": "工程力学",
+      "tchSpans": ["学分:4", "01~04节", "教师：陈老师"],
+      "tchText": "学分:4 01~04节 教师：陈老师",
+      "weekText": "第1-16周 星期一",
+      "roomText": "教学楼101"
+    },
+    {
+      "day": 1,
+      "rowLabel": "03~04节",
+      "name": "工程力学",
+      "tchSpans": ["学分:4", "03~06节", "教师：陈老师"],
+      "tchText": "学分:4 03~06节 教师：陈老师",
+      "weekText": "第1-16周 星期一",
+      "roomText": "教学楼101"
+    },
+    {
+      "day": 1,
+      "rowLabel": "01~02节",
+      "name": "工程力学",
+      "tchSpans": ["学分:4", "01~06节", "教师：陈老师"],
+      "tchText": "学分:4 01~06节 教师：陈老师",
+      "weekText": "第1-16周 星期一",
+      "roomText": "教学楼101"
+    },
+    {
+      "day": 1,
+      "rowLabel": "01~02节",
+      "name": "工程力学",
+      "tchSpans": ["学分:4", "01~02节", "教师：周老师"],
+      "tchText": "学分:4 01~02节 教师：周老师",
+      "weekText": "第1-16周 星期一",
+      "roomText": "教学楼101"
+    },
+    {
+      "day": 2,
+      "rowLabel": "05~06节",
+      "name": "毕业设计指导",
+      "tchSpans": ["学分:6", "05~06节", "教师：刘教授"],
+      "tchText": "学分:6 05~06节 教师：刘教授",
+      "weekText": "第1-10周 星期二",
+      "roomText": "实训楼201"
+    },
+    {
+      "day": 2,
+      "rowLabel": "05~06节",
+      "name": "毕业设计指导",
+      "tchSpans": ["学分:6", "05~06节", "教师：刘教授"],
+      "tchText": "学分:6 05~06节 教师：刘教授",
+      "weekText": "第11-22周 星期二",
+      "roomText": "实训楼201"
+    }
+  ]
+}

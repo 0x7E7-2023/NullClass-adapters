@@ -1,0 +1,87 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": null,
+    "name": null
+  },
+  "thBlocks": [
+    { "rowspan": 5, "text": "08:00-12:05" },
+    { "rowspan": 5, "text": "14:00-18:05" }
+  ],
+  "cols": 9,
+  "remarks": "期末考试周不排课",
+  "rows": [
+    [
+      { "col": 1, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 3, "span": 1, "th": true, "text": "星期二", "parts": [] },
+      { "col": 4, "span": 1, "th": true, "text": "星期三", "parts": [] },
+      { "col": 5, "span": 1, "th": true, "text": "星期四", "parts": [] },
+      { "col": 6, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 7, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 8, "span": 1, "th": true, "text": "星期五", "parts": [] }
+    ],
+    [
+      { "text": "无列号", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "O_2_0",
+            "html": "缺师课<br/><font title=\"周次(节次)\">1-35(周),(1),(实验)[11节]</font><br/><font title=\"教室\">101</font>"
+          }
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "O_9_0",
+            "html": "未映射课<br/><font title=\"老师\">甲</font><br/><font title=\"周次(节次)\">1-8(周)[01-02节]</font><br/><font title=\"教室\">102</font>"
+          }
+        ]
+      },
+      {
+        "col": 3,
+        "span": 2,
+        "text": "",
+        "parts": [
+          {
+            "id": "",
+            "html": "跨列课<br/><font title=\"老师\">乙</font><br/><font title=\"周次(节次)\">1-8周 隔周[13节]</font><br/><font title=\"教室\">202</font>"
+          }
+        ]
+      },
+      {
+        "col": 5,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "O_4_0",
+            "html": "超夜课<br/><font title=\"老师\">丙</font><br/><font title=\"周次(节次)\">1-8(周)[15节]</font><br/><font title=\"教室\">303</font>"
+          }
+        ]
+      },
+      {
+        "col": 8,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "O_5_0",
+            "html": "无周次课<br/><font title=\"老师\">丁</font><br/><font title=\"教室\">404</font>"
+          },
+          {
+            "id": "O_5_1",
+            "html": "孤立标记课<br/><font title=\"老师\">戊</font><br/><font title=\"周次(节次)\">单[01-02节]</font><br/><font title=\"教室\">405</font>"
+          }
+        ]
+      }
+    ]
+  ]
+}

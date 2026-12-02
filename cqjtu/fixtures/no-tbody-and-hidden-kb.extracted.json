@@ -1,0 +1,55 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027学年第一学期"
+  },
+  "filtered": false,
+  "cols": 8,
+  "remarks": "",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(1,2小节) 08:20-09:55", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">工程力学</font><br/><font title=\"教师\">陈老师</font><br/><font title=\"周次(节次)\">1-8(周)[01-02节]</font><br/><font title=\"教室\">知行楼102</font><br/>---------------------<br/><font>道路勘测</font><br/><font title=\"教师\">周老师</font><br/><font title=\"周次(节次)\">9-16(周)[01-02节]</font><br/><font title=\"教室\">知行楼103</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(3,4小节) 10:15-11:50", "parts": [] },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "创新实践<br/><font title=\"周次(节次)\">1-16(周)[04节]</font><br/><font title=\"地点\">双创中心301</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(5,6小节) 14:00-15:35", "parts": [] },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">桥梁工程</font><br/><font title=\"教师\">吴老师</font><br/><font title=\"周次(节次)\">1-12(周)</font><br/><font title=\"教室\">明德楼308</font>"
+        ]
+      }
+    ]
+  ]
+}

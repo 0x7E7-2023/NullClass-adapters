@@ -1,0 +1,39 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027学年第一学期"
+  },
+  "thBlocks": [
+    { "rowspan": 3, "text": "08:00-10:30" },
+    { "rowspan": 2, "text": "10:00-11:30" }
+  ],
+  "cols": 8,
+  "remarks": "",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "th": true, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "th": true, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "th": true, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "th": true, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "th": true, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "th": true, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第13-14节", "parts": [] },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "B1_2_0",
+            "html": "晚间自修<br/><font title=\"老师\">王老师</font><br/><font title=\"周次(节次)\">1-10(周)[13-14节]</font><br/><font title=\"教室\">博学楼101</font>"
+          }
+        ]
+      }
+    ]
+  ]
+}

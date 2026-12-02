@@ -1,0 +1,84 @@
+{
+  "semester": {
+    "yearTerm": "2026-2027-2",
+    "firstWeekDate": "02/22",
+    "weekList": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+    "failedWeeks": [],
+    "timeSlotsFailed": false
+  },
+  "timeSlots": [
+    { "sessionNum": 1, "startTime": "08:00", "endTime": "08:45" },
+    { "sessionNum": 2, "startTime": "08:55", "endTime": "09:40" },
+    { "sessionNum": 3, "startTime": "10:00", "endTime": "10:45" },
+    { "sessionNum": 4, "startTime": "10:55", "endTime": "11:40" },
+    { "sessionNum": 5, "startTime": "14:00", "endTime": "14:45" },
+    { "sessionNum": 6, "startTime": "14:55", "endTime": "15:40" },
+    { "sessionNum": 7, "startTime": "16:00", "endTime": "16:45" },
+    { "sessionNum": 8, "startTime": "16:55", "endTime": "17:40" },
+    { "sessionNum": 9, "startTime": "18:30", "endTime": "19:15" },
+    { "sessionNum": 10, "startTime": "19:25", "endTime": "20:10" }
+  ],
+  "events": [
+    {
+      "eventName": "软件工程实践",
+      "memberName": "陈老师",
+      "address": "实训楼301",
+      "weekDay": 1,
+      "sessionStart": 1,
+      "sessionLast": 6,
+      "sessionList": [1, 2, 5, 6],
+      "weekList": [1, 2, 3, 4]
+    },
+    {
+      "eventName": "数据结构",
+      "memberName": "周老师",
+      "address": "一教102",
+      "weekDay": 2,
+      "sessionStart": 1,
+      "sessionLast": 2,
+      "sessionList": [1, 2],
+      "weekList": [1, 2, 3, 4]
+    },
+    {
+      "eventName": "数据结构",
+      "memberName": "周老师",
+      "address": "一教102",
+      "weekDay": 2,
+      "sessionStart": 3,
+      "sessionLast": 2,
+      "sessionList": [],
+      "weekList": [1, 2]
+    },
+    {
+      "eventName": "大学物理",
+      "memberName": "刘老师",
+      "address": "二教201",
+      "weekDay": 3,
+      "sessionStart": 3,
+      "sessionLast": 2,
+      "sessionList": [3, 4],
+      "weekList": [1, 2, 3]
+    },
+    {
+      "eventName": "大学物理",
+      "memberName": "赵老师",
+      "address": "二教201",
+      "weekDay": 3,
+      "sessionStart": 3,
+      "sessionLast": 2,
+      "sessionList": [3, 4],
+      "weekList": [1, 2, 3]
+    },
+    {
+      "eventName": "形势与政策",
+      "memberName": "孙老师",
+      "address": "阶梯教室",
+      "weekDay": 5,
+      "sessionStart": 9,
+      "sessionLast": null,
+      "sessionList": [],
+      "weekList": [1, 5, 9]
+    }
+  ],
+  "now": "2027-02-23"
+}

@@ -1,0 +1,40 @@
+{
+  "mode": "datum",
+  "campus": "迎新校区",
+  "term": {
+    "id": "301",
+    "label": "2026-2027学年第一学期",
+    "pickedBy": "selected"
+  },
+  "semesters": [
+    { "id": "301", "label": "2026-2027学年第一学期", "selected": true }
+  ],
+  "semesterMeta": {
+    "startDate": "2026-09-07",
+    "endDate": "2027-01-09",
+    "weekStartOnSunday": "1"
+  },
+  "publishedIds": [201],
+  "unpublishedCount": 0,
+  "lessonList": [
+    { "id": 201, "courseName": "线性代数", "name": null, "teacherNames": ["孙老师"] }
+  ],
+  "scheduleList": [
+    { "lessonId": 201, "weekday": 7, "weekIndex": 1, "startTime": "08:00", "endTime": "09:35", "personName": "孙老师", "roomName": "主楼102" }
+  ],
+  "courseUnitList": [
+    { "indexNo": 1, "startTime": "08:00", "endTime": "08:45" },
+    { "indexNo": 2, "startTime": "08:50", "endTime": "09:35" },
+    { "indexNo": 3, "startTime": "09:50", "endTime": "10:35" },
+    { "indexNo": 4, "startTime": "10:40", "endTime": "11:25" },
+    { "indexNo": 5, "startTime": "11:30", "endTime": "12:15" },
+    { "indexNo": 6, "startTime": "13:30", "endTime": "14:15" },
+    { "indexNo": 7, "startTime": "14:20", "endTime": "15:05" },
+    { "indexNo": 8, "startTime": "15:10", "endTime": "15:55" },
+    { "indexNo": 9, "startTime": "16:10", "endTime": "16:55" },
+    { "indexNo": 10, "startTime": "17:00", "endTime": "17:45" },
+    { "indexNo": 11, "startTime": "17:50", "endTime": "18:35" },
+    { "indexNo": 12, "startTime": "19:30", "endTime": "20:15" },
+    { "indexNo": 13, "startTime": "20:20", "endTime": "21:05" }
+  ]
+}

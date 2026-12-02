@@ -1,0 +1,18 @@
+{
+  "infoFailed": true,
+  "info": null,
+  "items": [
+    {
+      "courseName": "计算机网络",
+      "teacherName": "马老师",
+      "campus": "朝阳校区",
+      "buildingName": "东区",
+      "classroomName": "402",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "01111111111111111111111"
+    }
+  ],
+  "now": "2026-10-14"
+}

@@ -1,0 +1,28 @@
+{
+  "semester": {
+    "code": "2026-2027-1",
+    "ksrq": "开学时间待确定且这是一段超过二十个字的说明文字",
+    "source": "api"
+  },
+  "queryWeeks": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+  "over30QueryWeeks": false,
+  "failedWeeks": [],
+  "slots": [
+    {
+      "queryWeek": 3,
+      "timeCode": "1_2",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 2,
+      "courses": [
+        {
+          "courseName": "高等工程数学与数值分析综合实验强化训练课程",
+          "teacherName": "待定",
+          "classroomName": "实验楼201",
+          "weeks": "第一阶段基础实训和第二阶段综合考核周次安排"
+        }
+      ]
+    }
+  ],
+  "now": "2026-09-09"
+}

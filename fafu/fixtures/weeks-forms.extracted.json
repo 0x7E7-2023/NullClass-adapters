@@ -1,0 +1,83 @@
+{
+  "now": "2026-09-10",
+  "term": {
+    "xn": "2026",
+    "xq": "1",
+    "name": "2026-2027学年第一学期",
+    "source": "selected"
+  },
+  "cells": [
+    {
+      "rowSectionStart": 1,
+      "rowSpan": 2,
+      "dayByRect": 1,
+      "colIndex": 1,
+      "lines": [
+        "植物学",
+        "周一第1,2节{第1-17周|2节/周}",
+        "吴老师",
+        "下安区101"
+      ]
+    },
+    {
+      "rowSectionStart": 3,
+      "rowSpan": 2,
+      "dayByRect": 2,
+      "colIndex": 2,
+      "lines": [
+        "遗传学",
+        "周二第3,4节{单1-8周(双) 9-16周}",
+        "郑老师",
+        "下安区102"
+      ]
+    },
+    {
+      "rowSectionStart": 5,
+      "rowSpan": 2,
+      "dayByRect": 3,
+      "colIndex": 3,
+      "lines": [
+        "生态学",
+        "周三第5,6节{(单)1-8周,10-16周}",
+        "冯老师",
+        "下安区103"
+      ]
+    },
+    {
+      "rowSectionStart": 7,
+      "rowSpan": 2,
+      "dayByRect": 4,
+      "colIndex": 4,
+      "lines": [
+        "土壤学",
+        "周四第7,8节{第5-8节,1-4周共4周(1)(调课)}",
+        "卫老师",
+        "下安区104"
+      ]
+    },
+    {
+      "rowSectionStart": 1,
+      "rowSpan": 2,
+      "dayByRect": 5,
+      "colIndex": 5,
+      "lines": [
+        "作物育种学",
+        "周五第1,2节{8-6周(单双)}",
+        "蒋老师",
+        "下安区105"
+      ]
+    },
+    {
+      "rowSectionStart": 3,
+      "rowSpan": 2,
+      "dayByRect": 6,
+      "colIndex": 6,
+      "lines": [
+        "农业气象学",
+        "周六第3,4节{２５－３２周}",
+        "沈老师",
+        "下安区106"
+      ]
+    }
+  ]
+}

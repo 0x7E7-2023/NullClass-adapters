@@ -1,0 +1,138 @@
+{
+  "semester": {
+    "code": "2026-2027-1",
+    "ksrq": "2026-08-31",
+    "source": "current"
+  },
+  "items": [
+    {
+      "weekCode": "2",
+      "courses": [
+        {
+          "courseName": "离散数学",
+          "teacherName": "TeacherA",
+          "classroomName": "101",
+          "time": "1,2",
+          "weeks": "单1-8周(双) 9-16周"
+        },
+        {
+          "courseName": "线性代数",
+          "teacherName": "TeacherB",
+          "classroomName": "102",
+          "time": "3,4",
+          "weeks": "1-8周(单) 9-16周(双)"
+        }
+      ]
+    },
+    {
+      "weekCode": "3",
+      "courses": [
+        {
+          "courseName": "概率论",
+          "teacherName": "TeacherC",
+          "classroomName": "103",
+          "time": "1,2",
+          "weeks": "(单)1-8周(双)9-16周"
+        },
+        {
+          "courseName": "编译原理",
+          "teacherName": "TeacherD",
+          "classroomName": "104",
+          "time": "3,4",
+          "weeks": "(单)1-8周，(双)9-16周"
+        }
+      ]
+    },
+    {
+      "weekCode": "4",
+      "courses": [
+        {
+          "courseName": "操作系统",
+          "teacherName": "TeacherE",
+          "classroomName": "105",
+          "time": "1,2",
+          "weeks": "(单)第1-8周"
+        },
+        {
+          "courseName": "软件工程",
+          "teacherName": "TeacherF",
+          "classroomName": "106",
+          "time": "3,4",
+          "weeks": "(单)1-8周,9-16周"
+        }
+      ]
+    },
+    {
+      "weekCode": "5",
+      "courses": [
+        {
+          "courseName": "计算机网络",
+          "teacherName": "TeacherG",
+          "classroomName": "107",
+          "time": "1,2",
+          "weeks": "1-9,11-16(单周)"
+        },
+        {
+          "courseName": "密码学",
+          "teacherName": "TeacherH",
+          "classroomName": "108",
+          "time": "3,4",
+          "weeks": "第3-4节,10-16周(3学分),(1-2)共7周"
+        }
+      ]
+    },
+    {
+      "weekCode": "6",
+      "courses": [
+        {
+          "courseName": "数字逻辑",
+          "teacherName": "TeacherI",
+          "classroomName": "3-204",
+          "time": "1,2",
+          "weeks": "1-8周 3-204"
+        },
+        {
+          "courseName": "创新实践",
+          "teacherName": "TeacherJ",
+          "classroomName": "202",
+          "time": "3,4",
+          "weeks": "28-32周"
+        }
+      ]
+    },
+    {
+      "weekCode": "7",
+      "courses": [
+        {
+          "courseName": "形式语言与自动机",
+          "teacherName": "TeacherK",
+          "classroomName": "301",
+          "time": "1,2",
+          "weeks": "2-16 双周"
+        },
+        {
+          "courseName": "信息安全导论",
+          "teacherName": "TeacherL",
+          "classroomName": "302",
+          "time": "3,4",
+          "weeks": "单周 1-8"
+        },
+        {
+          "courseName": "算法分析",
+          "teacherName": "TeacherM",
+          "classroomName": "303",
+          "time": "5,6",
+          "weeks": "1-8周 双周"
+        },
+        {
+          "courseName": "人机交互",
+          "teacherName": "TeacherN",
+          "classroomName": "304",
+          "time": "7,8",
+          "weeks": "1-9,11-16 双周"
+        }
+      ]
+    }
+  ],
+  "now": "2026-09-01"
+}

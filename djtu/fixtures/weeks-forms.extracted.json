@@ -1,0 +1,113 @@
+{
+  "year": "46",
+  "term": "2",
+  "today": "2026-09-10",
+  "campusChoice": 0,
+  "bigSections": [],
+  "slotTexts": [
+    "节次",
+    "第1节 08:00 - 08:45",
+    "第2节 08:50 - 09:35",
+    "第3节 10:00 - 10:45",
+    "第4节 10:50 - 11:35",
+    "第5节 13:30 - 14:15",
+    "第6节 14:20 - 15:05",
+    "第7节 15:25 - 16:10",
+    "第8节 16:15 - 17:00",
+    "第9节 18:00 - 18:45",
+    "第10节 18:46 - 19:30",
+    "第11节 19:35 - 20:20"
+  ],
+  "weekInfo": {
+    "weekOptions": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+    "currentWeek": 1,
+    "td0Text": "2026-08-31"
+  },
+  "courses": [
+    {
+      "name": "周次A-前置单括号",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "5-15(单)周", "dayText": "星期一", "sectionText": "1-2节", "location": "A1" }]
+    },
+    {
+      "name": "周次B-全角双周",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "１-８周（双）", "dayText": "星期一", "sectionText": "3-4节", "location": "A2" }]
+    },
+    {
+      "name": "周次C-逗号前后标记",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "(单)1-8周,(双)9-16周", "dayText": "星期二", "sectionText": "1-2节", "location": "A3" }]
+    },
+    {
+      "name": "周次D-无逗号隔空格",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "(单)1-8周(双) 9-16周", "dayText": "星期二", "sectionText": "3-4节", "location": "A4" }]
+    },
+    {
+      "name": "周次E-全角逗号前后标记",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "(单)1-8周，(双)9-16周", "dayText": "星期三", "sectionText": "1-2节", "location": "A5" }]
+    },
+    {
+      "name": "周次F-无逗号紧凑连写",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "(单)1-8周(双)9-16周", "dayText": "星期三", "sectionText": "3-4节", "location": "A6" }]
+    },
+    {
+      "name": "周次G-段首带第",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "(单)第1-8周", "dayText": "星期四", "sectionText": "1-2节", "location": "A7" }]
+    },
+    {
+      "name": "周次H-后置连写标记",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "1-8周(单)9-16周(双)", "dayText": "星期四", "sectionText": "3-4节", "location": "A8" }]
+    },
+    {
+      "name": "周次I-单周后接全周",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "(单)1-8周,9-16周", "dayText": "星期五", "sectionText": "1-2节", "location": "A9" }]
+    },
+    {
+      "name": "周次J-共N周只剥备注",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "1-4周(共8周),9-12周", "dayText": "星期五", "sectionText": "3-4节", "location": "A10" }]
+    },
+    {
+      "name": "周次K-节次前缀摘除",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "第17-18节,第３-４节,５-８周", "dayText": "星期六", "sectionText": "1-2节", "location": "A11" }]
+    },
+    {
+      "name": "周次L-备注与序号与单双同写",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "1-6周(3学分)(1)", "dayText": "星期六", "sectionText": "3-4节", "location": "A12" }]
+    },
+    {
+      "name": "周次M-单双同写与第至",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "第1周至第4周(单双周)", "dayText": "星期日", "sectionText": "1-2节", "location": "A13" }]
+    },
+    {
+      "name": "周次N-裸单加无逗号双",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "单1-8周(双)9-16周", "dayText": "星期日", "sectionText": "3-4节", "location": "A14" }]
+    },
+    {
+      "name": "周次O-裸单加空格双",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "单1-8周(双) 9-16周", "dayText": "星期日", "sectionText": "5-6节", "location": "A15" }]
+    },
+    {
+      "name": "周次P-后置空格标记",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "1-8周(单) 9-16周(双)", "dayText": "星期日", "sectionText": "7-8节", "location": "A16" }]
+    },
+    {
+      "name": "周次Q-无周字后置空格标记",
+      "teachers": ["甲"],
+      "blocks": [{ "weekText": "1-8(单) 9-16(双)", "dayText": "星期日", "sectionText": "9-10节", "location": "A17" }]
+    }
+  ]
+}

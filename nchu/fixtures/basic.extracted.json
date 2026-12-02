@@ -1,0 +1,61 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1",
+    "source": "selected",
+    "count": 2
+  },
+  "filtered": false,
+  "headerLabels": 7,
+  "mergedCells": 0,
+  "unmappedCells": 0,
+  "remarks": "",
+  "items": [
+    {
+      "day": 1,
+      "rowLabel": "01~02节",
+      "name": "高等数学A",
+      "tchSpans": ["学分:5", "01~02小节", "教师：张伟"],
+      "tchText": "学分:5 01~02小节 教师：张伟",
+      "weekText": "第4-6,8-19周 星期一",
+      "roomText": "博学楼F栋-F302"
+    },
+    {
+      "day": 1,
+      "rowLabel": "03~04节",
+      "name": "高等数学A",
+      "tchSpans": ["学分:5", "03~04节", "教师：张伟"],
+      "tchText": "学分:5 03~04节 教师：张伟",
+      "weekText": "第4-6,8-19周 星期一",
+      "roomText": "博学楼F栋-F302"
+    },
+    {
+      "day": 2,
+      "rowLabel": "01~02节",
+      "name": "大学英语",
+      "tchSpans": ["学分:3", "01~02节", "教师：李敏"],
+      "tchText": "学分:3 01~02节 教师：李敏",
+      "weekText": "第5,7,9,11,13,15,17,19周 星期二",
+      "roomText": "教学楼A201"
+    },
+    {
+      "day": 3,
+      "rowLabel": "05~06节",
+      "name": "线性代数",
+      "tchSpans": ["学分:3", "05~06小节", "教师：王磊"],
+      "tchText": "学分:3 05~06小节 教师：王磊",
+      "weekText": "第2-16周(双) 星期三",
+      "roomText": "明德楼B102"
+    },
+    {
+      "day": 4,
+      "rowLabel": "09~10节",
+      "name": "航空概论",
+      "tchSpans": ["学分:2", "09~10节", "教师：赵雪"],
+      "tchText": "学分:2 09~10节 教师：赵雪",
+      "weekText": "第9周 星期四",
+      "roomText": "航空楼105"
+    }
+  ]
+}

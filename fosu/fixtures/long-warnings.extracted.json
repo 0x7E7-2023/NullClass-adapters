@@ -1,0 +1,58 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1",
+    "source": "selected",
+    "count": 2
+  },
+  "cols": 8,
+  "remarks": "本学期实验类与实践类超长备注内容需要学生在教务系统单独确认时间",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "th": true, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "th": true, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "th": true, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "th": true, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "th": true, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "th": true, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第一大节", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "云计算与分布式系统架构设计原理及综合实验课程<br/><font title=\"老师\">待定</font><br/><font title=\"周次(节次)\">1-16(周)</font><br/><font title=\"教室\">暂无</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "人工智能前沿技术导论与综合实践超长课程名称<br/><font title=\"老师\">张教授</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "大数据分析与商业智能应用综合实训长名称课程<br/><font title=\"周次(节次)\">暂无</font>"
+        ]
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "软件工程质量保障课程<br/><font title=\"老师\">王老师</font><br/><font title=\"周次(节次)\">1-16单双交替含超长说明文本的测试分段信息(含超长括号备注文本内容需要被完整截短处理)</font><br/><font title=\"教室\">信息楼205</font>"
+        ]
+      }
+    ]
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "term": "2026年春季研究生超长学期名称超过二十个字的示例文本",
+  "inferredTerm": "2025-2026-2",
+  "settingFailed": true,
+  "timeSlots": [],
+  "items": [
+    {
+      "courseName": "高级分布式计算机系统架构与大规模并行计算导论",
+      "classTimeRange": "1-16周 周一 1-2节；31-35周 周二 1-2节；第零周到负一周外加非法超长周次描述测试文本 周三 1-2节；1-16周 周四 待定",
+      "teachers": [],
+      "classroomName": ""
+    },
+    {
+      "courseName": "超长名称但是全部课程安排都无法解析的演示课程名称",
+      "classTimeRange": "",
+      "teachers": ["陈老师"],
+      "classroomName": "101"
+    }
+  ],
+  "now": "2026-03-04"
+}

@@ -1,0 +1,36 @@
+{
+  "year": "46",
+  "term": "2",
+  "today": "2026-09-10",
+  "campusChoice": null,
+  "bigSections": [],
+  "slotTexts": [
+    "节次",
+    "第1节 08:00 - 08:45",
+    "第3节 10:00 - 10:45"
+  ],
+  "weekInfo": null,
+  "courses": [
+    {
+      "name": "创新创业讲座",
+      "teachers": ["刘老师"],
+      "blocks": [
+        { "weekText": "1-8周", "dayText": "星期二", "sectionText": "12节", "location": "学术报告厅" }
+      ]
+    },
+    {
+      "name": "夜校选修",
+      "teachers": ["孙老师"],
+      "blocks": [
+        { "weekText": "1-10周", "dayText": "星期四", "sectionText": "13-14节", "location": "主楼501" }
+      ]
+    },
+    {
+      "name": "深夜自习辅导",
+      "teachers": ["马老师"],
+      "blocks": [
+        { "weekText": "1-4周", "dayText": "星期日", "sectionText": "15节", "location": "图书馆" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1",
+    "source": "selected",
+    "count": 2
+  },
+  "cols": 8,
+  "remarks": "",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "th": true, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "th": true, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "th": true, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "th": true, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "th": true, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "th": true, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第一大节", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "高等数学A<br/><font title=\"老师\">张老师</font><br/><font title=\"周次(节次)\">1-16(周)</font><br/><font title=\"教室\">教学楼A101[01-02]节</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "物理实验<br/><font title=\"教师\">李老师</font><br/><font title=\"周次(节次)\">1-15(单)</font><br/><font title=\"地点\">实验楼B201[01-02-03]节</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第二大节", "parts": [] },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "大学英语<br/><font title=\"老师\">王老师</font><br/><font title=\"周次(节次)\">2-16(双)[03-04节]</font><br/><font title=\"教室\">外语楼305</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第6大节", "parts": [] },
+      {
+        "col": 5,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "学术讲座<br/><font title=\"老师\">赵老师</font><br/><font title=\"周次(节次)\">1-8(周)</font><br/><font title=\"教室\">仙溪校区C102</font>"
+        ]
+      }
+    ]
+  ]
+}

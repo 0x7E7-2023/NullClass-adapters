@@ -1,0 +1,71 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1"
+  },
+  "filtered": false,
+  "cols": 8,
+  "remarks": "实验课程另行通知",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(1,2小节) 08:20-09:55", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">占位课A</font><br/><font title=\"教师\">未知</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font><br/><font title=\"教室\">暂无教室</font>",
+          "<font data-kbtc=\"1\">占位课B</font><br/><font title=\"教师\">待定教师</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font><br/><font title=\"教室\">未知地点</font>",
+          "<font data-kbtc=\"1\">占位课C</font><br/><font title=\"教师\">未指定</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font><br/><font title=\"教室\">待定教室</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">占位课D</font><br/><font title=\"教师\">暂无老师</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font><br/><font title=\"教室\">无</font>",
+          "<font data-kbtc=\"1\">双段节次课</font><br/><font title=\"教师\">陈老师</font><br/><font title=\"周次(节次)\">1-32(周)(1)(实验)[01-02节,05-06节]</font><br/><font title=\"教室\">实验楼101</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font title=\"教师\">张老师</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font>",
+          "<font data-kbtc=\"1\">缺周次课</font><br/><font title=\"教师\">李老师</font>",
+          "<font data-kbtc=\"1\">超节次课</font><br/><font title=\"教师\">赵老师</font><br/><font title=\"周次(节次)\">1-16(周)[51-52节]</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "午休", "parts": [] },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font data-kbtc=\"1\">缺节次课</font><br/><font title=\"教师\">孙老师</font><br/><font title=\"周次(节次)\">1-16(周)</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(3,4小节) 10:15-11:50", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "(5,6小节) 14:00-15:35", "parts": [] }
+    ]
+  ]
+}

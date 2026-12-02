@@ -1,0 +1,51 @@
+{
+  "term": "2026-2027-1",
+  "inferredTerm": "2026-2027-1",
+  "settingFailed": true,
+  "timeSlots": [],
+  "items": [
+    {
+      "courseName": "",
+      "classTimeRange": "1-16周 周一 1-2节",
+      "teachers": ["张老师"],
+      "classroomName": "101"
+    },
+    {
+      "courseName": "失效课甲",
+      "classTimeRange": "待定",
+      "teachers": ["李老师"],
+      "classroomName": "102"
+    },
+    {
+      "courseName": "失效课乙",
+      "classTimeRange": "",
+      "teachers": ["王老师"],
+      "classroomName": "103"
+    },
+    {
+      "courseName": "失效课丙",
+      "classTimeRange": "31-35周 周一 1-2节",
+      "teachers": ["赵老师"],
+      "classroomName": "104"
+    },
+    {
+      "courseName": "失效课丁",
+      "classTimeRange": "1-16周 周八 1-2节",
+      "teachers": ["钱老师"],
+      "classroomName": "105"
+    },
+    {
+      "courseName": "失效课戊",
+      "classTimeRange": "1-16周 周二 5-3节；3-204 周三 1-2节",
+      "teachers": ["孙老师"],
+      "classroomName": "106"
+    },
+    {
+      "courseName": "分布式系统",
+      "classTimeRange": "25-32周 周一 13-15节",
+      "teachers": [],
+      "classroomName": ""
+    }
+  ],
+  "now": "2026-09-10"
+}

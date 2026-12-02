@@ -1,0 +1,61 @@
+{
+  "specVersion": 1,
+  "key": "wynu",
+  "name": "滇西科技师范学院",
+  "initial": "W",
+  "version": "1.0.0",
+  "author": "上游 ZGxudQ（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://ciap.wynu.edu.cn/authserver/login?service=https%3A%2F%2Fehall.wynu.edu.cn%2Flogin%3Fservice%3Dhttps%3A%2F%2Fehall.wynu.edu.cn%2Fnew%2Findex.html",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": ["ehall.wynu.edu.cn"],
+  "fixtures": [
+    {
+      "name": "合成用例：wdkb 基本课表 · HHmm 节次归一、实验课拼接、括号教师、占位词、去重与缺字段脏行",
+      "extracted": "fixtures/wdkb-basic.extracted.json",
+      "expected": "fixtures/wdkb-basic.expected.json"
+    },
+    {
+      "name": "合成用例：wdkb 调课处理 · 完整调课删原加新、不完整或非法新时间不动原课并提醒、13 节表兜底",
+      "extracted": "fixtures/wdkb-changes.extracted.json",
+      "expected": "fixtures/wdkb-changes.expected.json"
+    },
+    {
+      "name": "合成用例：wdkb 多项回落 · 列表首项学期、本机周一开学日、总周数默认 20 被第 30 周抬高、调课失败、教师回落 JSM",
+      "extracted": "fixtures/wdkb-fallbacks.extracted.json",
+      "expected": "fixtures/wdkb-fallbacks.expected.json"
+    },
+    {
+      "name": "合成用例：kbapp 基本课表 · 起止时间反查节次与回落、校区教室去重、占位词回落、开学日对齐周一",
+      "extracted": "fixtures/kbapp-basic.extracted.json",
+      "expected": "fixtures/kbapp-basic.expected.json"
+    },
+    {
+      "name": "合成用例：kbapp 部分降级 · skippedWeeks 提醒、总周数超 30 截断、单双周详情匹配与数字教室不误吞",
+      "extracted": "fixtures/kbapp-partial.extracted.json",
+      "expected": "fixtures/kbapp-partial.expected.json"
+    },
+    {
+      "name": "合成用例：周次文字各写法 · 前置/后置单双标记、空格全角逗号无逗号、段首第、共N周、学分与序号剥离",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：节次 H3 补齐 · 10 节表先接内置 11-12 节再按 5 分 45 分顺推至 14 节、第 15 节越过 23:59 停止",
+      "extracted": "fixtures/h3-extend.extracted.json",
+      "expected": "fixtures/h3-extend.expected.json"
+    },
+    {
+      "name": "合成用例：长文本提醒截短 · 长学期名、长课名缺教师地点、长课名未匹配调课全部截到 20 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒溢出汇总 · 超过 20 条保留前 19 条，第 20 条准确汇总另有 5 条未显示",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

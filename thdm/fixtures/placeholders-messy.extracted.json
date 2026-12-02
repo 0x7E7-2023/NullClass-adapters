@@ -1,0 +1,76 @@
+{
+  "semester": {
+    "code": "2026-2027-1",
+    "ksrq": "2019-09-01 00:00:00",
+    "source": "api"
+  },
+  "queryWeeks": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18],
+  "over30QueryWeeks": false,
+  "failedWeeks": [],
+  "slots": [
+    { "queryWeek": 1, "timeCode": "1_1", "startTime": "08:00", "endTime": "08:45", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "1_1", "startTime": "08:30", "endTime": "09:15", "weekCode": 3, "courses": [] },
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 2,
+      "courses": [
+        { "courseName": "数据结构", "teacherName": "未知教师", "classroomName": "暂无地点", "weeks": "1-16" },
+        { "courseName": "<待定>", "teacherName": "王老师", "classroomName": "A101", "weeks": "1-16" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "3_4",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 3,
+      "courses": [
+        { "courseName": "操作系统", "teacherName": "<待定>", "classroomName": "未指定", "weeks": "1-16" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "5_6",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 4,
+      "courses": [
+        { "courseName": "编译原理", "teacherName": "暂无", "classroomName": "无", "weeks": "1-16" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": "8",
+      "courses": [
+        { "courseName": "越界星期课", "teacherName": "刘老师", "classroomName": "A201", "weeks": "1-8" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "4_2",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 5,
+      "courses": [
+        { "courseName": "逆序节次课", "teacherName": "刘老师", "classroomName": "A202", "weeks": "1-8" }
+      ]
+    },
+    {
+      "queryWeek": 0,
+      "timeCode": "7_8",
+      "startTime": "",
+      "endTime": "",
+      "weekCode": 6,
+      "courses": [
+        { "courseName": "缺周次课", "teacherName": "刘老师", "classroomName": "A203", "weeks": "待定周" }
+      ]
+    }
+  ],
+  "now": "2026-09-09"
+}

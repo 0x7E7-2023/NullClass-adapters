@@ -1,0 +1,53 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "教务学期列表没有当前推算学期，已自动选择列表第一项「2025-2026学年 第2学期」导入，请在「学期管理」里核对",
+    "教务系统没有给出开学日期，已按 2026-02-20 所在周的周一推算为 2026-02-16，请在「学期管理」里核对",
+    "教务系统没有给出学期总周数，已按 20 周导入，请在「学期管理」里核对",
+    "课表里有第 24 周的课，超过默认的 20 周，学期总周数已按 24 周导入，请在「学期管理」里核对",
+    "教务系统没有给出节次时间，将使用空课默认 12 节节次时间，请在「学期管理」里核对"
+  ],
+  "terms": [
+    {
+      "name": "2025-2026学年 第2学期",
+      "firstDay": "2026-02-16",
+      "totalWeeks": 24,
+      "courses": [
+        {
+          "name": "深度学习",
+          "teacher": "何教授",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 24,
+              "weekType": "ALL",
+              "location": "信息楼 201"
+            }
+          ]
+        },
+        {
+          "name": "模式识别",
+          "teacher": "吕教授",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "信息楼 202"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

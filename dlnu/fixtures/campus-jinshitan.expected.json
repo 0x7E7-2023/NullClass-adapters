@@ -1,0 +1,83 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "教务系统未标记当前学期，已默认导入学期列表第 1 项（2026-2027学年第一学期），请在学期管理里核对",
+    "学校有多个校区，未选择具体校区，已暂按「金石滩校区」导入，如不符请在学期管理里调整节次时间",
+    "教务给出的第一周日期为 2026-09-09，第 1 周已回退到同一周的周一 2026-09-07，请在学期管理里核对",
+    "已按金石滩校区节次时间导入（第 1 节 08:30-09:10），请在学期管理里核对",
+    "有 2 门课的自定上下课时间与所选校区节次时间不一致（例如 海洋生物学、生物统计），已按节次导入，请在「编辑课程」里核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 19,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:30", "end": "09:10" },
+        { "periodIndex": 2, "start": "09:20", "end": "10:00" },
+        { "periodIndex": 3, "start": "10:20", "end": "11:00" },
+        { "periodIndex": 4, "start": "11:10", "end": "11:50" },
+        { "periodIndex": 5, "start": "13:30", "end": "14:10" },
+        { "periodIndex": 6, "start": "14:20", "end": "15:00" },
+        { "periodIndex": 7, "start": "15:20", "end": "16:00" },
+        { "periodIndex": 8, "start": "16:10", "end": "16:50" },
+        { "periodIndex": 9, "start": "18:30", "end": "19:10" },
+        { "periodIndex": 10, "start": "19:20", "end": "20:00" },
+        { "periodIndex": 11, "start": "20:10", "end": "20:50" },
+        { "periodIndex": 12, "start": "21:00", "end": "21:40" }
+      ],
+      "courses": [
+        {
+          "name": "海洋生物学",
+          "teacher": "周老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "实验楼201"
+            }
+          ]
+        },
+        {
+          "name": "海洋化学",
+          "teacher": "吴老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 5,
+              "endPeriod": 6,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "实验楼202"
+            }
+          ]
+        },
+        {
+          "name": "生物统计",
+          "teacher": "郑老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 9,
+              "endPeriod": 10,
+              "startWeek": 2,
+              "endWeek": 16,
+              "weekType": "EVEN",
+              "location": "教学楼301"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

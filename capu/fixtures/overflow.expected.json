@@ -1,0 +1,58 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "没能从教务读到开学日期，第 1 周已按本机日期所在周的周一推算为 2026-11-02，请在「学期管理」里核对",
+    "教务没有给出学期总周数，已按 20 周导入，请在「学期管理」里核对",
+    "没能从教务读到节次时间，将使用默认节次时间导入，请在「学期管理」里核对",
+    "有 22 条上课安排的上课时间没能对上节次时间，已按教务给出的节次号导入，请在「学期管理」里核对",
+    "课程周次「待查周A」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周B」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周C」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周D」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周E」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周F」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周G」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周H」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周I」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周J」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周K」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周L」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周M」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周N」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "课程周次「待查周O」没能完全认出，已按整表周次兜底，请在「编辑课程」里核对",
+    "另有 7 条核对提示没有显示，请以教务为准核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027 学年第一学期",
+      "firstDay": "2026-11-02",
+      "totalWeeks": 20,
+      "courses": [
+        { "name": "课程01", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A101" }] },
+        { "name": "课程02", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 1, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A102" }] },
+        { "name": "课程03", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 1, "startPeriod": 5, "endPeriod": 6, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A103" }] },
+        { "name": "课程04", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 1, "startPeriod": 7, "endPeriod": 8, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A104" }] },
+        { "name": "课程05", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A201" }] },
+        { "name": "课程06", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 2, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A202" }] },
+        { "name": "课程07", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 2, "startPeriod": 5, "endPeriod": 6, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A203" }] },
+        { "name": "课程08", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 2, "startPeriod": 7, "endPeriod": 8, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A204" }] },
+        { "name": "课程09", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 3, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A301" }] },
+        { "name": "课程10", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 3, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A302" }] },
+        { "name": "课程11", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 3, "startPeriod": 5, "endPeriod": 6, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A303" }] },
+        { "name": "课程12", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 3, "startPeriod": 7, "endPeriod": 8, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A304" }] },
+        { "name": "课程13", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 4, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A401" }] },
+        { "name": "课程14", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 4, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A402" }] },
+        { "name": "课程15", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 4, "startPeriod": 5, "endPeriod": 6, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A403" }] },
+        { "name": "课程16", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 4, "startPeriod": 7, "endPeriod": 8, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A404" }] },
+        { "name": "课程17", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 5, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A501" }] },
+        { "name": "课程18", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 5, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A502" }] },
+        { "name": "课程19", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 5, "startPeriod": 5, "endPeriod": 6, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A503" }] },
+        { "name": "课程20", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 5, "startPeriod": 7, "endPeriod": 8, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A504" }] },
+        { "name": "课程21", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 6, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A601" }] },
+        { "name": "课程22", "teacher": "张老师", "note": null, "blocks": [{ "dayOfWeek": 6, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "A602" }] }
+      ]
+    }
+  ]
+}

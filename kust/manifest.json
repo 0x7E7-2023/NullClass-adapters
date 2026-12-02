@@ -1,0 +1,59 @@
+{
+  "specVersion": 1,
+  "key": "kust",
+  "name": "昆明理工大学",
+  "initial": "K",
+  "version": "1.0.0",
+  "author": "上游 ZGxudQ（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://jwctsp.kust.edu.cn/integration/for-std/course-table",
+  "scheduleUrlHint": "https://jwctsp.kust.edu.cn/integration/for-std/course-table",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [
+    "cityjw.kust.edu.cn"
+  ],
+  "fixtures": [
+    {
+      "name": "合成用例：呈贡与迎新校区 datum 排课基本课表 · 多教师合并与工号剥离 · 多教室合并 · 单双周与零散周次 · 占位词转空 · 未公开课统计",
+      "extracted": "fixtures/datum-basic.extracted.json",
+      "expected": "fixtures/datum-basic.expected.json"
+    },
+    {
+      "name": "合成用例：呈贡校区 print 打印课表 · lessonId 与唯一 lessonCode 核对 · 核对不上跳过并提醒 · 校区与教室拼接 · 占位词转空",
+      "extracted": "fixtures/print-basic.extracted.json",
+      "expected": "fixtures/print-basic.expected.json"
+    },
+    {
+      "name": "合成用例：学期周日起始（weekStartOnSunday 多种写法）· 开学日回退对齐到周日 · 校历计算总周数",
+      "extracted": "fixtures/sunday-start.extracted.json",
+      "expected": "fixtures/sunday-start.expected.json"
+    },
+    {
+      "name": "合成用例：同一门课不同教师按教师拆成两条课程 · 近似节次匹配（包含未对齐与 60 分钟内最接近）与超 60 分钟跳过",
+      "extracted": "fixtures/teacher-split-and-approx.extracted.json",
+      "expected": "fixtures/teacher-split-and-approx.expected.json"
+    },
+    {
+      "name": "合成用例：节次表含 0 号与文字休息行跳过 · 在线节次短于最大节次时回落 13 节默认表 · 超出 13 节按规则顺推补齐并提醒",
+      "extracted": "fixtures/layout-rest-and-h3.extracted.json",
+      "expected": "fixtures/layout-rest-and-h3.expected.json"
+    },
+    {
+      "name": "合成用例：无学期信息、无节次表与无学期名时的回退推算 · 默认取首项与多学期提示 · 超 20 周抬高并提醒",
+      "extracted": "fixtures/no-meta-fallbacks.extracted.json",
+      "expected": "fixtures/no-meta-fallbacks.expected.json"
+    },
+    {
+      "name": "合成用例：超 20 字课名与学期名在提醒中截短 · 多类问题汇总每条提醒不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒超过 20 条时前 19 条照常展示 · 第 20 条替换为准确的剩余条数汇总",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

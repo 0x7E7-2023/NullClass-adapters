@@ -1,0 +1,11 @@
+{
+  "term": { "name": "", "code": "2026-2027-1", "xn": "2026-2027", "xq": "1", "selection": "first", "startDate": "", "totalWeeks": "" },
+  "today": "2026-11-03",
+  "courseRows": [
+    { "KBID": "F1", "KCM": "军事理论", "SKJS": "陈二", "JASMC": "启航楼201", "SKXQ": 1, "KSJC": 12, "JSJC": 13, "SKZC": "11111111" },
+    { "KBID": "F2", "KCM": "学术讲座", "SKJS": "何三", "JASMC": "主楼礼堂", "SKXQ": 2, "KSJC": 14, "JSJC": 15, "SKZC": "11110000" }
+  ],
+  "experimentRows": null,
+  "changeRows": null,
+  "periodRows": null
+}

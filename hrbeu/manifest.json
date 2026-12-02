@@ -1,0 +1,57 @@
+{
+  "specVersion": 1,
+  "key": "hrbeu",
+  "name": "哈尔滨工程大学",
+  "initial": "H",
+  "version": "1.0.0",
+  "author": "上游 penguinway（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://jwgl.hrbeu.edu.cn/jwapp/sys/emaphome/portal/index.do",
+  "scheduleUrlHint": "https://jwgl.hrbeu.edu.cn/jwapp/sys/wdkb/*default/index.do",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表 · 实验项目名与体育项目名后缀、占位教师回落、连堂合并、去重与缺字段脏行",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：周次位串 · 连续、单双、多段切分，第 31 周起丢弃并提醒，课表最晚周抬高学期总周数",
+      "extracted": "fixtures/weeks-bitmap.extracted.json",
+      "expected": "fixtures/weeks-bitmap.expected.json"
+    },
+    {
+      "name": "合成用例：调课停课 · 重复调课记录先去重、停课去周次、调课校验通过再改、异常类型与新时间不全原课不动",
+      "extracted": "fixtures/changes.extracted.json",
+      "expected": "fixtures/changes.expected.json"
+    },
+    {
+      "name": "合成用例：只有一门课 · 新时间不全与类型不认得时原课不动，不因提前删周次导致整次报错",
+      "extracted": "fixtures/changes-only.extracted.json",
+      "expected": "fixtures/changes-only.expected.json"
+    },
+    {
+      "name": "合成用例：缺项回落与顺推 · 学期取首项、开学日回落本机周一、总周数回落 20、13 节表按 H3 顺推第 14-15 节",
+      "extracted": "fixtures/fallbacks.extracted.json",
+      "expected": "fixtures/fallbacks.expected.json"
+    },
+    {
+      "name": "合成用例：无效节次表 · 教务节次时间重叠与断号时整表回落 13 节默认表并提醒",
+      "extracted": "fixtures/bad-periods.extracted.json",
+      "expected": "fixtures/bad-periods.expected.json"
+    },
+    {
+      "name": "合成用例：长课名提醒 · 超过 20 字的课名在提醒中统一截短到 20 字，每条不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒溢出 · 超过 20 条提醒时保留前 19 条，第 20 条汇总剩余条数",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

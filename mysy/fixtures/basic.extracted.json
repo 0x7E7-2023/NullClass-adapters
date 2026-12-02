@@ -1,0 +1,66 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1"
+  },
+  "thBlocks": [
+    { "rowspan": 5, "text": "08:00-12:20" },
+    { "rowspan": 1, "text": "午休" },
+    { "rowspan": 5, "text": "14:00 ~ 18:20" },
+    { "rowspan": 3, "text": "19:00-21:25" }
+  ],
+  "cols": 8,
+  "remarks": "",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "th": true, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "th": true, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "th": true, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "th": true, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "th": true, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "th": true, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第1-2节", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "A1_1_0",
+            "html": "高等数学A<br/><font title=\"老师\">张老师</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font><br/><font title=\"教室\">知行楼301</font>"
+          }
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "A1_3_0",
+            "html": "大学英语<br/><font title=\"老师\">待定</font><br/><font title=\"周次(节次)\">1-15(单)[01-02节]</font><br/><font title=\"教室\">待定</font>"
+          }
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第6-7节", "parts": [] },
+      {
+        "col": 5,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "A2_5_0",
+            "html": "程序设计基础<br/><font title=\"教师\">李老师</font><br/><font title=\"周次(节次)\">2-16(双)[06-07节]</font><br/><font title=\"地点\">实训楼B204</font>"
+          }
+        ]
+      }
+    ]
+  ]
+}

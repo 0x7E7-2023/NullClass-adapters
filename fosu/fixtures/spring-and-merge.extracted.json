@@ -1,0 +1,67 @@
+{
+  "now": "2026-03-01",
+  "term": {
+    "code": "2025-2026-2",
+    "name": "2025-2026-2",
+    "source": "selected",
+    "count": 2
+  },
+  "cols": 8,
+  "remarks": "",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "th": true, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "th": true, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "th": true, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "th": true, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "th": true, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "th": true, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第一大节", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "高等数学<br/><font title=\"老师\">张老师</font><br/><font title=\"周次(节次)\">1-22(周)</font><br/><font title=\"教室\">A101[01-02]节</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第二大节", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "高等数学<br/><font title=\"老师\">张老师</font><br/><font title=\"周次(节次)\">1-22(周)</font><br/><font title=\"教室\">A101[03-04]节</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第三大节", "parts": [] },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "数据结构<br/><font title=\"老师\">李老师</font><br/><font title=\"周次(节次)\">1-8(周)[05-06节]</font><br/><font title=\"教室\">B201</font>---------------------数据结构<br/><font title=\"老师\">李老师</font><br/><font title=\"周次(节次)\">1-8(周)[06-07节]</font><br/><font title=\"教室\">B201</font>---------------------数据结构<br/><font title=\"老师\">王老师</font><br/><font title=\"周次(节次)\">1-8(周)[05-06节]</font><br/><font title=\"教室\">B201</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第四大节", "parts": [] },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "大学体育<br/><font title=\"老师\">赵老师</font><br/><font title=\"周次(节次)\">1-8(周)[07-08节]</font><br/><font title=\"教室\">操场</font>---------------------大学体育<br/><font title=\"老师\">赵老师</font><br/><font title=\"周次(节次)\">1-8(周)[07-08节]</font><br/><font title=\"教室\">操场</font>---------------------大学体育<br/><font title=\"老师\">赵老师</font><br/><font title=\"周次(节次)\">9-16(周)[07-08节]</font><br/><font title=\"教室\">操场</font>"
+        ]
+      }
+    ]
+  ]
+}

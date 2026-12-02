@@ -1,0 +1,32 @@
+{
+  "semester": {
+    "value": "2026-2027-1",
+    "label": "2026-2027学年第一学期"
+  },
+  "config": {
+    "startDate": "2026-09-07",
+    "totalWeeks": 18
+  },
+  "timeSlots": [
+    { "jcdm": 1, "jcmc": "第1节", "jcskkssj": "08:00", "jcskjssj": "08:45" },
+    { "jcdm": 2, "jcmc": "第2节", "jcskkssj": "08:55", "jcskjssj": "09:40" },
+    { "jcdm": 3, "jcmc": "第3节", "jcskkssj": "10:00", "jcskjssj": "10:45" },
+    { "jcdm": 4, "jcmc": "第4节", "jcskkssj": "10:55", "jcskjssj": "11:40" },
+    { "jcdm": 5, "jcmc": "午休", "jcskkssj": "12:00", "jcskjssj": "14:00" },
+    { "jcdm": 6, "jcmc": "第5节", "jcskkssj": "14:00", "jcskjssj": "14:45" },
+    { "jcdm": 7, "jcmc": "第6节", "jcskkssj": "14:55", "jcskjssj": "15:40" },
+    { "jcdm": 8, "jcmc": "第7节", "jcskkssj": "16:00", "jcskjssj": "16:45" },
+    { "jcdm": 9, "jcmc": "第8节", "jcskkssj": "16:55", "jcskjssj": "17:40" },
+    { "jcdm": 10, "jcmc": "晚休", "jcskkssj": "17:40", "jcskjssj": "18:30" },
+    { "jcdm": 11, "jcmc": "第9节", "jcskkssj": "18:30", "jcskjssj": "19:15" },
+    { "jcdm": 12, "jcmc": "第10节", "jcskkssj": "19:25", "jcskjssj": "20:10" }
+  ],
+  "scheduleTimeFailed": false,
+  "entries": [
+    { "week": 1, "day": 1, "startNode": 11, "endNode": 12, "course": "晚间研讨", "teacherName": "孙老师", "spaceName": "阶梯教室" },
+    { "week": 1, "day": 2, "startNode": 13, "endNode": 14, "course": "夜间实验", "teacherName": "钱老师", "spaceName": "实验中心" },
+    { "week": 1, "day": 3, "startNode": 15, "endNode": 15, "course": "深夜上机", "teacherName": "周老师", "spaceName": "机房3" }
+  ],
+  "failedWeeks": [],
+  "now": "2026-09-07"
+}

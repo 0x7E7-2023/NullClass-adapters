@@ -1,0 +1,22 @@
+{
+  "mode": "wdkb",
+  "term": {
+    "name": "滇西科技师范学院二零二六至二零二七学年度第一学期超长学期名称测试",
+    "code": "2026-2027-1",
+    "xn": "2026-2027",
+    "xq": "1",
+    "source": "current",
+    "startDate": "2026-09-07",
+    "totalWeeks": "20"
+  },
+  "today": "2026-11-03",
+  "courseRows": [
+    { "KBID": "L1", "KCM": "这是一个超过二十个字的超长课程名称测试示例一", "SKJS": "", "JASMC": "", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "SKZC": "1111" },
+    { "KBID": "L2", "KCM": "这是第二个超过二十个字的超长课程名称测试示例", "SKJS": "未知", "JASMC": "博雅101", "SKXQ": 2, "KSJC": 3, "JSJC": 4, "SKZC": "1111" },
+    { "KBID": "L3", "KCM": "这是第三个超过二十个字的超长课程名称测试示例", "SKJS": "教师甲", "JASMC": "暂无", "SKXQ": 3, "KSJC": 5, "JSJC": 6, "SKZC": "1111" }
+  ],
+  "changeRows": [
+    { "KBID": "L99", "KCM": "这是一条未匹配上的超长调课记录课程名称测试示例", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "1111", "XSKXQ": 2, "XKSJC": 1, "XJSJC": 2 }
+  ],
+  "periodRows": null
+}

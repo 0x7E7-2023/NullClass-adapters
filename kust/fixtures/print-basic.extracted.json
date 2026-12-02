@@ -1,0 +1,91 @@
+{
+  "mode": "print",
+  "campus": "呈贡校区",
+  "term": {
+    "id": "201",
+    "label": "2026-2027学年第一学期",
+    "pickedBy": "url"
+  },
+  "semesters": [
+    { "id": "201", "label": "2026-2027学年第一学期", "selected": true }
+  ],
+  "semesterMeta": {
+    "startDate": "2026-09-07",
+    "endDate": "2027-01-17",
+    "weekStartOnSunday": false
+  },
+  "indexedIds": [11, 12, 13],
+  "publishedIds": [11, 12],
+  "unpublishedCount": 1,
+  "indexLessons": [
+    { "id": 11, "code": "CS101" },
+    { "id": 12, "code": "EN202" },
+    { "id": 13, "code": "UNPUB" }
+  ],
+  "activities": [
+    {
+      "lessonId": 11,
+      "lessonCode": null,
+      "courseName": "程序设计",
+      "weekday": 2,
+      "startUnit": 1,
+      "endUnit": 2,
+      "weekIndexes": [1, 2, 3],
+      "teachers": ["赵六(401)", "待定"],
+      "campus": "呈贡校区",
+      "room": "公教301"
+    },
+    {
+      "lessonId": null,
+      "lessonCode": "EN202",
+      "courseName": "大学英语",
+      "weekday": 4,
+      "startUnit": 3,
+      "endUnit": 4,
+      "weekIndexes": [2, 4],
+      "teachers": ["暂无老师"],
+      "campus": "呈贡校区",
+      "room": "暂无教室"
+    },
+    {
+      "lessonId": 13,
+      "lessonCode": "UNPUB",
+      "courseName": "未公开实验",
+      "weekday": 5,
+      "startUnit": 6,
+      "endUnit": 7,
+      "weekIndexes": [1],
+      "teachers": ["王五"],
+      "campus": "呈贡校区",
+      "room": "实验楼"
+    },
+    {
+      "lessonId": 999,
+      "lessonCode": "UNKNOWN",
+      "courseName": "神秘课程",
+      "weekday": 1,
+      "startUnit": 1,
+      "endUnit": 2,
+      "weekIndexes": [1],
+      "teachers": ["未知"],
+      "campus": null,
+      "room": null
+    }
+  ],
+  "courseUnitList": [
+    { "indexNo": 0, "startTime": "12:15", "endTime": "13:30" },
+    { "indexNo": 1, "startTime": "800", "endTime": "845" },
+    { "indexNo": 2, "startTime": "0845", "endTime": "0930" },
+    { "indexNo": 3, "startTime": "9:50:00", "endTime": "10:35:00" },
+    { "indexNo": 4, "startTime": "10:40", "endTime": "11:25" },
+    { "indexNo": 5, "startTime": "11:30", "endTime": "12:15" },
+    { "indexNo": 6, "startTime": "13:30", "endTime": "14:15" },
+    { "indexNo": 7, "startTime": "14:20", "endTime": "15:05" },
+    { "indexNo": 8, "startTime": "15:10", "endTime": "15:55" },
+    { "indexNo": 9, "startTime": "16:10", "endTime": "16:55" },
+    { "indexNo": 10, "startTime": "17:00", "endTime": "17:45" },
+    { "indexNo": 11, "startTime": "17:50", "endTime": "18:35" },
+    { "indexNo": 12, "startTime": "19:30", "endTime": "20:15" },
+    { "indexNo": 13, "startTime": "20:20", "endTime": "21:05" }
+  ]
+}

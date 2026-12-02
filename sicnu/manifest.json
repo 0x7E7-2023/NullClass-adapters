@@ -1,0 +1,64 @@
+{
+  "specVersion": 1,
+  "key": "sicnu",
+  "name": "四川师范大学",
+  "initial": "S",
+  "version": "1.0.0",
+  "author": "上游 llingqing（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "http://202.115.194.60/",
+  "scheduleUrlHint": "http://202.115.194.60/student/for-std/course-table",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [
+    "zhxg.sicnu.edu.cn"
+  ],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表 · currentSemester 对象日期与 15 节时间表 · 多行分号拆分 · 多词教室完整保留 · 无教室网课留空 · 相邻重叠节次合并 · 同课不同教师分开保留",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：semesters 与下拉框选中学期 · 周日起始（weekStartOnSunday: true）· 周一开学日回退对齐到周日 · 校历计算总周数",
+      "extracted": "fixtures/semesters-select-and-sunday.extracted.json",
+      "expected": "fixtures/semesters-select-and-sunday.expected.json"
+    },
+    {
+      "name": "合成用例：周次多种写法（单双前缀后缀、裸前置单双、整串末尾单双、共 N 周、学分与教学班序号括号、周日/周天与单节）",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：超出 15 节按课间 5 分钟每节 45 分钟顺推第 16 至 17 节 · 第 18 节起越过 23:59 截停并截断或跳过课程 · 校历超 30 周截断提醒",
+      "extracted": "fixtures/period-h3.extracted.json",
+      "expected": "fixtures/period-h3.expected.json"
+    },
+    {
+      "name": "合成用例：教师与教室占位词（未知/待定/暂无/无/未指定）转空并提醒 · 无法解析排课行与缺排课文本课程记入提醒",
+      "extracted": "fixtures/placeholders-and-unparsed.extracted.json",
+      "expected": "fixtures/placeholders-and-unparsed.expected.json"
+    },
+    {
+      "name": "合成用例：缺起止日期按当天推算开学周并默认 20 周 · 课表排到第 22 周抬高至 22 周 · 默认取首项与多学期提示（还有 2 个学期）",
+      "extracted": "fixtures/no-meta-fallbacks.extracted.json",
+      "expected": "fixtures/no-meta-fallbacks.expected.json"
+    },
+    {
+      "name": "合成用例：超 30 周部分裁断（28~35 周裁至 28~30 周）与整门越界（31~33 周）丢弃提醒 · 校历 19 周因排到第 30 周抬高至 30 周",
+      "extracted": "fixtures/weeks-over-30.extracted.json",
+      "expected": "fixtures/weeks-over-30.expected.json"
+    },
+    {
+      "name": "合成用例：超 20 字课名、学期名与排课原文在提醒中截短至 20 字 · 全部提醒不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒超过 20 条（22 条）时前 19 条照常展示 · 第 20 条替换为准确的剩余条数汇总（另有 3 条）",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

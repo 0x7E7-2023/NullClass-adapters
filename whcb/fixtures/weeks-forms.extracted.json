@@ -1,0 +1,62 @@
+{
+  "today": "2026-11-03",
+  "termName": "2026-2027学年第一学期",
+  "items": [
+    {
+      "rawName": "船舶结构",
+      "teacher": "刘洋",
+      "rawRoom": "单1-8周(双) 9-16周,教1-101",
+      "day": "1",
+      "beginUnit": "1",
+      "endUnit": "2"
+    },
+    {
+      "rawName": "轮机工程",
+      "teacher": "黄涛",
+      "rawRoom": "1-8周(单) 9-16周(双),教2-202",
+      "day": "2",
+      "beginUnit": "3",
+      "endUnit": "4"
+    },
+    {
+      "rawName": "海洋法规",
+      "teacher": "周敏",
+      "rawRoom": "(单)1-8周(双)9-16周,教3-303",
+      "day": "3",
+      "beginUnit": "5",
+      "endUnit": "6"
+    },
+    {
+      "rawName": "焊接工艺",
+      "teacher": "徐强",
+      "rawRoom": "(单)1-8周，(双)9-16周,实训中心",
+      "day": "4",
+      "beginUnit": "7",
+      "endUnit": "8"
+    },
+    {
+      "rawName": "液压传动",
+      "teacher": "马超",
+      "rawRoom": "(单)1-8周,9-16周,教1-205",
+      "day": "5",
+      "beginUnit": "1",
+      "endUnit": "2"
+    },
+    {
+      "rawName": "船体放样",
+      "teacher": "孙丽",
+      "rawRoom": "(单)第1-8周,10-16周(共7周),1,3,5周,第18周,1-102",
+      "day": "6",
+      "beginUnit": "3",
+      "endUnit": "4"
+    },
+    {
+      "rawName": "毕业实训",
+      "teacher": "林峰",
+      "rawRoom": "1-24周(1)(实训),29-33周,船厂",
+      "day": "7",
+      "beginUnit": "5",
+      "endUnit": "6"
+    }
+  ]
+}

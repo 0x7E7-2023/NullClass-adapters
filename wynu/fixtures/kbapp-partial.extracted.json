@@ -1,0 +1,50 @@
+{
+  "mode": "kbapp",
+  "term": {
+    "name": "2026-2027-2",
+    "code": "2026-2027-2",
+    "startDate": "2027-03-01",
+    "totalWeeks": 32
+  },
+  "today": "2027-03-02",
+  "sectionRows": null,
+  "weekItems": [
+    {
+      "week": 1,
+      "items": [
+        {
+          "courseName": "数字逻辑", "dayOfWeek": 1, "beginSection": 1, "endSection": 2,
+          "beginTime": "", "endTime": "", "week": "1111",
+          "campusName": "", "placeName": "", "teacherName": "张三",
+          "details": [
+            { "plainText": "(单)1-4周 张三 A101", "anchorText": "张三" },
+            { "plainText": "(双)1-4周 李四 A102", "anchorText": "李四" }
+          ]
+        },
+        {
+          "courseName": "计算机组成", "dayOfWeek": 3, "beginSection": 3, "endSection": 4,
+          "beginTime": "", "endTime": "", "week": "1100",
+          "campusName": "", "placeName": "", "teacherName": "王五",
+          "details": [
+            { "plainText": "1-4周, 3-204", "anchorText": "" }
+          ]
+        }
+      ]
+    },
+    {
+      "week": 2,
+      "items": [
+        {
+          "courseName": "数字逻辑", "dayOfWeek": 1, "beginSection": 1, "endSection": 2,
+          "beginTime": "", "endTime": "", "week": "1111",
+          "campusName": "", "placeName": "", "teacherName": "张三",
+          "details": [
+            { "plainText": "(单)1-4周 张三 A101", "anchorText": "张三" },
+            { "plainText": "(双)1-4周 李四 A102", "anchorText": "李四" }
+          ]
+        }
+      ]
+    }
+  ],
+  "skippedWeeks": [3, 5]
+}

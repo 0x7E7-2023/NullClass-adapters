@@ -1,0 +1,42 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "没有从教务系统读到当前学期，已按今天的日期推算为 2026-2027学年第1学期。如果这不是你要导入的学期，请先在教务系统里切换到正确的学期，再点「提取课表」",
+    "教务系统周课表的日期不合法或与当前学期对不上，未能用来倒推开学日，请在学期管理里核对",
+    "教务系统没有给出可用的开学日期，第 1 周按「第一学期 = 9 月 1 日所在周的周一」推算为 2026-08-31，请在学期管理里核对成学校实际开学日",
+    "学期总周数按教务系统的周次列表导入（共 20 周），如与实际不符可在学期管理里改",
+    "已按个人课表页面的沙河口校区节次时间导入（第 1 节 08:00-08:45），请在学期管理里核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第1学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:45" },
+        { "periodIndex": 2, "start": "08:50", "end": "09:35" },
+        { "periodIndex": 3, "start": "10:00", "end": "10:45" },
+        { "periodIndex": 4, "start": "10:50", "end": "11:35" },
+        { "periodIndex": 5, "start": "13:30", "end": "14:15" },
+        { "periodIndex": 6, "start": "14:20", "end": "15:05" },
+        { "periodIndex": 7, "start": "15:25", "end": "16:10" },
+        { "periodIndex": 8, "start": "16:15", "end": "17:00" },
+        { "periodIndex": 9, "start": "18:00", "end": "18:45" },
+        { "periodIndex": 10, "start": "18:46", "end": "19:30" },
+        { "periodIndex": 11, "start": "19:35", "end": "20:20" }
+      ],
+      "courses": [
+        {
+          "name": "数据结构",
+          "teacher": "吴老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": "实验楼201" }
+          ]
+        }
+      ]
+    }
+  ]
+}

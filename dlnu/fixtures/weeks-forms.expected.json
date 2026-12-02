@@ -1,0 +1,125 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "已导入教务系统返回的学期（2026-2027学年第一学期），请在学期管理里核对",
+    "教务给出的教学周数（35 周）超过 30 周，已按 30 周导入，请在学期管理里核对",
+    "已按开发区校区节次时间导入（第 1 节 08:00-08:45），请在学期管理里核对",
+    "有 1 处括号里只写了纯数字（如「(1)」「(1-2)」）：那是教学班序号不是周次，已忽略，请核对这几门课的周次",
+    "有 1 处周次里的括号备注（如「(3学分)」）不是周次，已忽略，请核对这几门课的周次",
+    "有 3 个周次超出 1-30 周，已丢弃（教务给出的周次不正常）",
+    "有 1 处周次里「单」「双」同时出现（如「1-16周(单双周)」），已按每周都上处理，请核对",
+    "有 1 处周次起止写反了（已自动按从小到大排列），请核对这几门课的周次"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 30,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:45" },
+        { "periodIndex": 2, "start": "08:55", "end": "09:40" },
+        { "periodIndex": 3, "start": "10:00", "end": "10:45" },
+        { "periodIndex": 4, "start": "10:55", "end": "11:40" },
+        { "periodIndex": 5, "start": "13:30", "end": "14:15" },
+        { "periodIndex": 6, "start": "14:25", "end": "15:10" },
+        { "periodIndex": 7, "start": "15:20", "end": "16:05" },
+        { "periodIndex": 8, "start": "16:15", "end": "17:00" },
+        { "periodIndex": 9, "start": "18:00", "end": "18:45" },
+        { "periodIndex": 10, "start": "18:55", "end": "19:40" },
+        { "periodIndex": 11, "start": "20:00", "end": "20:45" },
+        { "periodIndex": 12, "start": "20:55", "end": "21:40" }
+      ],
+      "courses": [
+        {
+          "name": "裸前粘合课",
+          "teacher": "甲老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "C101" },
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "C101" }
+          ]
+        },
+        {
+          "name": "后缀无逗课",
+          "teacher": "乙老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "C102" },
+            { "dayOfWeek": 1, "startPeriod": 3, "endPeriod": 4, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "C102" }
+          ]
+        },
+        {
+          "name": "双括粘连课",
+          "teacher": "丙老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "C103" },
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "C103" }
+          ]
+        },
+        {
+          "name": "全角逗号课",
+          "teacher": "丁老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "C104" },
+            { "dayOfWeek": 2, "startPeriod": 3, "endPeriod": 4, "startWeek": 10, "endWeek": 16, "weekType": "EVEN", "location": "C104" }
+          ]
+        },
+        {
+          "name": "第字前缀课",
+          "teacher": "戊老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 7, "weekType": "ODD", "location": "C105" }
+          ]
+        },
+        {
+          "name": "首单后全课",
+          "teacher": "己老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 9, "weekType": "ODD", "location": "C106" },
+            { "dayOfWeek": 3, "startPeriod": 3, "endPeriod": 4, "startWeek": 10, "endWeek": 16, "weekType": "ALL", "location": "C106" }
+          ]
+        },
+        {
+          "name": "混节共周课",
+          "teacher": "庚老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": "C107" },
+            { "dayOfWeek": 4, "startPeriod": 1, "endPeriod": 2, "startWeek": 18, "endWeek": 18, "weekType": "ALL", "location": "C107" }
+          ]
+        },
+        {
+          "name": "括注序号课",
+          "teacher": "辛老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "C108" },
+            { "dayOfWeek": 4, "startPeriod": 3, "endPeriod": 4, "startWeek": 10, "endWeek": 16, "weekType": "ALL", "location": "C108" }
+          ]
+        },
+        {
+          "name": "逆序双标课",
+          "teacher": "壬老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 8, "weekType": "ALL", "location": "C109" }
+          ]
+        },
+        {
+          "name": "超三十周课",
+          "teacher": "癸老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 3, "endPeriod": 4, "startWeek": 28, "endWeek": 30, "weekType": "ALL", "location": "C110" }
+          ]
+        }
+      ]
+    }
+  ]
+}

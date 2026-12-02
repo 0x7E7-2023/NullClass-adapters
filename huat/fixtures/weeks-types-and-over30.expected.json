@@ -1,0 +1,149 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "课表里有第 30 周的课，超过当前设置的 20 周，学期总周数已按 30 周导入，请在学期管理里核对",
+    "节次时间已按秋季时间（下午第 5 至 8 节 14:00 至 17:30）导入，如有偏差请在学期管理里调整",
+    "有 1 条上课安排的周次无效或起止写反（例如 偶周错配课），已跳过，请对照教务系统核对",
+    "有 1 条上课安排的周次全部超过第 30 周（例如 超限研讨课），已跳过，请对照教务系统核对",
+    "有 3 个周次超过第 30 周，超出的部分没有导入，请在「编辑课程」里核对",
+    "有 1 条上课安排的单双周说明无法识别（例如 专业前沿讲座：隔周），已按每周都上导入，请在「编辑课程」里核对",
+    "课程「超限研讨课」没有可导入的上课安排（共 1 条无效），已跳过，请对照教务系统核对",
+    "课程「偶周错配课」没有可导入的上课安排（共 1 条无效），已跳过，请对照教务系统核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 30,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:10", "end": "08:55" },
+        { "periodIndex": 2, "start": "09:00", "end": "09:45" },
+        { "periodIndex": 3, "start": "10:05", "end": "10:50" },
+        { "periodIndex": 4, "start": "10:55", "end": "11:40" },
+        { "periodIndex": 5, "start": "14:00", "end": "14:45" },
+        { "periodIndex": 6, "start": "14:50", "end": "15:35" },
+        { "periodIndex": 7, "start": "15:55", "end": "16:40" },
+        { "periodIndex": 8, "start": "16:45", "end": "17:30" },
+        { "periodIndex": 9, "start": "18:15", "end": "19:00" },
+        { "periodIndex": 10, "start": "19:05", "end": "19:50" },
+        { "periodIndex": 11, "start": "19:55", "end": "20:40" }
+      ],
+      "courses": [
+        {
+          "name": "单片机原理",
+          "teacher": "孙老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 15,
+              "weekType": "ODD",
+              "location": "6201"
+            }
+          ]
+        },
+        {
+          "name": "嵌入式实践",
+          "teacher": "吴老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 2,
+              "endWeek": 16,
+              "weekType": "EVEN",
+              "location": "6202"
+            }
+          ]
+        },
+        {
+          "name": "机械设计",
+          "teacher": "郑老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 3,
+              "endWeek": 11,
+              "weekType": "ODD",
+              "location": "6301"
+            }
+          ]
+        },
+        {
+          "name": "控制工程",
+          "teacher": "冯老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 4,
+              "endWeek": 12,
+              "weekType": "EVEN",
+              "location": "6302"
+            }
+          ]
+        },
+        {
+          "name": "汽车电子",
+          "teacher": "韩老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 5,
+              "startPeriod": 5,
+              "endPeriod": 6,
+              "startWeek": 1,
+              "endWeek": 10,
+              "weekType": "ALL",
+              "location": "6401"
+            }
+          ]
+        },
+        {
+          "name": "专业前沿讲座",
+          "teacher": "蒋老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 5,
+              "startPeriod": 7,
+              "endPeriod": 8,
+              "startWeek": 2,
+              "endWeek": 6,
+              "weekType": "ALL",
+              "location": "6402"
+            }
+          ]
+        },
+        {
+          "name": "毕业实习",
+          "teacher": "沈老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 6,
+              "startPeriod": 1,
+              "endPeriod": 4,
+              "startWeek": 25,
+              "endWeek": 30,
+              "weekType": "ALL",
+              "location": "实训中心"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

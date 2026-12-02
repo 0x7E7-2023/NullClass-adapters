@@ -1,0 +1,86 @@
+{
+  "today": "2026-11-03",
+  "termName": "",
+  "items": [
+    {
+      "rawName": "测试课一",
+      "teacher": "未知",
+      "rawRoom": "1-25周(1)(实验),31-32周,3-4节,未知",
+      "day": "1",
+      "beginUnit": "1",
+      "endUnit": "1"
+    },
+    {
+      "rawName": "测试课二",
+      "teacher": "李老师",
+      "rawRoom": "1-4周(单双),25-26节,教1-102",
+      "day": "2",
+      "beginUnit": "13",
+      "endUnit": "15"
+    },
+    {
+      "rawName": "测试课三",
+      "teacher": "王老师",
+      "rawRoom": "1-8周,教1-103",
+      "day": "3",
+      "beginUnit": "16",
+      "endUnit": "16"
+    },
+    {
+      "rawName": "",
+      "teacher": "赵老师",
+      "rawRoom": "1-8周,教1-104",
+      "day": "4",
+      "beginUnit": "1",
+      "endUnit": "2"
+    },
+    {
+      "rawName": "缺周课一",
+      "teacher": "陈老师",
+      "rawRoom": "单周,教1-105",
+      "day": "4",
+      "beginUnit": "3",
+      "endUnit": "4"
+    },
+    {
+      "rawName": "缺周课二",
+      "teacher": "陈老师",
+      "rawRoom": "教1-106",
+      "day": "4",
+      "beginUnit": "5",
+      "endUnit": "6"
+    },
+    {
+      "rawName": "缺周课三",
+      "teacher": "陈老师",
+      "rawRoom": "教1-107",
+      "day": "5",
+      "beginUnit": "1",
+      "endUnit": "2"
+    },
+    {
+      "rawName": "缺周课四",
+      "teacher": "陈老师",
+      "rawRoom": "教1-108",
+      "day": "5",
+      "beginUnit": "3",
+      "endUnit": "4"
+    },
+    {
+      "rawName": "缺周课五",
+      "teacher": "陈老师",
+      "rawRoom": "教1-109",
+      "day": "5",
+      "beginUnit": "5",
+      "endUnit": "6"
+    },
+    {
+      "rawName": "缺周课六",
+      "teacher": "陈老师",
+      "rawRoom": "教1-110",
+      "day": "5",
+      "beginUnit": "7",
+      "endUnit": "8"
+    }
+  ]
+}

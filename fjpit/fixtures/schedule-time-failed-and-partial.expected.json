@@ -1,0 +1,60 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "没能从教务读到开学日期，第 1 周已按本机日期所在周的周一推算为 2026-10-12，请在「学期管理」里核对",
+    "没能从教务读到节次时间，将使用默认节次时间导入，请在「学期管理」里核对",
+    "第 2、5 周课表读取失败或超时，这些周次的排课可能不完整，请以教务为准核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-10-12",
+      "totalWeeks": 16,
+      "courses": [
+        {
+          "name": "数字电路",
+          "teacher": "陈老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 3,
+              "weekType": "ODD",
+              "location": "电工楼102"
+            },
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 4,
+              "endWeek": 4,
+              "weekType": "ALL",
+              "location": "电工楼102"
+            }
+          ]
+        },
+        {
+          "name": "体育",
+          "teacher": "赵老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 6,
+              "endPeriod": 7,
+              "startWeek": 1,
+              "endWeek": 1,
+              "weekType": "ALL",
+              "location": "操场"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

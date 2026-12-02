@@ -1,0 +1,86 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "只导入了教务页面当前显示的学期（2026-2027学年第二学期）；如果要导入别的学期，请在教务系统里切到目标学期后再点「提取课表」",
+    "教务系统没有给出开学日期，第 1 周按「当前日期所在周的周一」推算为 2027-03-01，请在学期管理里核对成学校实际开学日",
+    "课表里有第 30 周的课，超过 20 周，学期总周数已按 30 周导入，如与实际不符可在学期管理里改",
+    "学校楼栋分「08:20 起」与「08:00 起」两套节次时间，已按本课表多数课程选用 08:20 起节次时间导入，请在学期管理里核对",
+    "课表用到了第 11-13 节，学校节次表没有覆盖，已补上：第 11-13 节按上一节下课后课间 5 分钟、每节 45 分钟顺推，请在学期管理里核对",
+    "课表用到了第 14 节及以后，顺推的时间会越过当天 23:59，这些节次没有补上时间（课程已导入），请在学期管理里补上",
+    "有 5 个周次超出 1-30 周，已丢弃（教务给出的周次不正常）"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第二学期",
+      "firstDay": "2027-03-01",
+      "totalWeeks": 30,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:20", "end": "09:05" },
+        { "periodIndex": 2, "start": "09:15", "end": "10:00" },
+        { "periodIndex": 3, "start": "10:35", "end": "11:20" },
+        { "periodIndex": 4, "start": "11:30", "end": "12:15" },
+        { "periodIndex": 5, "start": "14:20", "end": "15:05" },
+        { "periodIndex": 6, "start": "15:15", "end": "16:00" },
+        { "periodIndex": 7, "start": "16:35", "end": "17:20" },
+        { "periodIndex": 8, "start": "17:30", "end": "18:15" },
+        { "periodIndex": 9, "start": "19:20", "end": "20:05" },
+        { "periodIndex": 10, "start": "20:15", "end": "21:00" },
+        { "periodIndex": 11, "start": "21:05", "end": "21:50" },
+        { "periodIndex": 12, "start": "21:55", "end": "22:40" },
+        { "periodIndex": 13, "start": "22:45", "end": "23:30" }
+      ],
+      "courses": [
+        {
+          "name": "设计素描",
+          "teacher": "张老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "香樟苑教2栋101"
+            }
+          ]
+        },
+        {
+          "name": "立体构成",
+          "teacher": "李老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "香樟苑教4栋102"
+            }
+          ]
+        },
+        {
+          "name": "夜间工作坊",
+          "teacher": "王老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 10,
+              "endPeriod": 14,
+              "startWeek": 1,
+              "endWeek": 30,
+              "weekType": "ALL",
+              "location": "实训室A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,97 @@
+{
+  "semester": {
+    "code": "2026-2027-2",
+    "ksrq": "2027-02-22",
+    "source": "api"
+  },
+  "queryWeeks": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20],
+  "over30QueryWeeks": false,
+  "failedWeeks": [],
+  "slots": [
+    { "queryWeek": 1, "timeCode": "1_1", "startTime": "08:00", "endTime": "08:45", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "2_2", "startTime": "08:55", "endTime": "09:40", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "3_3", "startTime": "10:00", "endTime": "10:45", "weekCode": 2, "courses": [] },
+    { "queryWeek": 1, "timeCode": "4_4", "startTime": "10:55", "endTime": "11:40", "weekCode": 2, "courses": [] },
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "08:00",
+      "endTime": "09:40",
+      "weekCode": 2,
+      "courses": [
+        { "courseName": "形式A", "teacherName": "张老师", "classroomName": "A101", "weeks": "单1-8周(双) 9-16周" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "08:00",
+      "endTime": "09:40",
+      "weekCode": 3,
+      "courses": [
+        { "courseName": "形式B", "teacherName": "李老师", "classroomName": "A102", "weeks": "1-8周(单) 9-16周(双)" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "08:00",
+      "endTime": "09:40",
+      "weekCode": 4,
+      "courses": [
+        { "courseName": "形式C", "teacherName": "王老师", "classroomName": "A103", "weeks": "(单)1-8周,9-16周" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "08:00",
+      "endTime": "09:40",
+      "weekCode": 5,
+      "courses": [
+        { "courseName": "形式D", "teacherName": "赵老师", "classroomName": "A104", "weeks": "1-9,11-16(单周)" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "08:00",
+      "endTime": "09:40",
+      "weekCode": 6,
+      "courses": [
+        { "courseName": "形式E", "teacherName": "孙老师", "classroomName": "A105", "weeks": "共12周, 1-12周" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "3_4",
+      "startTime": "10:00",
+      "endTime": "11:40",
+      "weekCode": 6,
+      "courses": [
+        { "courseName": "形式F", "teacherName": "钱老师", "classroomName": "A106", "weeks": "第3-4节,1-10周(3学分),（1）" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "08:00",
+      "endTime": "09:40",
+      "weekCode": 7,
+      "courses": [
+        { "courseName": "形式G", "teacherName": "周老师", "classroomName": "A107", "weeks": "1-16周, 28-35周" }
+      ]
+    },
+    {
+      "queryWeek": 1,
+      "timeCode": "1_2",
+      "startTime": "08:00",
+      "endTime": "09:40",
+      "weekCode": 1,
+      "courses": [
+        { "courseName": "形式H", "teacherName": "吴老师", "classroomName": "A108", "weeks": "31-33周" }
+      ]
+    }
+  ],
+  "now": "2027-02-22"
+}

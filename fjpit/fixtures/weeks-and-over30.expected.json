@@ -1,0 +1,70 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "教务给出的学期总周数超过 30 周（共 32 周），已按 30 周导入，请在「学期管理」里核对",
+    "有 2 条上课安排超过第 30 周（例如 专业实训、毕业设计），超出的部分没有导入",
+    "课程「毕业设计」没有可导入的上课安排（共 1 条无效或超出第 30 周），已跳过，请对照教务核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 30,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:45" },
+        { "periodIndex": 2, "start": "08:55", "end": "09:40" },
+        { "periodIndex": 3, "start": "10:00", "end": "10:45" },
+        { "periodIndex": 4, "start": "10:55", "end": "11:40" },
+        { "periodIndex": 5, "start": "14:00", "end": "14:45" },
+        { "periodIndex": 6, "start": "14:55", "end": "15:40" },
+        { "periodIndex": 7, "start": "16:00", "end": "16:45" },
+        { "periodIndex": 8, "start": "16:55", "end": "17:40" }
+      ],
+      "courses": [
+        {
+          "name": "专业实训",
+          "teacher": "周老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 7,
+              "weekType": "ODD",
+              "location": "实训室1"
+            },
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 10,
+              "endWeek": 12,
+              "weekType": "ALL",
+              "location": "实训室1"
+            }
+          ]
+        },
+        {
+          "name": "创新创业",
+          "teacher": "吴老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 2,
+              "endWeek": 6,
+              "weekType": "EVEN",
+              "location": "C202"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "semester": {
+    "yearTerm": "2026-2027-1",
+    "firstWeekDate": "09/07",
+    "weekList": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32],
+    "failedWeeks": [2, 4],
+    "timeSlotsFailed": true
+  },
+  "timeSlots": null,
+  "events": [
+    {
+      "eventName": "高等数学",
+      "memberName": "张老师",
+      "address": "A101",
+      "weekDay": 1,
+      "sessionStart": 1,
+      "sessionLast": 2,
+      "sessionList": [1, 2],
+      "weekList": [1, 2, 3, 31, 32]
+    },
+    {
+      "eventName": "超长选修课",
+      "memberName": "李老师",
+      "address": "B102",
+      "weekDay": 2,
+      "sessionStart": 3,
+      "sessionLast": 2,
+      "sessionList": [3, 4],
+      "weekList": [31]
+    }
+  ],
+  "now": "2026-09-10"
+}

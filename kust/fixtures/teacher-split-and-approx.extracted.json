@@ -1,0 +1,46 @@
+{
+  "mode": "datum",
+  "campus": "呈贡校区",
+  "term": {
+    "id": "201",
+    "label": "2026-2027学年第一学期",
+    "pickedBy": "selected"
+  },
+  "semesters": [
+    { "id": "201", "label": "2026-2027学年第一学期", "selected": true }
+  ],
+  "semesterMeta": {
+    "startDate": "2026-09-07",
+    "endDate": "2027-01-17",
+    "weekStartOnSunday": false
+  },
+  "publishedIds": [301, 302, 303],
+  "unpublishedCount": 0,
+  "lessonList": [
+    { "id": 301, "courseName": "工程制图", "name": null, "teacherNames": ["王老师"] },
+    { "id": 302, "courseName": "计算机导论", "name": null, "teacherNames": ["李老师"] },
+    { "id": 303, "courseName": "深夜讲座", "name": null, "teacherNames": ["张老师"] }
+  ],
+  "scheduleList": [
+    { "lessonId": 301, "weekday": 1, "weekIndex": 1, "startTime": "08:00", "endTime": "09:35", "personName": "王老师(101)", "roomName": "制图室1" },
+    { "lessonId": 301, "weekday": 1, "weekIndex": 2, "startTime": "08:00", "endTime": "09:35", "personName": "陈老师(102)", "roomName": "制图室1" },
+    { "lessonId": 302, "weekday": 2, "weekIndex": 1, "startTime": "08:05", "endTime": "09:35", "personName": "李老师", "roomName": "机房A" },
+    { "lessonId": 302, "weekday": 3, "weekIndex": 1, "startTime": "13:50", "endTime": "14:30", "personName": "李老师", "roomName": "机房A" },
+    { "lessonId": 303, "weekday": 4, "weekIndex": 1, "startTime": "22:30", "endTime": "23:15", "personName": "张老师", "roomName": "报告厅" }
+  ],
+  "courseUnitList": [
+    { "indexNo": 1, "startTime": "08:00", "endTime": "08:45" },
+    { "indexNo": 2, "startTime": "08:50", "endTime": "09:35" },
+    { "indexNo": 3, "startTime": "09:50", "endTime": "10:35" },
+    { "indexNo": 4, "startTime": "10:40", "endTime": "11:25" },
+    { "indexNo": 5, "startTime": "11:30", "endTime": "12:15" },
+    { "indexNo": 6, "startTime": "13:30", "endTime": "14:15" },
+    { "indexNo": 7, "startTime": "14:20", "endTime": "15:05" },
+    { "indexNo": 8, "startTime": "15:10", "endTime": "15:55" },
+    { "indexNo": 9, "startTime": "16:10", "endTime": "16:55" },
+    { "indexNo": 10, "startTime": "17:00", "endTime": "17:45" },
+    { "indexNo": 11, "startTime": "17:50", "endTime": "18:35" },
+    { "indexNo": 12, "startTime": "19:30", "endTime": "20:15" },
+    { "indexNo": 13, "startTime": "20:20", "endTime": "21:05" }
+  ]
+}

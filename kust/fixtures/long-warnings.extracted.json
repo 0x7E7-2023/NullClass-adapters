@@ -1,0 +1,54 @@
+{
+  "mode": "datum",
+  "campus": "呈贡校区",
+  "term": {
+    "id": "601",
+    "label": "昆明理工大学呈贡校区2026-2027学年第一学期本科生教学周历安排表",
+    "pickedBy": "first"
+  },
+  "semesters": [
+    { "id": "601", "label": "昆明理工大学呈贡校区2026-2027学年第一学期本科生教学周历安排表", "selected": false },
+    { "id": "602", "label": "其他学期", "selected": false }
+  ],
+  "semesterMeta": {
+    "startDate": "2026-09-07",
+    "endDate": "2027-01-17",
+    "weekStartOnSunday": false
+  },
+  "publishedIds": [601, 602, 603, 604],
+  "unpublishedCount": 0,
+  "lessonList": [
+    { "id": 601, "courseName": "人工智能与大数据前沿技术综合实践研讨课程一", "name": null, "teacherNames": [] },
+    { "id": 602, "courseName": "马克思主义基本原理概论与新时代中国特色社会主义实践", "name": null, "teacherNames": ["马老师"] },
+    { "id": 603, "courseName": "面向对象程序设计及软件工程大型综合课程设计项目", "name": null, "teacherNames": ["软老师"] },
+    { "id": 604, "courseName": "微积分", "name": null, "teacherNames": ["刘老师"] }
+  ],
+  "scheduleList": [
+    { "lessonId": 601, "weekday": 1, "weekIndex": 25, "startTime": "08:00", "endTime": "09:35", "personName": null, "roomName": null },
+    { "lessonId": 601, "weekday": 1, "weekIndex": 26, "startTime": "08:00", "endTime": "09:35", "personName": null, "roomName": null },
+    { "lessonId": 601, "weekday": 1, "weekIndex": 27, "startTime": "08:00", "endTime": "09:35", "personName": null, "roomName": null },
+    { "lessonId": 601, "weekday": 1, "weekIndex": 28, "startTime": "08:00", "endTime": "09:35", "personName": null, "roomName": null },
+    { "lessonId": 601, "weekday": 1, "weekIndex": 29, "startTime": "08:00", "endTime": "09:35", "personName": null, "roomName": null },
+    { "lessonId": 601, "weekday": 1, "weekIndex": 30, "startTime": "08:00", "endTime": "09:35", "personName": null, "roomName": null },
+    { "lessonId": 601, "weekday": 1, "weekIndex": 31, "startTime": "08:00", "endTime": "09:35", "personName": null, "roomName": null },
+    { "lessonId": 601, "weekday": 1, "weekIndex": 32, "startTime": "08:00", "endTime": "09:35", "personName": null, "roomName": null },
+    { "lessonId": 602, "weekday": 2, "weekIndex": 1, "startTime": "22:40", "endTime": "23:25", "personName": "马老师", "roomName": "A101" },
+    { "lessonId": 604, "weekday": 3, "weekIndex": 1, "startTime": "08:00", "endTime": "09:35", "personName": "刘老师", "roomName": "公教101" },
+    { "lessonId": 604, "weekday": 3, "weekIndex": 2, "startTime": "08:00", "endTime": "09:35", "personName": "刘老师", "roomName": "公教101" }
+  ],
+  "courseUnitList": [
+    { "indexNo": 1, "startTime": "08:00", "endTime": "08:45" },
+    { "indexNo": 2, "startTime": "08:50", "endTime": "09:35" },
+    { "indexNo": 3, "startTime": "09:50", "endTime": "10:35" },
+    { "indexNo": 4, "startTime": "10:40", "endTime": "11:25" },
+    { "indexNo": 5, "startTime": "11:30", "endTime": "12:15" },
+    { "indexNo": 6, "startTime": "13:30", "endTime": "14:15" },
+    { "indexNo": 7, "startTime": "14:20", "endTime": "15:05" },
+    { "indexNo": 8, "startTime": "15:10", "endTime": "15:55" },
+    { "indexNo": 9, "startTime": "16:10", "endTime": "16:55" },
+    { "indexNo": 10, "startTime": "17:00", "endTime": "17:45" },
+    { "indexNo": 11, "startTime": "17:50", "endTime": "18:35" },
+    { "indexNo": 12, "startTime": "19:30", "endTime": "20:15" },
+    { "indexNo": 13, "startTime": "20:20", "endTime": "21:05" }
+  ]
+}

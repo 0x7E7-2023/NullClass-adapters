@@ -1,0 +1,57 @@
+{
+  "specVersion": 1,
+  "key": "gztrc",
+  "name": "铜仁学院",
+  "initial": "T",
+  "version": "1.0.0",
+  "author": "上游 Daoguan-king（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://gztrc.edu.cn:17232/",
+  "scheduleUrlHint": "https://gztrc.edu.cn:17232/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表 · 2026-2027-1 学期周一开学 2026-08-31、联奕 weekCode 映射、内置 10 节表（08:00-20:40）与分号单双周解析",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：不连续节次拆段与合并 · 1,2,5,6 拆成两段、跨行连堂合并、不同教师不合并与同星期不同周次保留独立时段",
+      "extracted": "fixtures/noncontiguous-time-and-merge.extracted.json",
+      "expected": "fixtures/noncontiguous-time-and-merge.expected.json"
+    },
+    {
+      "name": "合成用例：多种周次写法 · 裸单双与「单周/双周」前后缀、括号单双、整串末尾无括号与有括号单双、共 N 周与学分序号剥离、3-204 防吞并与第 31-32 周截断抬高至 30 周",
+      "extracted": "fixtures/weeks-forms.extracted.json",
+      "expected": "fixtures/weeks-forms.expected.json"
+    },
+    {
+      "name": "合成用例：H3 节次顺推 · 第 11 至 13 节由 20:40 顺推补齐至 23:10、第 14 节越过 23:59 截停并提醒",
+      "extracted": "fixtures/period-h3.extracted.json",
+      "expected": "fixtures/period-h3.expected.json"
+    },
+    {
+      "name": "合成用例：开学日与学期回落 · 当前学期未返回而从列表选定、缺失开学日按学期锚点推算周一并提醒、第 24 周抬高总周数至 24",
+      "extracted": "fixtures/start-date-fallbacks.extracted.json",
+      "expected": "fixtures/start-date-fallbacks.expected.json"
+    },
+    {
+      "name": "合成用例：占位词与脏数据 · 非周一开学日 2026-09-02 回退周一 2026-08-31、越界星期/待定/逆序节次/3-204 周次/全超 30 周跳过与占位词转空",
+      "extracted": "fixtures/placeholders-messy.extracted.json",
+      "expected": "fixtures/placeholders-messy.expected.json"
+    },
+    {
+      "name": "合成用例：长文本提醒截短 · 异常开学日与超过 20 字课名、周次原文进提醒前统一截到 20 字且单条不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒满 20 条溢出 · 触发 22 条核对提示，保留前 19 条，第 20 条准确汇总「另有 3 条核对提示没有显示，请以教务为准核对」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

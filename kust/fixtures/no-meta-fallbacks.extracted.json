@@ -1,0 +1,24 @@
+{
+  "mode": "datum",
+  "campus": "呈贡校区",
+  "today": "2026-10-14",
+  "term": {
+    "id": "501",
+    "label": null,
+    "pickedBy": "first"
+  },
+  "semesters": [
+    { "id": "501", "label": "2026-2027学年第一学期", "selected": false },
+    { "id": "502", "label": "2025-2026学年第二学期", "selected": false }
+  ],
+  "semesterMeta": null,
+  "publishedIds": [501],
+  "unpublishedCount": 0,
+  "lessonList": [
+    { "id": 501, "courseName": "数据结构", "name": null, "teacherNames": ["郑老师"] }
+  ],
+  "scheduleList": [
+    { "lessonId": 501, "weekday": 1, "weekIndex": 22, "startTime": "08:00", "endTime": "09:35", "personName": null, "roomName": "B202" }
+  ],
+  "courseUnitList": null
+}

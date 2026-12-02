@@ -1,0 +1,83 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "学校课表页面未提供教学周历，开学日期已按学期锚点推算为 2026-09-07，请在「学期管理」里核对",
+    "教务页面没有给出学期总周数，已按 20 周计，请在「学期管理」里核对",
+    "节次时间按教务页面每大节的起止时间均分推算，学校如有课间调整，请在「学期管理」里核对",
+    "课表用到了第 9 至 10 节，推算出的节次时间只有 8 节，已按通用节次时间补上，请在「学期管理」里核对",
+    "课表用到了第 11 至 12 节，推算出的节次时间只有 8 节，已按上一节下课后课间 5 分钟、每节 45 分钟顺推补上，请在「学期管理」里核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:50" },
+        { "periodIndex": 2, "start": "08:50", "end": "09:40" },
+        { "periodIndex": 3, "start": "10:00", "end": "10:50" },
+        { "periodIndex": 4, "start": "10:50", "end": "11:40" },
+        { "periodIndex": 5, "start": "14:00", "end": "14:50" },
+        { "periodIndex": 6, "start": "14:50", "end": "15:40" },
+        { "periodIndex": 7, "start": "16:00", "end": "16:50" },
+        { "periodIndex": 8, "start": "16:50", "end": "17:40" },
+        { "periodIndex": 9, "start": "19:00", "end": "19:45" },
+        { "periodIndex": 10, "start": "19:55", "end": "20:40" },
+        { "periodIndex": 11, "start": "20:45", "end": "21:30" },
+        { "periodIndex": 12, "start": "21:35", "end": "22:20" }
+      ],
+      "courses": [
+        {
+          "name": "土力学",
+          "teacher": "张老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "知行楼201"
+            }
+          ]
+        },
+        {
+          "name": "晚间选修A",
+          "teacher": "李老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 9,
+              "endPeriod": 10,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "博学楼301"
+            }
+          ]
+        },
+        {
+          "name": "晚间选修B",
+          "teacher": "王老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 11,
+              "endPeriod": 12,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "博学楼302"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

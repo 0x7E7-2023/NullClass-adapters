@@ -1,0 +1,25 @@
+{
+  "selectedSemester": {
+    "id": "202602",
+    "xqmc": "2026年春季学期"
+  },
+  "items": [
+    {
+      "kcmc": "春季前沿课",
+      "kcMc": "春季前沿课",
+      "xqEntity": null,
+      "jss": [
+        {
+          "js_Xm": "陶老师",
+          "jsmc": "城北校区 101",
+          "lxfs": "0",
+          "kszc": 1,
+          "jszc": 22,
+          "skzc_Dm": "",
+          "sjms": "星期一 1-2节"
+        }
+      ]
+    }
+  ],
+  "now": "2026-03-10"
+}

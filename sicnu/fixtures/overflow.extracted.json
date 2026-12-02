@@ -1,0 +1,92 @@
+{
+  "today": "2026-09-10",
+  "term": {
+    "id": "401",
+    "label": null,
+    "pickedBy": "first"
+  },
+  "semesters": [
+    { "id": "401", "label": "A", "selected": false },
+    { "id": "402", "label": "B", "selected": false }
+  ],
+  "semesterMeta": null,
+  "lessons": [
+    {
+      "courseName": "溢出课甲",
+      "teacher": "待定",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1~8周(1) 星期一 16~19节 暂无教室"
+        }
+      }
+    },
+    {
+      "courseName": "溢出课乙",
+      "teacher": "李老师",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1~8周(2学分) 星期二 1~2节 101;\n1~4周(单)(双) 星期三 3~4节 102;\n1~4周 星期四 18~19节 103"
+        }
+      }
+    },
+    {
+      "courseName": "错行课一",
+      "teacher": "王老师",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "无法识别甲"
+        }
+      }
+    },
+    {
+      "courseName": "错行课二",
+      "teacher": "王老师",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "无法识别乙"
+        }
+      }
+    },
+    {
+      "courseName": "错行课三",
+      "teacher": "王老师",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "无法识别丙"
+        }
+      }
+    },
+    {
+      "courseName": "错行课四",
+      "teacher": "王老师",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "无法识别丁"
+        }
+      }
+    },
+    {
+      "courseName": "孤立课",
+      "teacher": "张老师",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "单周 星期五 1~2节 101"
+        }
+      }
+    },
+    {
+      "courseName": "无安排课",
+      "teacher": "陈老师",
+      "scheduleText": null
+    },
+    {
+      "courseName": null,
+      "teacher": "赵老师",
+      "scheduleText": {
+        "dateTimeText": {
+          "text": "1~4周 星期一 1~2节"
+        }
+      }
+    }
+  ]
+}

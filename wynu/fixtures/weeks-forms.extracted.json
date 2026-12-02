@@ -1,0 +1,105 @@
+{
+  "mode": "kbapp",
+  "term": {
+    "name": "2026-2027-1",
+    "code": "2026-2027-1",
+    "startDate": "2026-09-07",
+    "totalWeeks": 16
+  },
+  "today": "2026-09-07",
+  "sectionRows": [
+    { "name": "第1节", "startTime": "08:00", "endTime": "08:45" },
+    { "name": "第2节", "startTime": "08:55", "endTime": "09:40" },
+    { "period": 3, "name": "第3节", "startTime": "09:55", "endTime": "10:40" },
+    { "name": "第4节", "startTime": "10:55", "endTime": "11:40" },
+    { "name": "第5节", "startTime": "11:50", "endTime": "12:35" },
+    { "name": "第6节", "startTime": "14:00", "endTime": "14:45" },
+    { "name": "第7节", "startTime": "14:55", "endTime": "15:40" },
+    { "name": "第8节", "startTime": "15:55", "endTime": "16:40" },
+    { "name": "第9节", "startTime": "16:55", "endTime": "17:40" },
+    { "name": "第10节", "startTime": "17:50", "endTime": "18:35" },
+    { "name": "第11节", "startTime": "19:30", "endTime": "20:15" },
+    { "name": "第12节", "startTime": "20:25", "endTime": "21:10" },
+    { "name": "第13节", "startTime": "21:20", "endTime": "22:05" }
+  ],
+  "weekItems": [
+    {
+      "week": 1,
+      "items": [
+        { "courseName": "写法A空格", "dayOfWeek": 1, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "(单)1-8周(双) 9-16周 张三 R1", "anchorText": "张三" }] },
+        { "courseName": "写法B全角逗号", "dayOfWeek": 1, "beginSection": 3, "endSection": 4, "details": [{ "plainText": "(单)1-8周，(双)9-16周 李四 R2", "anchorText": "李四" }] },
+        { "courseName": "写法C无逗号", "dayOfWeek": 2, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "(单)1-8周(双)9-16周 王五 R3", "anchorText": "王五" }] },
+        { "courseName": "写法D段首第", "dayOfWeek": 2, "beginSection": 3, "endSection": 4, "details": [{ "plainText": "(单)第1-8周 赵六 R4", "anchorText": "赵六" }] },
+        { "courseName": "写法E后置标记", "dayOfWeek": 3, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "1-8周(单)9-16周(双) 孙七 R5", "anchorText": "孙七" }] },
+        { "courseName": "写法F后段全周", "dayOfWeek": 3, "beginSection": 3, "endSection": 4, "details": [{ "plainText": "(单)1-8周,9-16周 周八 R6", "anchorText": "周八" }] },
+        { "courseName": "写法G混排剥离", "dayOfWeek": 4, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "第3-4节,共16周,10-16周(3学分),(1-2)1-2周 吴九 R7", "anchorText": "吴九" }] },
+        { "courseName": "写法H逗号单周", "dayOfWeek": 5, "beginSection": 1, "endSection": 2, "teacherName": "钱十", "placeName": "R8", "details": [{ "plainText": "1, 3, 5-8周", "anchorText": "" }] },
+        { "courseName": "写法I尾段单数字", "dayOfWeek": 5, "beginSection": 3, "endSection": 4, "teacherName": "陈十一", "placeName": "暂无教室", "details": [{ "plainText": "1-4周, 6 实验室601", "anchorText": "" }] },
+        { "courseName": "写法J逗号连段", "dayOfWeek": 5, "beginSection": 5, "endSection": 6, "teacherName": "褚十二", "placeName": "R10", "details": [{ "plainText": "1-4周, 5-8周", "anchorText": "" }] }
+      ]
+    },
+    {
+      "week": 2,
+      "items": [
+        { "courseName": "写法A空格", "dayOfWeek": 1, "beginSection": 1, "endSection": 2, "week": "1010101001010101", "teacherName": "缺省甲", "placeName": "备用R1", "details": [{ "plainText": "(单)1-8周(双) 9-16周 张三 R1", "anchorText": "张三" }] },
+        { "courseName": "写法F后段全周", "dayOfWeek": 3, "beginSection": 3, "endSection": 4, "week": "1010101011111111", "teacherName": "缺省乙", "placeName": "备用R6", "details": [{ "plainText": "(单)1-8周,9-16周 周八 R6", "anchorText": "周八" }] },
+        { "courseName": "写法G混排剥离", "dayOfWeek": 4, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "第3-4节,共16周,10-16周(3学分),(1-2)1-2周 吴九 R7", "anchorText": "吴九" }] },
+        { "courseName": "写法H逗号单周", "dayOfWeek": 5, "beginSection": 1, "endSection": 2, "week": "101001", "teacherName": "钱十", "placeName": "R8", "details": [{ "plainText": "1, 3, 5-8周", "anchorText": "" }] },
+        { "courseName": "写法I尾段单数字", "dayOfWeek": 5, "beginSection": 3, "endSection": 4, "teacherName": "陈十一", "placeName": "暂无教室", "details": [{ "plainText": "1-4周, 6 实验室601", "anchorText": "" }] },
+        { "courseName": "写法J逗号连段", "dayOfWeek": 5, "beginSection": 5, "endSection": 6, "teacherName": "褚十二", "placeName": "R10", "details": [{ "plainText": "1-4周, 5-8周", "anchorText": "" }] }
+      ]
+    },
+    {
+      "week": 3,
+      "items": [
+        { "courseName": "写法A空格", "dayOfWeek": 1, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "(单)1-8周(双) 9-16周 张三 R1", "anchorText": "张三" }] },
+        { "courseName": "写法B全角逗号", "dayOfWeek": 1, "beginSection": 3, "endSection": 4, "details": [{ "plainText": "(单)1-8周，(双)9-16周 李四 R2", "anchorText": "李四" }] },
+        { "courseName": "写法C无逗号", "dayOfWeek": 2, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "(单)1-8周(双)9-16周 王五 R3", "anchorText": "王五" }] },
+        { "courseName": "写法D段首第", "dayOfWeek": 2, "beginSection": 3, "endSection": 4, "details": [{ "plainText": "(单)第1-8周 赵六 R4", "anchorText": "赵六" }] },
+        { "courseName": "写法E后置标记", "dayOfWeek": 3, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "1-8周(单)9-16周(双) 孙七 R5", "anchorText": "孙七" }] },
+        { "courseName": "写法F后段全周", "dayOfWeek": 3, "beginSection": 3, "endSection": 4, "details": [{ "plainText": "(单)1-8周,9-16周 周八 R6", "anchorText": "周八" }] },
+        { "courseName": "写法H逗号单周", "dayOfWeek": 5, "beginSection": 1, "endSection": 2, "teacherName": "钱十", "placeName": "R8", "details": [{ "plainText": "1, 3, 5-8周", "anchorText": "" }] },
+        { "courseName": "写法I尾段单数字", "dayOfWeek": 5, "beginSection": 3, "endSection": 4, "teacherName": "陈十一", "placeName": "暂无教室", "details": [{ "plainText": "1-4周, 6 实验室601", "anchorText": "" }] },
+        { "courseName": "写法J逗号连段", "dayOfWeek": 5, "beginSection": 5, "endSection": 6, "teacherName": "褚十二", "placeName": "R10", "details": [{ "plainText": "1-4周, 5-8周", "anchorText": "" }] }
+      ]
+    },
+    {
+      "week": 6,
+      "items": [
+        { "courseName": "写法H逗号单周", "dayOfWeek": 5, "beginSection": 1, "endSection": 2, "teacherName": "钱十", "placeName": "R8", "details": [{ "plainText": "1, 3, 5-8周", "anchorText": "" }] },
+        { "courseName": "写法I尾段单数字", "dayOfWeek": 5, "beginSection": 3, "endSection": 4, "teacherName": "陈十一", "placeName": "暂无教室", "details": [{ "plainText": "1-4周, 6 实验室601", "anchorText": "" }] },
+        { "courseName": "写法J逗号连段", "dayOfWeek": 5, "beginSection": 5, "endSection": 6, "teacherName": "褚十二", "placeName": "R10", "details": [{ "plainText": "1-4周, 5-8周", "anchorText": "" }] }
+      ]
+    },
+    {
+      "week": 10,
+      "items": [
+        { "courseName": "写法A空格", "dayOfWeek": 1, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "(单)1-8周(双) 9-16周 张三 R1", "anchorText": "张三" }] },
+        { "courseName": "写法B全角逗号", "dayOfWeek": 1, "beginSection": 3, "endSection": 4, "details": [{ "plainText": "(单)1-8周，(双)9-16周 李四 R2", "anchorText": "李四" }] },
+        { "courseName": "写法C无逗号", "dayOfWeek": 2, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "(单)1-8周(双)9-16周 王五 R3", "anchorText": "王五" }] },
+        { "courseName": "写法E后置标记", "dayOfWeek": 3, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "1-8周(单)9-16周(双) 孙七 R5", "anchorText": "孙七" }] },
+        { "courseName": "写法F后段全周", "dayOfWeek": 3, "beginSection": 3, "endSection": 4, "details": [{ "plainText": "(单)1-8周,9-16周 周八 R6", "anchorText": "周八" }] },
+        { "courseName": "写法G混排剥离", "dayOfWeek": 4, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "第3-4节,共16周,10-16周(3学分),(1-2)1-2周 吴九 R7", "anchorText": "吴九" }] }
+      ]
+    },
+    {
+      "week": 11,
+      "items": [
+        { "courseName": "写法F后段全周", "dayOfWeek": 3, "beginSection": 3, "endSection": 4, "details": [{ "plainText": "(单)1-8周,9-16周 周八 R6", "anchorText": "周八" }] },
+        { "courseName": "写法G混排剥离", "dayOfWeek": 4, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "第3-4节,共16周,10-16周(3学分),(1-2)1-2周 吴九 R7", "anchorText": "吴九" }] }
+      ]
+    },
+    {
+      "week": 12,
+      "items": [
+        { "courseName": "写法A空格", "dayOfWeek": 1, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "(单)1-8周(双) 9-16周 张三 R1", "anchorText": "张三" }] },
+        { "courseName": "写法B全角逗号", "dayOfWeek": 1, "beginSection": 3, "endSection": 4, "details": [{ "plainText": "(单)1-8周，(双)9-16周 李四 R2", "anchorText": "李四" }] },
+        { "courseName": "写法C无逗号", "dayOfWeek": 2, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "(单)1-8周(双)9-16周 王五 R3", "anchorText": "王五" }] },
+        { "courseName": "写法E后置标记", "dayOfWeek": 3, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "1-8周(单)9-16周(双) 孙七 R5", "anchorText": "孙七" }] },
+        { "courseName": "写法F后段全周", "dayOfWeek": 3, "beginSection": 3, "endSection": 4, "details": [{ "plainText": "(单)1-8周,9-16周 周八 R6", "anchorText": "周八" }] },
+        { "courseName": "写法G混排剥离", "dayOfWeek": 4, "beginSection": 1, "endSection": 2, "details": [{ "plainText": "第3-4节,共16周,10-16周(3学分),(1-2)1-2周 吴九 R7", "anchorText": "吴九" }] }
+      ]
+    }
+  ],
+  "skippedWeeks": []
+}

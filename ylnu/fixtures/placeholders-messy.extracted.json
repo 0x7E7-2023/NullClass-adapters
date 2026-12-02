@@ -1,0 +1,117 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1"
+  },
+  "screenTermMissing": false,
+  "cols": 8,
+  "remarks": "实习及重修课程另行通知",
+  "calendar": {
+    "found": true,
+    "rows": [
+      [
+        { "col": 0, "text": "周次" },
+        { "col": 1, "text": "一" }
+      ],
+      [
+        { "col": 0, "text": "1" },
+        { "col": 1, "title": "2026-09-07", "text": "7" }
+      ],
+      [
+        { "col": 0, "text": "18" },
+        { "col": 1, "title": "2027-01-04", "text": "4" }
+      ]
+    ]
+  },
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "第1-2节", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>占位课程甲</font><br/><font title=\"教师\">待定</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font><br/><font title=\"教室\">暂无教室</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>占位课程乙</font><br/><font title=\"教师\">暂无教师</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font><br/><font title=\"教室\">未知地点</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>占位课程丙</font><br/><font title=\"教师\">未知教师</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font><br/><font title=\"教室\">未知</font>"
+        ]
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>多节次拆条课</font><br/><font title=\"教师\">张老师</font><br/><font title=\"周次(节次)\">1-16(周)[01-02节,05-06节]</font><br/><font title=\"教室\">1-101</font>"
+        ]
+      },
+      {
+        "col": 5,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>带备注周次课</font><br/><font title=\"教师\">李老师</font><br/><font title=\"周次(节次)\">1-32周(1)(实验)[01-02节]</font><br/><font title=\"教室\">实验楼3-204</font>"
+        ]
+      }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "上午", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font title=\"教师\">无课名教师</font><br/><font title=\"周次(节次)\">1-16(周)[03-04节]</font>"
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>缺周次课程</font><br/><font title=\"教师\">王老师</font><br/><font title=\"教室\">1-101</font>"
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>缺节次课程</font><br/><font title=\"教师\">赵老师</font><br/><font title=\"周次(节次)\">1-16(周)</font>"
+        ]
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "",
+        "parts": [
+          "<font>超节次课程</font><br/><font title=\"教师\">孙老师</font><br/><font title=\"周次(节次)\">1-16(周)[51-52节]</font>"
+        ]
+      }
+    ]
+  ]
+}

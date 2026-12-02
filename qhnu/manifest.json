@@ -1,0 +1,59 @@
+{
+  "specVersion": 1,
+  "key": "qhnu",
+  "name": "青海师范大学（研究生）",
+  "initial": "Q",
+  "version": "1.0.0",
+  "author": "上游 shixiaogaoya（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "http://one.qhnu.edu.cn/default/portal/index.jsp",
+  "scheduleUrlHint": "https://yjsxt.qhnu.edu.cn/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [
+    "yjsxt.qhnu.edu.cn"
+  ],
+  "fixtures": [
+    {
+      "name": "合成用例：basic-chengbei · 2026年秋季学期周一开学 2026-08-31、城北 10 节表（08:30-21:10）、全/单/双/显式周次与不同教师不合并",
+      "extracted": "fixtures/basic-chengbei.extracted.json",
+      "expected": "fixtures/basic-chengbei.expected.json"
+    },
+    {
+      "name": "合成用例：chengxi-mixed-campus · 城西 9 节主表（08:30-19:55）、混入城北与未标明/双校区地点第 5 节后差时提醒、xqEntity 冲突取首项及非周一对齐",
+      "extracted": "fixtures/chengxi-mixed-campus.extracted.json",
+      "expected": "fixtures/chengxi-mixed-campus.expected.json"
+    },
+    {
+      "name": "合成用例：weeks-modes-and-over30 · lxfs 0-4 全部模式、全角逗号区间与单双周前后缀/全局末尾、学分序号剥离、3-204 防吞并、超 30 周截断及全超/逆序/未知模式跳过",
+      "extracted": "fixtures/weeks-modes-and-over30.extracted.json",
+      "expected": "fixtures/weeks-modes-and-over30.expected.json"
+    },
+    {
+      "name": "合成用例：sjms-noncontiguous-and-dirty · 1,2,5,6 节不连续拆段、部分匹配星期X整条跳过、主备课名占位回落及教师地点占位词转 null",
+      "extracted": "fixtures/sjms-noncontiguous-and-dirty.extracted.json",
+      "expected": "fixtures/sjms-noncontiguous-and-dirty.expected.json"
+    },
+    {
+      "name": "合成用例：period-h3-and-chengxi10 · 城西第 10 节未经确认顺推提醒、H3 顺推至第 13 节 23:15 与第 14 节越 23:59 截停及超 30 周日期范围截断",
+      "extracted": "fixtures/period-h3-and-chengxi10.extracted.json",
+      "expected": "fixtures/period-h3-and-chengxi10.expected.json"
+    },
+    {
+      "name": "合成用例：start-date-fallbacks · 缺失 xqEntity 开学日按「2026年春季学期」推算周一 2026-02-16、默认 20 周由第 22 周课程抬高至 22 周",
+      "extracted": "fixtures/start-date-fallbacks.extracted.json",
+      "expected": "fixtures/start-date-fallbacks.expected.json"
+    },
+    {
+      "name": "合成用例：long-warnings · 23 字超长学期名保留输出，异常开学日/结束日、超 20 字长课名与畸形周次/节次原文进提醒前统一 shortName 截到 20 字且单条不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：overflow · 触发 22 条核对提示，保留前 19 条，第 20 条准确汇总「另有 3 条核对提示没有显示，请以教务为准核对」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

@@ -1,0 +1,68 @@
+{
+  "term": "2026-2027-1",
+  "inferredTerm": "2026-2027-1",
+  "settingFailed": false,
+  "timeSlots": [
+    { "lessonNumber": 1, "startTime": "08:00", "endTime": "08:45" },
+    { "lessonNumber": 2, "startTime": "08:55", "endTime": "09:40" },
+    { "lessonNumber": 3, "startTime": "10:00", "endTime": "10:45" },
+    { "lessonNumber": 4, "startTime": "10:55", "endTime": "11:40" },
+    { "lessonNumber": 5, "startTime": "14:00", "endTime": "14:45" },
+    { "lessonNumber": 6, "startTime": "14:55", "endTime": "15:40" },
+    { "lessonNumber": 7, "startTime": "16:00", "endTime": "16:45" },
+    { "lessonNumber": 8, "startTime": "16:55", "endTime": "17:40" },
+    { "lessonNumber": 9, "startTime": "19:00", "endTime": "19:45" },
+    { "lessonNumber": 10, "startTime": "19:55", "endTime": "20:40" }
+  ],
+  "items": [
+    {
+      "courseName": "数字信号处理",
+      "classTimeRange": "单1-8周(双) 9-16周 周一 1-2节",
+      "teachers": ["孙老师"],
+      "classroomName": "西区 101"
+    },
+    {
+      "courseName": "随机过程",
+      "classTimeRange": "(单)1-8周,9-16周 周二 3-4节",
+      "teachers": ["钱老师"],
+      "classroomName": "西区 102"
+    },
+    {
+      "courseName": "矩阵分析",
+      "classTimeRange": "1-9,11-16(单周) 周三 5-6节",
+      "teachers": ["吴老师"],
+      "classroomName": "西区 103"
+    },
+    {
+      "courseName": "最优化方法",
+      "classTimeRange": "1-9,11-16 双周 周四 7-8节",
+      "teachers": ["郑老师"],
+      "classroomName": "西区 104"
+    },
+    {
+      "courseName": "科学计算",
+      "classTimeRange": "1-8周(共8周) 周五 1-2节；10-16周(3学分) 周五 3-4节",
+      "teachers": ["冯老师"],
+      "classroomName": "西区 105"
+    },
+    {
+      "courseName": "科研训练",
+      "classTimeRange": "25-32周(2) 周六 1-2节",
+      "teachers": ["卫老师"],
+      "classroomName": "西区 106"
+    },
+    {
+      "courseName": "暑期研讨",
+      "classTimeRange": "31-35周 周日 1-2节",
+      "teachers": ["蒋老师"],
+      "classroomName": "西区 107"
+    },
+    {
+      "courseName": "文献导读",
+      "classTimeRange": "单周 1-7 周一 9-10节",
+      "teachers": ["韩老师"],
+      "classroomName": "西区 108"
+    }
+  ],
+  "now": "2026-09-10"
+}

@@ -1,0 +1,96 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027学年第一学期"
+  },
+  "thBlocks": [
+    { "rowspan": 5, "text": "08:00-12:20" },
+    { "rowspan": 5, "text": "14:00-18:20" },
+    { "rowspan": 3, "text": "19:00-21:25" }
+  ],
+  "cols": 8,
+  "remarks": "本学期部分跨学院公选课及实验实践课未在课表内排定时间",
+  "rows": [
+    [
+      { "col": 0, "span": 1, "th": true, "text": "节次", "parts": [] },
+      { "col": 1, "span": 1, "th": true, "text": "星期一", "parts": [] },
+      { "col": 2, "span": 1, "th": true, "text": "星期二", "parts": [] },
+      { "col": 3, "span": 1, "th": true, "text": "星期三", "parts": [] },
+      { "col": 4, "span": 1, "th": true, "text": "星期四", "parts": [] },
+      { "col": 5, "span": 1, "th": true, "text": "星期五", "parts": [] },
+      { "col": 6, "span": 1, "th": true, "text": "星期六", "parts": [] },
+      { "col": 7, "span": 1, "th": true, "text": "星期日", "parts": [] }
+    ],
+    [
+      { "col": 0, "span": 1, "th": true, "text": "", "parts": [] },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "L1_1_0",
+            "html": "人工智能与机器学习前沿综合实训课程第一阶段<br/><font title=\"周次(节次)\">1-16(周)[01-02节]</font>"
+          },
+          {
+            "id": "L1_1_1",
+            "html": "未识别周次的超长名称专题研讨与实验教学课程甲<br/><font title=\"老师\">甲</font>"
+          }
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "L1_2_0",
+            "html": "大数据分析与分布式系统架构设计综合专题课程二<br/><font title=\"周次(节次)\">1-16(周)[03-04节]</font>"
+          },
+          {
+            "id": "L1_2_1",
+            "html": "未识别节次的超长名称综合实训与创新设计课程乙<br/><font title=\"老师\">乙</font><br/><font title=\"周次(节次)\">1-8(周)</font>"
+          }
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "L1_3_0",
+            "html": "计算机视觉与模式识别算法理论及工程实践应用三<br/><font title=\"周次(节次)\">1-16(周)[05-06节]</font>"
+          },
+          {
+            "id": "L1_3_1",
+            "html": "超出节次上限的超长名称体育选修与专项训练课丙<br/><font title=\"老师\">丙</font><br/><font title=\"周次(节次)\">1-8(周)[51-52节]</font>"
+          }
+        ]
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "L1_4_0",
+            "html": "区块链共识算法与智能合约安全工程综合实训课程四<br/><font title=\"周次(节次)\">1-16(周)[07-08节]</font>"
+          }
+        ]
+      },
+      {
+        "col": 5,
+        "span": 1,
+        "text": "",
+        "parts": [
+          {
+            "id": "L1_5_0",
+            "html": "软件工程全流程敏捷开发与持续集成综合实践五<br/><font title=\"老师\">丁</font><br/><font title=\"周次(节次)\">1-16单双交替特殊实验分批排课周次综合安排表[09-10节]</font><br/><font title=\"教室\">实训楼101</font>"
+          }
+        ]
+      }
+    ]
+  ]
+}

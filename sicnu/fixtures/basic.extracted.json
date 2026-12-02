@@ -1,0 +1,53 @@
+{
+  "term": {
+    "id": "201",
+    "label": "2026-2027学年第一学期",
+    "pickedBy": "selected"
+  },
+  "semesters": [
+    { "id": "201", "label": "2026-2027学年第一学期", "selected": true }
+  ],
+  "semesterMeta": {
+    "startDate": { "year": 2026, "monthOfYear": 9, "dayOfMonth": 7 },
+    "endDate": { "year": 2027, "monthOfYear": 1, "dayOfMonth": 17 },
+    "weekStartOnSunday": false
+  },
+  "lessons": [
+    {
+      "courseName": "高等数学",
+      "teacher": "张伟",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1周 星期三 8~9节 成龙 1-A407;\n2~15周 星期三 1~2节 成龙 1-B214;\r\n2~15周 星期三 3~4节 成龙 1-B214;"
+        }
+      }
+    },
+    {
+      "courseName": "大学英语",
+      "teacher": "李敏",
+      "scheduleText": {
+        "dateTimePlacePersonText": {
+          "text": "1~16周 星期一 3~4节 狮子山 一教 A407;\n1~16周 星期一 4~5节 狮子山 一教 A407"
+        }
+      }
+    },
+    {
+      "courseName": "形势与政策",
+      "teacher": "王强",
+      "scheduleText": {
+        "dateTimeText": {
+          "text": "11~12周 星期三 3~4节"
+        }
+      }
+    },
+    {
+      "courseName": "大学英语",
+      "teacher": "赵敏",
+      "scheduleText": {
+        "dateTimePlaceText": {
+          "text": "1~8周 星期五 13~15节 成龙 体育馆 主馆"
+        }
+      }
+    }
+  ]
+}

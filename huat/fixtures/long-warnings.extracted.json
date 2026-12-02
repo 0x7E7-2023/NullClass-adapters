@@ -1,0 +1,35 @@
+{
+  "semester": {
+    "yearTermID": "20261",
+    "yearTermName": "2026-2027学年第一学期",
+    "beginDate": "2026-08-31",
+    "beginWeek": 1,
+    "endWeek": 20,
+    "currYearTerm": 1
+  },
+  "items": [
+    {
+      "courName": "超长测试课程名称超过二十个字用于验证截断逻辑与提示长度控制",
+      "teachers": ["待定"],
+      "roomId": "暂无",
+      "weekDay": 2,
+      "startSection": 1,
+      "endSection": 2,
+      "weekBegin": 1,
+      "weekEnd": 12,
+      "lessType": "超长未知单双周描述文本超过二十个字用于验证长度截断"
+    },
+    {
+      "courName": "另一门超长课程名称超过二十个字用于测试跳过时截断效果的课",
+      "teachers": ["李老师"],
+      "roomId": "6101",
+      "weekDay": 8,
+      "startSection": 1,
+      "endSection": 2,
+      "weekBegin": 1,
+      "weekEnd": 12,
+      "lessType": "全周"
+    }
+  ],
+  "now": "2026-09-01"
+}

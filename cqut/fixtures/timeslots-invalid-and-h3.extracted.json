@@ -1,0 +1,26 @@
+{
+  "semester": {
+    "yearTerm": "2026-2027-1",
+    "firstWeekDate": "09/07",
+    "weekList": [1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16],
+    "failedWeeks": [],
+    "timeSlotsFailed": false
+  },
+  "timeSlots": [
+    { "sessionNum": 1, "startTime": "08:00", "endTime": "09:00" },
+    { "sessionNum": 2, "startTime": "08:50", "endTime": "09:40" }
+  ],
+  "events": [
+    {
+      "eventName": "晚间学术研讨",
+      "memberName": "王老师",
+      "address": "学术厅",
+      "weekDay": 4,
+      "sessionStart": 13,
+      "sessionLast": 3,
+      "sessionList": [13, 14, 15],
+      "weekList": [1, 2, 3, 4]
+    }
+  ],
+  "now": "2026-09-10"
+}

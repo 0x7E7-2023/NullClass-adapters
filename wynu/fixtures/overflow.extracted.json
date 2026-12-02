@@ -1,0 +1,41 @@
+{
+  "mode": "wdkb",
+  "term": {
+    "name": "2026-2027学年第一学期",
+    "code": "2026-2027-1",
+    "xn": "2026-2027",
+    "xq": "1",
+    "source": "current",
+    "startDate": "2026-09-07",
+    "totalWeeks": "20"
+  },
+  "today": "2026-11-03",
+  "courseRows": [
+    { "KBID": "O1", "KCM": "高等数学", "SKJS": "张三", "JASMC": "A101", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "SKZC": "1111111111111111" }
+  ],
+  "changeRows": [
+    { "KBID": "X1", "KCM": "补课1", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X2", "KCM": "补课2", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X3", "KCM": "补课3", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X4", "KCM": "补课4", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X5", "KCM": "补课5", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X6", "KCM": "补课6", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X7", "KCM": "补课7", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X8", "KCM": "补课8", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X9", "KCM": "补课9", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X10", "KCM": "补课10", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X11", "KCM": "补课11", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X12", "KCM": "补课12", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X13", "KCM": "补课13", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X14", "KCM": "补课14", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X15", "KCM": "补课15", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X16", "KCM": "补课16", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X17", "KCM": "补课17", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X18", "KCM": "补课18", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X19", "KCM": "补课19", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X20", "KCM": "补课20", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X21", "KCM": "补课21", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" },
+    { "KBID": "X22", "KCM": "补课22", "SKZC": "1111", "SKXQ": 1, "KSJC": 1, "JSJC": 2, "XSKZC": "", "XSKXQ": "", "XKSJC": "", "XJSJC": "" }
+  ],
+  "periodRows": null
+}

@@ -1,0 +1,272 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "学校课表页面未提供教学周历，开学日期已按学期锚点推算为 2026-09-07，请在「学期管理」里核对",
+    "教务页面没有给出学期总周数，已按 20 周计，请在「学期管理」里核对",
+    "节次时间按教务页面每大节的起止时间均分推算，学校如有课间调整，请在「学期管理」里核对",
+    "有 1 门课没给上课地点（例如 周次课J）：已照常导入，上课地点暂时空着，可在「编辑课程」里补上"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:20", "end": "09:05" },
+        { "periodIndex": 2, "start": "09:10", "end": "09:55" },
+        { "periodIndex": 3, "start": "10:15", "end": "11:00" },
+        { "periodIndex": 4, "start": "11:05", "end": "11:50" }
+      ],
+      "courses": [
+        {
+          "name": "周次课A",
+          "teacher": "师甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 7,
+              "weekType": "ODD",
+              "location": "1-101"
+            },
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 10,
+              "endWeek": 16,
+              "weekType": "EVEN",
+              "location": "1-101"
+            }
+          ]
+        },
+        {
+          "name": "周次课B",
+          "teacher": "师乙",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 7,
+              "weekType": "ODD",
+              "location": "3-204"
+            },
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 10,
+              "endWeek": 16,
+              "weekType": "EVEN",
+              "location": "3-204"
+            }
+          ]
+        },
+        {
+          "name": "周次课C",
+          "teacher": "师丙",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 7,
+              "weekType": "ODD",
+              "location": "教103"
+            },
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 10,
+              "endWeek": 16,
+              "weekType": "EVEN",
+              "location": "教103"
+            }
+          ]
+        },
+        {
+          "name": "周次课D",
+          "teacher": "师丁",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 7,
+              "weekType": "ODD",
+              "location": "教104"
+            },
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 10,
+              "endWeek": 16,
+              "weekType": "EVEN",
+              "location": "教104"
+            }
+          ]
+        },
+        {
+          "name": "周次课E",
+          "teacher": "师戊",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 5,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 7,
+              "weekType": "ODD",
+              "location": "教105"
+            }
+          ]
+        },
+        {
+          "name": "周次课F",
+          "teacher": "师己",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 6,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 9,
+              "weekType": "ODD",
+              "location": "教106"
+            },
+            {
+              "dayOfWeek": 6,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 10,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教106"
+            }
+          ]
+        },
+        {
+          "name": "周次课G",
+          "teacher": "师庚",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 7,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教107"
+            }
+          ]
+        },
+        {
+          "name": "周次课H",
+          "teacher": "师辛",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "教201"
+            },
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 10,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教201"
+            }
+          ]
+        },
+        {
+          "name": "周次课I",
+          "teacher": "师壬",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 3,
+              "endWeek": 3,
+              "weekType": "ALL",
+              "location": "教202"
+            }
+          ]
+        },
+        {
+          "name": "周次课J",
+          "teacher": "师癸",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "周次课K",
+          "teacher": "师子",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 15,
+              "weekType": "ODD",
+              "location": "教203"
+            }
+          ]
+        },
+        {
+          "name": "周次课L",
+          "teacher": "师丑",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 5,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 2,
+              "endWeek": 14,
+              "weekType": "EVEN",
+              "location": "教204"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

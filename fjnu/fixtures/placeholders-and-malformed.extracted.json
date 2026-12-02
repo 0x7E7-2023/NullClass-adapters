@@ -1,0 +1,170 @@
+{
+  "now": "2026-09-16",
+  "semesterName": "2026-2027学年第一学期",
+  "headers": ["周一", "周二", "周三", "周四", "周五", "周六", "周日", "自定"],
+  "totalTddivCount": 11,
+  "rows": [
+    {
+      "sectionLabel": "第1节",
+      "cells": [
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "软件工程"],
+                ["校区", "旗山"],
+                ["教室", "暂无教室"],
+                ["起始周", "1-16"],
+                ["单双周", "全部"],
+                ["教师", "<待定>"]
+              ]
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "编译原理"],
+                ["校区", "<待定>"],
+                ["教室", "知明1-101"],
+                ["起始周", "1-16"],
+                ["单双周", "全部"],
+                ["教师", "未知教师"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "分布式系统"],
+                ["校区", "未知"],
+                ["教室", "无教室"],
+                ["起始周", "1-16"],
+                ["单双周", "全部"],
+                ["教师", "陈老师"]
+              ]
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "数字教室课"],
+                ["校区", "旗山"],
+                ["教室", "3-204"],
+                ["起始周", "1-16"],
+                ["单双周", "全部"],
+                ["教师", "李老师"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": false,
+              "badRowCount": 0,
+              "pairs": []
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 1,
+              "pairs": [
+                ["课程", "残缺行课程"],
+                ["校区", "旗山"],
+                ["教室", "101"],
+                ["起始周", "1-8"],
+                ["单双周", "全部"],
+                ["教师", "王老师"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "重复键课程"],
+                ["课程", "重复键课程二"],
+                ["校区", "旗山"],
+                ["教室", "102"],
+                ["起始周", "1-8"],
+                ["单双周", "全部"],
+                ["教师", "赵老师"]
+              ]
+            },
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", "缺信息课程"],
+                ["校区", "旗山"],
+                ["教室", "103"],
+                ["起始周", "1-8"],
+                ["单双周", "全部"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "",
+          "blocks": [
+            {
+              "hasTable": true,
+              "badRowCount": 0,
+              "pairs": [
+                ["课程", ""],
+                ["校区", "旗山"],
+                ["教室", "104"],
+                ["起始周", "1-8"],
+                ["单双周", "全部"],
+                ["教师", "吴老师"]
+              ]
+            }
+          ]
+        },
+        {
+          "isDisplayNone": false,
+          "rowspan": 1,
+          "rawText": "待排课文字",
+          "blocks": []
+        },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }
+      ]
+    },
+    {
+      "sectionLabel": "第2节",
+      "cells": [
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] },
+        { "isDisplayNone": false, "rowspan": 1, "rawText": "", "blocks": [] }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,58 @@
+{
+  "infoFailed": false,
+  "info": {
+    "termName": "2026-2027-1",
+    "schoolStartTime": "2026-08-31",
+    "weekNum": 1,
+    "dateList": [
+      { "weekOrder": 32 }
+    ]
+  },
+  "items": [
+    {
+      "courseName": "线性代数",
+      "teacherName": "刘老师",
+      "campus": "朝阳校区",
+      "buildingName": "主楼",
+      "classroomName": "101",
+      "dayOfWeek": 1,
+      "beginSection": 1,
+      "endSection": 2,
+      "weekDescription": "1010101"
+    },
+    {
+      "courseName": "概率论",
+      "teacherName": "孙老师",
+      "campus": "朝阳校区",
+      "buildingName": "主楼",
+      "classroomName": "102",
+      "dayOfWeek": 2,
+      "beginSection": 3,
+      "endSection": 4,
+      "weekDescription": "0101011100"
+    },
+    {
+      "courseName": "毕业设计指导",
+      "teacherName": "郑老师",
+      "campus": "朝阳校区",
+      "buildingName": "主楼",
+      "classroomName": "103",
+      "dayOfWeek": 3,
+      "beginSection": 5,
+      "endSection": 6,
+      "weekDescription": "000000000000000000000000000001111"
+    },
+    {
+      "courseName": "远期实践",
+      "teacherName": "冯老师",
+      "campus": "朝阳校区",
+      "buildingName": "主楼",
+      "classroomName": "104",
+      "dayOfWeek": 4,
+      "beginSection": 7,
+      "endSection": 8,
+      "weekDescription": "000000000000000000000000000000011"
+    }
+  ],
+  "now": "2026-09-01"
+}
