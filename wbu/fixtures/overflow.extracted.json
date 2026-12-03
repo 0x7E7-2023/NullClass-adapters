@@ -1,0 +1,96 @@
+{
+  "mode": "api",
+  "term": {
+    "code": "2026-2027-1",
+    "text": "",
+    "source": "first"
+  },
+  "campusName": "观湖校区",
+  "campusFallback": true,
+  "now": "2026-09-01",
+  "rows": [
+    {
+      "kcmc": "正常课甲",
+      "tmc": "待定",
+      "croommc": "暂无",
+      "xingqi": "1",
+      "djc": "15",
+      "zcstr": "1-22"
+    },
+    {
+      "kcmc": "正常课乙",
+      "tmc": "李老师",
+      "croommc": "101",
+      "xingqi": "2",
+      "djc": "1",
+      "zcstr": "第3-4节,(1)1-4周(3组),31周"
+    },
+    {
+      "kcmc": "正常课丙",
+      "tmc": "王老师",
+      "croommc": "102",
+      "xingqi": "3",
+      "djc": "2",
+      "zcstr": "4(单)"
+    },
+    {
+      "kcmc": "正常课丁",
+      "tmc": "张老师",
+      "croommc": "103",
+      "xingqi": "4",
+      "djc": "3",
+      "zcstr": "8-2周"
+    },
+    {
+      "kcmc": "缺标课",
+      "tmc": "张老师",
+      "croommc": "104",
+      "xingqi": "4",
+      "djc": "4",
+      "zcstr": "单"
+    },
+    {
+      "kcmc": "",
+      "tmc": "张老师",
+      "croommc": "105",
+      "xingqi": "5",
+      "djc": "1",
+      "zcstr": "1-4"
+    },
+    {
+      "kcmc": "坏星期课",
+      "tmc": "张老师",
+      "croommc": "106",
+      "xingqi": "9",
+      "djc": "1",
+      "zcstr": "1-4"
+    },
+    {
+      "kcmc": "坏节次课",
+      "tmc": "张老师",
+      "croommc": "107",
+      "xingqi": "5",
+      "djc": "25",
+      "zcstr": "1-4"
+    },
+    {
+      "kcmc": "超三十周课",
+      "tmc": "张老师",
+      "croommc": "108",
+      "xingqi": "6",
+      "djc": "1",
+      "zcstr": "35"
+    }
+  ],
+  "domCells": [],
+  "domTimeSlots": [
+    { "jc": "1", "kssj": "25:00", "jssj": "25:45" }
+  ],
+  "zclist": [
+    { "zc": 1, "minrq": "2027-03-01", "maxrq": "2027-03-07" },
+    { "zc": 2, "minrq": "2026-02-30", "maxrq": "2026-02-30" }
+  ],
+  "jcsjszList": [
+    { "jc": "1", "kssj": "10:00", "jssj": "09:00" }
+  ]
+}

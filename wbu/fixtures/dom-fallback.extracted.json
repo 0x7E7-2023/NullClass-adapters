@@ -1,0 +1,58 @@
+{
+  "mode": "dom",
+  "term": {
+    "code": "2026-2027-1",
+    "text": "2026-2027学年第一学期",
+    "source": "input"
+  },
+  "campusName": "北区",
+  "campusFallback": true,
+  "now": "2026-09-01",
+  "rows": [],
+  "domCells": [
+    {
+      "id": "Cell11",
+      "rowspan": 2,
+      "text": "数据结构\n陈老师 1-16周\n1-101",
+      "anchorName": "数据结构",
+      "anchorTeacher": "陈老师",
+      "anchorPosition": ""
+    },
+    {
+      "id": "Cell23",
+      "rowspan": 2,
+      "text": "算法分析\n周老师(20240011) 2-16双周\n3-204",
+      "anchorName": "",
+      "anchorTeacher": "",
+      "anchorPosition": ""
+    },
+    {
+      "id": "Cell31",
+      "rowspan": 1,
+      "text": "未知课程\n赵老师 1-8周\n202",
+      "anchorName": "未知课程",
+      "anchorTeacher": "赵老师",
+      "anchorPosition": "202"
+    },
+    {
+      "id": "Cell45",
+      "rowspan": 1,
+      "text": "体育\n1-12周\n田径场",
+      "anchorName": "体育",
+      "anchorTeacher": "",
+      "anchorPosition": "田径场"
+    }
+  ],
+  "domTimeSlots": [
+    { "jc": "1", "kssj": "8:15", "jssj": "9:00" },
+    { "jc": "2", "kssj": "09:10", "jssj": "09:55" },
+    { "jc": "3", "kssj": "10:15", "jssj": "11:00" },
+    { "jc": "4", "kssj": "11:10", "jssj": "11:55" },
+    { "jc": "5", "kssj": "14:00", "jssj": "14:45" }
+  ],
+  "zclist": [
+    { "zc": 1, "minrq": "2026-08-31", "maxrq": "2026-09-06" },
+    { "zc": 20, "minrq": "2027-01-11", "maxrq": "2027-01-17" }
+  ],
+  "jcsjszList": []
+}

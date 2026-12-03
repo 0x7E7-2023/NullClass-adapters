@@ -1,0 +1,86 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "教务页面没有标出当前学期，已取学期列表里的第一个「2026-2027学年第二学期」；如不是目标学期，请在教务页面里切换到那个学期后再点「提取课表」",
+    "开学日期由教务第 1 周日历倒推，并由 2027-02-24 回退到当周周一 2027-02-22，请在学期管理里核对",
+    "教务系统没有给出学期总周数，已按 20 周导入（课表最晚排到第 5 周），请在学期管理里核对",
+    "第 3、5 周按周课表读取失败，这部分周次已改用整学期课表补齐，实际换教室情况请在教务系统核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第二学期",
+      "firstDay": "2027-02-22",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:40" },
+        { "periodIndex": 2, "start": "08:50", "end": "09:30" },
+        { "periodIndex": 3, "start": "09:50", "end": "10:30" },
+        { "periodIndex": 4, "start": "10:40", "end": "11:20" },
+        { "periodIndex": 5, "start": "11:30", "end": "12:10" },
+        { "periodIndex": 6, "start": "14:00", "end": "14:40" },
+        { "periodIndex": 7, "start": "14:50", "end": "15:30" },
+        { "periodIndex": 8, "start": "15:50", "end": "16:30" },
+        { "periodIndex": 9, "start": "16:40", "end": "17:20" },
+        { "periodIndex": 10, "start": "17:30", "end": "18:10" },
+        { "periodIndex": 11, "start": "19:00", "end": "19:40" },
+        { "periodIndex": 12, "start": "19:50", "end": "20:30" },
+        { "periodIndex": 13, "start": "20:50", "end": "21:30" },
+        { "periodIndex": 14, "start": "21:40", "end": "22:20" }
+      ],
+      "courses": [
+        {
+          "name": "生理学",
+          "teacher": "陈静",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 4,
+              "endWeek": 4,
+              "weekType": "ALL",
+              "location": "实验楼102"
+            },
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 3,
+              "weekType": "ALL",
+              "location": "综合楼301"
+            },
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 5,
+              "endWeek": 5,
+              "weekType": "ALL",
+              "location": "综合楼301"
+            }
+          ]
+        },
+        {
+          "name": "医学免疫学",
+          "teacher": "周涛",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 6,
+              "endPeriod": 7,
+              "startWeek": 3,
+              "endWeek": 5,
+              "weekType": "ODD",
+              "location": "基础楼105"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

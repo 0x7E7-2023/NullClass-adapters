@@ -1,0 +1,96 @@
+{
+  "selectedTerm": {
+    "value": "curr",
+    "label": "当前学期",
+    "source": "first"
+  },
+  "otherTermCount": 1,
+  "kbxx": [
+    {
+      "kcmc": "病理生理学",
+      "teaxms": "",
+      "jxcdmc": "待定",
+      "jxcdmcs": "",
+      "xq": "1",
+      "jcdm2": "14,15,16,21",
+      "zcs": "1-2,22(1)(含实验),35"
+    },
+    {
+      "kcmc": "医学遗传学",
+      "teaxms": "未知",
+      "jxcdmc": "",
+      "jxcdmcs": "",
+      "xq": "2",
+      "jcdm2": "01,02",
+      "zcs": "1-4"
+    },
+    {
+      "kcmc": "异常课程一",
+      "teaxms": "张老师",
+      "jxcdmc": "教学楼101",
+      "jxcdmcs": "",
+      "xq": "9",
+      "jcdm2": "01,02",
+      "zcs": "1-4"
+    },
+    {
+      "kcmc": "异常课程二",
+      "teaxms": "张老师",
+      "jxcdmc": "教学楼101",
+      "jxcdmcs": "",
+      "xq": "1",
+      "jcdm2": "0",
+      "zcs": "1-4"
+    },
+    {
+      "kcmc": "异常课程三",
+      "teaxms": "张老师",
+      "jxcdmc": "教学楼101",
+      "jxcdmcs": "",
+      "xq": "1",
+      "jcdm2": "01,02",
+      "zcs": "35"
+    },
+    {
+      "kcmc": "异常课程四",
+      "teaxms": "张老师",
+      "jxcdmc": "教学楼101",
+      "jxcdmcs": "",
+      "xq": "0",
+      "jcdm2": "01,02",
+      "zcs": "1-4"
+    },
+    {
+      "kcmc": "异常课程五",
+      "teaxms": "张老师",
+      "jxcdmc": "教学楼101",
+      "jxcdmcs": "",
+      "xq": "1",
+      "jcdm2": "abc",
+      "zcs": "1-4"
+    },
+    {
+      "kcmc": "异常课程六",
+      "teaxms": "张老师",
+      "jxcdmc": "教学楼101",
+      "jxcdmcs": "",
+      "xq": "1",
+      "jcdm2": "01,02",
+      "zcs": "36"
+    },
+    {
+      "kcmc": "异常课程七",
+      "teaxms": "张老师",
+      "jxcdmc": "教学楼101",
+      "jxcdmcs": "",
+      "xq": "8",
+      "jcdm2": "01,02",
+      "zcs": "1-4"
+    }
+  ],
+  "weeklyRows": [],
+  "weekDates": [],
+  "successfulWeeks": [],
+  "failedWeeks": [1, 2],
+  "now": "2026-09-09"
+}

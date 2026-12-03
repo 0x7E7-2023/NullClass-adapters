@@ -1,0 +1,84 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "教务系统未标记当前学期，已默认导入列表第 1 项（2026-2027学年第一学期），请在学期管理里核对",
+    "教务系统没有给出学期名称，已写成「2026-2027学年第一学期」，可在学期管理里修改",
+    "学校有多个校区且开学日期或节次时间不同，未选定具体校区，已暂按「观湖校区」导入，请在学期管理里核对",
+    "教务校历里有 1 条日期格式无效，已忽略",
+    "教务校历给出的开学日期（2027-03-01）与当前学期不符，已忽略；第 1 周按「9 月 1 日之后的第一个周一」推算为 2026-09-07，请在学期管理里核对",
+    "课表里有第 22 周的课，超过 20 周，学期总周数已抬高到 22 周，请在学期管理里核对",
+    "教务系统给出的节次时间存在错误或重叠，未能采用",
+    "页面节次时间列存在错误或重叠，未能采用",
+    "教务系统没有给出可用的节次时间，且课表排到第 15 节，已按内置 12 节为基础顺推补齐，请在学期管理里核对",
+    "课表用到了第 13-14 节，现有节次时间未覆盖，已补齐：第 13-14 节按课间 5 分钟、每节 45 分钟顺推，请在学期管理里核对",
+    "课表用到了第 15 节及以后，顺推时间已超过当天 23:59，这些节次未补时间（课程已导入），请在学期管理里补上",
+    "有 2 个周次超出第 1 至 30 周范围，已忽略",
+    "周次中有 1 处混入节次文字（例如「第3-4节」），已摘除，请核对",
+    "周次中有 1 处纯数字括号序号（例如「(1)」），已忽略，请核对",
+    "周次中有 1 处括号备注（例如「(3组)」）未计入周次，请核对",
+    "有 1 处单双周标记缺少对应周次，已忽略，请核对",
+    "有 1 处单双周标记存在冲突（例如「4(单)」），已按不过滤处理，请核对",
+    "有 1 处周次起止写反，已按从小到大调整，请核对",
+    "有 1 条排课缺少课程名称，已跳过",
+    "另有 6 条核对提示没有显示，请到教务系统核对原课表"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 22,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:45" },
+        { "periodIndex": 2, "start": "08:55", "end": "09:40" },
+        { "periodIndex": 3, "start": "10:00", "end": "10:45" },
+        { "periodIndex": 4, "start": "10:55", "end": "11:40" },
+        { "periodIndex": 5, "start": "14:00", "end": "14:45" },
+        { "periodIndex": 6, "start": "14:55", "end": "15:40" },
+        { "periodIndex": 7, "start": "16:00", "end": "16:45" },
+        { "periodIndex": 8, "start": "16:55", "end": "17:40" },
+        { "periodIndex": 9, "start": "18:30", "end": "19:15" },
+        { "periodIndex": 10, "start": "19:25", "end": "20:10" },
+        { "periodIndex": 11, "start": "20:20", "end": "21:05" },
+        { "periodIndex": 12, "start": "21:15", "end": "22:00" },
+        { "periodIndex": 13, "start": "22:05", "end": "22:50" },
+        { "periodIndex": 14, "start": "22:55", "end": "23:40" }
+      ],
+      "courses": [
+        {
+          "name": "正常课甲",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 15, "endPeriod": 15, "startWeek": 1, "endWeek": 22, "weekType": "ALL", "location": null }
+          ]
+        },
+        {
+          "name": "正常课乙",
+          "teacher": "李老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 1, "startWeek": 1, "endWeek": 4, "weekType": "ALL", "location": "101" }
+          ]
+        },
+        {
+          "name": "正常课丙",
+          "teacher": "王老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 2, "endPeriod": 2, "startWeek": 4, "endWeek": 4, "weekType": "ALL", "location": "102" }
+          ]
+        },
+        {
+          "name": "正常课丁",
+          "teacher": "张老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 3, "endPeriod": 3, "startWeek": 2, "endWeek": 8, "weekType": "ALL", "location": "103" }
+          ]
+        }
+      ]
+    }
+  ]
+}

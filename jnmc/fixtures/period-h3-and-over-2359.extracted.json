@@ -1,0 +1,49 @@
+{
+  "selectedTerm": {
+    "value": "202601",
+    "label": "2026-2027学年第一学期",
+    "source": "default"
+  },
+  "otherTermCount": 0,
+  "kbxx": [
+    {
+      "kcmc": "临床技能实训",
+      "teaxms": "刘强",
+      "jxcdmc": "技能中心101",
+      "jxcdmcs": "",
+      "xq": "1",
+      "jcdm2": "13,14,15",
+      "zcs": "1-4"
+    },
+    {
+      "kcmc": "夜间值班见习",
+      "teaxms": "陈晨",
+      "jxcdmc": "附属医院",
+      "jxcdmcs": "",
+      "xq": "2",
+      "jcdm2": "16,17",
+      "zcs": "1-4"
+    },
+    {
+      "kcmc": "实验选修",
+      "teaxms": "李娜",
+      "jxcdmc": "实验楼303",
+      "jxcdmcs": "",
+      "xq": "3",
+      "jcdm2": "1,21",
+      "zcs": "28-35"
+    }
+  ],
+  "weeklyRows": [],
+  "weekDates": [
+    {
+      "week": 1,
+      "dates": [
+        { "xqmc": "1", "rq": "2026-09-07" }
+      ]
+    }
+  ],
+  "successfulWeeks": [1],
+  "failedWeeks": [],
+  "now": "2026-09-07"
+}

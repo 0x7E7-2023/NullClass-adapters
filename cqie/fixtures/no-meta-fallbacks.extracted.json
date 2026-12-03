@@ -1,0 +1,25 @@
+{
+  "semester": {
+    "id": "202601",
+    "name": "",
+    "beginDate": null,
+    "termInferred": false,
+    "detailFailed": true
+  },
+  "maxWeek": null,
+  "timeSlotsFailed": true,
+  "timeSlots": [],
+  "items": [
+    {
+      "courseName": "项目实践",
+      "instructorName": "刘老师",
+      "position": "实训楼 202",
+      "roomName": "",
+      "weekDay": 3,
+      "periodFormat": "5-8",
+      "teachingWeekFormat": "1-22周",
+      "teachingWeek": ""
+    }
+  ],
+  "now": "2026-10-14"
+}

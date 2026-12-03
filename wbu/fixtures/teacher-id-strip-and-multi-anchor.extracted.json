@@ -1,0 +1,68 @@
+{
+  "mode": "api",
+  "term": {
+    "code": "2026-2027-1",
+    "text": "2026-2027学年第一学期",
+    "source": "selected"
+  },
+  "campusName": "观湖校区",
+  "campusFallback": false,
+  "now": "2026-09-01",
+  "rows": [
+    {
+      "kcmc": "<span>线性</span><b>代数</b>",
+      "tmc": "<a onclick=\"openJskb(1)\">王老师（20240999）</a><a onclick=\"openJskb(2)\">李老师(20241000)</a><a onclick=\"openJskb(1)\">王老师（20240999）</a>",
+      "croommc": "<a onclick=\"openCrkb(1)\">教一102</a>",
+      "xingqi": "1",
+      "djc": "1",
+      "zcstr": "1-8"
+    },
+    {
+      "kcmc": "大学物理",
+      "tmc": "张老师",
+      "croommc": "实验楼A201",
+      "xingqi": "2",
+      "djc": "3",
+      "zcstr": "1-16"
+    },
+    {
+      "kcmc": "大学物理",
+      "tmc": "赵老师",
+      "croommc": "实验楼A201",
+      "xingqi": "2",
+      "djc": "3",
+      "zcstr": "1-16"
+    },
+    {
+      "kcmc": "专业导论",
+      "tmc": "未知教师",
+      "croommc": "<待定>",
+      "xingqi": "3",
+      "djc": "5",
+      "zcstr": "1-4"
+    },
+    {
+      "kcmc": "创新实践",
+      "tmc": "暂无老师、未指定",
+      "croommc": "未安排",
+      "xingqi": "4",
+      "djc": "7",
+      "zcstr": "1-4"
+    }
+  ],
+  "domCells": [],
+  "domTimeSlots": [],
+  "zclist": [
+    { "zc": 1, "minrq": "2026-08-31", "maxrq": "2026-09-06" },
+    { "zc": 18, "minrq": "2026-12-28", "maxrq": "2027-01-03" }
+  ],
+  "jcsjszList": [
+    { "jc": "1", "kssj": "08:00", "jssj": "08:45" },
+    { "jc": "2", "kssj": "08:55", "jssj": "09:40" },
+    { "jc": "3", "kssj": "10:00", "jssj": "10:45" },
+    { "jc": "4", "kssj": "10:55", "jssj": "11:40" },
+    { "jc": "5", "kssj": "14:00", "jssj": "14:45" },
+    { "jc": "6", "kssj": "14:55", "jssj": "15:40" },
+    { "jc": "7", "kssj": "16:00", "jssj": "16:45" }
+  ]
+}

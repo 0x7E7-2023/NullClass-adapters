@@ -1,0 +1,64 @@
+{
+  "semester": {
+    "id": "202601",
+    "name": "2026-2027学年第一学期",
+    "beginDate": "2026-09-02 00:00:00",
+    "termInferred": true,
+    "detailFailed": false
+  },
+  "maxWeek": 18,
+  "timeSlotsFailed": false,
+  "timeSlots": [
+    { "smallPeriod": 1, "startTime": "08:30", "endTime": "09:15" },
+    { "smallPeriod": 2, "startTime": "09:25", "endTime": "10:10" },
+    { "smallPeriod": 3, "startTime": "10:30", "endTime": "11:15" },
+    { "smallPeriod": 4, "startTime": "11:25", "endTime": "12:10" },
+    { "smallPeriod": 5, "startTime": "14:00", "endTime": "14:45" },
+    { "smallPeriod": 6, "startTime": "14:55", "endTime": "15:40" },
+    { "smallPeriod": 7, "startTime": "16:00", "endTime": "16:45" },
+    { "smallPeriod": 8, "startTime": "16:55", "endTime": "17:40" }
+  ],
+  "items": [
+    {
+      "courseName": "离散数学",
+      "instructorName": "陈老师",
+      "position": "博学楼 201",
+      "roomName": "",
+      "weekDay": 1,
+      "periodFormat": "1,2,5,6",
+      "teachingWeekFormat": "",
+      "teachingWeek": "1111111111111111"
+    },
+    {
+      "courseName": "计算机组成原理",
+      "instructorName": "周老师",
+      "position": "博学楼 305",
+      "roomName": "",
+      "weekDay": 2,
+      "periodFormat": "3-4",
+      "teachingWeekFormat": null,
+      "teachingWeek": "1010101010"
+    },
+    {
+      "courseName": "实训前沿",
+      "instructorName": "吴老师",
+      "position": "实训楼 108",
+      "roomName": "",
+      "weekDay": 4,
+      "periodFormat": "7",
+      "teachingWeekFormat": "",
+      "teachingWeek": "00000000000000000000000000001111"
+    },
+    {
+      "courseName": "无效串测试课",
+      "instructorName": "郑老师",
+      "position": "博学楼 101",
+      "roomName": "",
+      "weekDay": 5,
+      "periodFormat": "1-2",
+      "teachingWeekFormat": "",
+      "teachingWeek": "0000"
+    }
+  ],
+  "now": "2026-09-02"
+}

@@ -1,0 +1,57 @@
+{
+  "specVersion": 1,
+  "key": "cquet",
+  "name": "重庆电子科技职业大学",
+  "initial": "C",
+  "version": "1.0.0",
+  "author": "上游 Mutx666（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://cquet.edu.cn/",
+  "scheduleUrlHint": "https://cquet.edu.cn/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：basic · 标准 8 列表格、剥离 [必修]/[选修]/[1]、均分推导 10 节（含半分钟四舍五入）、相邻合并、同课不同教师不合并与第 1 学期 2026-09-07 锚点",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：iframe-and-p-blocks · <p> 块与紧凑单行切分、工具行剥离、无 [节] 回落行默认节次、#xnxq01id source=first 提醒、第 2 学期 2026-03-02 锚点与 #zc=18 抬高至 20 周",
+      "extracted": "fixtures/iframe-and-p-blocks.extracted.json",
+      "expected": "fixtures/iframe-and-p-blocks.expected.json"
+    },
+    {
+      "name": "合成用例：weeks-mixed-odd-even-and-over30 · 1-8(单),9-16(双)(周) 分段单双、整串末尾与裸单双带可选周字、前置后置粘合、共 8 周剥离、数字教室 1-101/3-204、#zc=35 截 30 与超 30 周截断/跳过",
+      "extracted": "fixtures/weeks-mixed-odd-even-and-over30.extracted.json",
+      "expected": "fixtures/weeks-mixed-odd-even-and-over30.expected.json"
+    },
+    {
+      "name": "合成用例：noncontiguous-sections-and-notes · [01-02-05-06节] 与 [01-02,05-06节] 拆分为 1-2 与 5-6、单节 [03节]、[1]班与纯数字转备注且教师置 null、休息空行跳过与重叠合并/跨周并集",
+      "extracted": "fixtures/noncontiguous-sections-and-notes.extracted.json",
+      "expected": "fixtures/noncontiguous-sections-and-notes.expected.json"
+    },
+    {
+      "name": "合成用例：timeslots-invalid-and-h3 · sectionHeader 合法与非法时段混排整表回退、超 12 节按内置 12 节表（08:00-22:00）+ H3 顺推第 13-14 节（22:05-23:40）与第 15 节越 23:59 截停",
+      "extracted": "fixtures/timeslots-invalid-and-h3.extracted.json",
+      "expected": "fixtures/timeslots-invalid-and-h3.expected.json"
+    },
+    {
+      "name": "合成用例：placeholders-and-no-meta · 无学期与无 #zc 按提取日（2026-10-14）推算 2026-10-12 周一与 20 周、无时段且 <=12 节省略 periodTimes、8 类占位词转 null、三类跳过计数与备注提醒",
+      "extracted": "fixtures/placeholders-and-no-meta.extracted.json",
+      "expected": "fixtures/placeholders-and-no-meta.expected.json"
+    },
+    {
+      "name": "合成用例：long-warnings · 超 20 字缺师/缺地/跳过课名、超 20 字备注、括号备注与隔周说明全经 shortName 截到 20 字且每条提醒不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：overflow · 真实触发 21 条不同提醒，前 19 条正常展示，第 20 条替换为「另有 2 条提醒未列出」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

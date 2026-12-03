@@ -1,0 +1,68 @@
+{
+  "selectedTerm": {
+    "value": "202602",
+    "label": "2026-2027学年第二学期",
+    "source": "first"
+  },
+  "otherTermCount": 1,
+  "kbxx": [
+    {
+      "kcmc": "生理学",
+      "teaxms": "陈静",
+      "jxcdmc": "综合楼301",
+      "jxcdmcs": "",
+      "xq": "2",
+      "jcdm2": "01,02",
+      "zcs": "1-5"
+    },
+    {
+      "kcmc": "医学免疫学",
+      "teaxms": "周涛",
+      "jxcdmc": "基础楼105",
+      "jxcdmcs": "",
+      "xq": "4",
+      "jcdm2": "06,07",
+      "zcs": "3,5"
+    }
+  ],
+  "weeklyRows": [
+    {
+      "kcmc": "生理学",
+      "teaxms": "陈静",
+      "jxcdmc": "综合楼301",
+      "jxcdmcs": "",
+      "xq": "2",
+      "jcdm2": "01,02",
+      "week": 1
+    },
+    {
+      "kcmc": "生理学",
+      "teaxms": "陈静",
+      "jxcdmc": "综合楼301",
+      "jxcdmcs": "",
+      "xq": "2",
+      "jcdm2": "01,02",
+      "week": 2
+    },
+    {
+      "kcmc": "生理学",
+      "teaxms": "陈静",
+      "jxcdmc": "实验楼102",
+      "jxcdmcs": "",
+      "xq": "2",
+      "jcdm2": "01,02",
+      "week": 4
+    }
+  ],
+  "weekDates": [
+    {
+      "week": 1,
+      "dates": [
+        { "xqmc": "3", "rq": "2027-02-24" }
+      ]
+    }
+  ],
+  "successfulWeeks": [1, 2, 4],
+  "failedWeeks": [3, 5],
+  "now": "2027-02-20"
+}

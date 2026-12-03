@@ -1,0 +1,32 @@
+{
+  "semester": {
+    "schoolYearKey": "2026-2027",
+    "nowDate": "2026-09-10",
+    "termCode": "autumn",
+    "termCodeInferred": false,
+    "failedWeeks": []
+  },
+  "items": [
+    { "courseName": "高等数学", "teacherName": "未知", "address": "博学楼101", "WEEK": 1, "SESSION": 1, "continuedSession": 2, "count": "1-4", "queryWeek": 1 },
+    { "courseName": "失效课程01", "teacherName": "师01", "address": "室01", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程02", "teacherName": "师02", "address": "室02", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程03", "teacherName": "师03", "address": "室03", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程04", "teacherName": "师04", "address": "室04", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程05", "teacherName": "师05", "address": "室05", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程06", "teacherName": "师06", "address": "室06", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程07", "teacherName": "师07", "address": "室07", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程08", "teacherName": "师08", "address": "室08", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程09", "teacherName": "师09", "address": "室09", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程10", "teacherName": "师10", "address": "室10", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程11", "teacherName": "师11", "address": "室11", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程12", "teacherName": "师12", "address": "室12", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程13", "teacherName": "师13", "address": "室13", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程14", "teacherName": "师14", "address": "室14", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程15", "teacherName": "师15", "address": "室15", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程16", "teacherName": "师16", "address": "室16", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程17", "teacherName": "师17", "address": "室17", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程18", "teacherName": "师18", "address": "室18", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 },
+    { "courseName": "失效课程19", "teacherName": "师19", "address": "室19", "WEEK": 9, "SESSION": 1, "continuedSession": 2, "count": "1", "queryWeek": 1 }
+  ],
+  "now": "2026-09-10"
+}

@@ -1,0 +1,69 @@
+{
+  "now": "2026-09-07",
+  "term": {
+    "xn": "2026",
+    "xq": "1",
+    "name": "2026-2027学年第一学期",
+    "source": "first"
+  },
+  "hasTable": true,
+  "personalCells": [],
+  "classCells": [
+    {
+      "columnDay": 1,
+      "lines": [
+        "机械制图",
+        "1-16(3,4)",
+        "孙老师",
+        "B2-101"
+      ]
+    },
+    {
+      "columnDay": 2,
+      "lines": [
+        "电路基础",
+        "1-16(3,4)",
+        "钱老师",
+        "实训楼305"
+      ]
+    },
+    {
+      "columnDay": 3,
+      "lines": [
+        "工程力学",
+        "1-16(3,4)",
+        "郑老师",
+        "A102"
+      ]
+    },
+    {
+      "columnDay": 4,
+      "lines": [
+        "形势与政策",
+        "1-8(3,4)",
+        "冯老师",
+        "A-204"
+      ]
+    },
+    {
+      "columnDay": 5,
+      "lines": [
+        "Web前端开发",
+        "1-16(5,6)",
+        "周老师",
+        "A2-202",
+        "",
+        "项目实训",
+        "1-16(8,9)",
+        "陈老师",
+        "B1-102"
+      ]
+    }
+  ],
+  "courseTypes": [
+    { "name": "机械制图", "courseType": "专业必修课" }
+  ],
+  "typeLoaded": true,
+  "failedPages": [],
+  "untimedCount": 0
+}

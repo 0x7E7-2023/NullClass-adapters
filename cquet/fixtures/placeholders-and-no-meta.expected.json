@@ -1,0 +1,87 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "学校课表页面未提供教学周历且未识别出学期代码，开学日期已按最近的周一（2026-10-12）推算，请在「学期管理」里核对",
+    "课表页上找不到学年学期信息，已按当前日期推算学期名称为「2026-2027学年第一学期」，请在「学期管理」里核对",
+    "教务页面没有给出学期总周数，已按 20 周计，请在「学期管理」里核对",
+    "未能从课表里读出有效的节次时间，已改用空课默认节次时间，请在「学期管理」里核对",
+    "教务课表下面还有备注「实验课时间另行通知」：没排定时间的课程不会出现在导入结果里，请回教务核对后手动添加",
+    "有 3 个上课安排没能认出来，已跳过（没认出课名 1 个，没认出周次 1 个，节次超出 50 节 1 个）。教务页面的写法可能有变化，欢迎反馈。包含：(没认出课名)——没认出课名；缺周次课——没认出周次；超五十节——节次超出 50 节",
+    "有 8 门课没给上课教师、8 门课没给上课地点（例如 课程甲、课程乙、课程丙 等）：已照常导入，教师或地点暂时空着，可在「编辑课程」里补上"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-10-12",
+      "totalWeeks": 20,
+      "courses": [
+        {
+          "name": "课程甲",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": null }
+          ]
+        },
+        {
+          "name": "课程乙",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": null }
+          ]
+        },
+        {
+          "name": "课程丙",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": null }
+          ]
+        },
+        {
+          "name": "课程丁",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": null }
+          ]
+        },
+        {
+          "name": "课程戊",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": null }
+          ]
+        },
+        {
+          "name": "课程己",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": null }
+          ]
+        },
+        {
+          "name": "课程庚",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": null }
+          ]
+        },
+        {
+          "name": "课程辛",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 2, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": null }
+          ]
+        }
+      ]
+    }
+  ]
+}

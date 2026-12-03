@@ -1,0 +1,67 @@
+{
+  "specVersion": 1,
+  "key": "wbu",
+  "name": "武汉商学院",
+  "initial": "W",
+  "version": "1.0.0",
+  "author": "上游 HJWqa（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://jwxt.wbu.edu.cn/",
+  "scheduleUrlHint": "https://jwxt.wbu.edu.cn/admin/xsd/pkgl/xskb/queryKbForXsd",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": ["webvpn.wbu.edu.cn"],
+  "fixtures": [
+    {
+      "name": "合成用例：基本接口课表（校历第 1 周 2026-08-31 共 18 周 + 跳过 0 号与午休行 + 补零 HH:mm + 相邻节次与周次归并 + 重复行去重 + 单双周）",
+      "extracted": "fixtures/basic-api.extracted.json",
+      "expected": "fixtures/basic-api.expected.json"
+    },
+    {
+      "name": "合成用例：页面 DOM 回退（Cell{day}{start} + rowspan、锚文本与文本行兜底、数字教室 1-101/3-204 不误判周次、跳过未知课程、使用页面节次列、多校区回落提醒）",
+      "extracted": "fixtures/dom-fallback.extracted.json",
+      "expected": "fixtures/dom-fallback.expected.json"
+    },
+    {
+      "name": "合成用例：多教师 <a> 拼接与工号剥离（王老师（20240999）+ 李老师(20241000) 去重保留顺序）、同课不同教师不合并、占位词（未知教师/暂无老师/未指定/<待定>/未安排）置 null 并提醒指向编辑课程",
+      "extracted": "fixtures/teacher-id-strip-and-multi-anchor.extracted.json",
+      "expected": "fixtures/teacher-id-strip-and-multi-anchor.expected.json"
+    },
+    {
+      "name": "合成用例：周次全写法（zcstr 兜底 zc、1-19(单)改/2-18(双)改、整串末尾 1-9,11-16(单周)、裸前后缀双周/单周、混杂前置单双括号与无逗号拼接、第字、只剥共N周、节次/序号/备注摘除、超 30 周部分丢弃与整行跳过）",
+      "extracted": "fixtures/weeks-forms-and-gai-suffix.extracted.json",
+      "expected": "fixtures/weeks-forms-and-gai-suffix.expected.json"
+    },
+    {
+      "name": "合成用例：校历第 3 周周三（2026-09-16）倒推对齐周一 2026-08-31、忽略无效校历日期 2026-02-30、32 周校历截断至 30 周",
+      "extracted": "fixtures/calendar-offset-and-no-calendar.extracted.json",
+      "expected": "fixtures/calendar-offset-and-no-calendar.expected.json"
+    },
+    {
+      "name": "合成用例：跨年校历被拒与无可用校历兜底（2026-2027-2 空学期名补全、default 第一项、2025 错年份校历忽略并按 2 月 20 日后周一推算 2027-02-22、20 周抬高至第 22 周、<=12 节无节次时间省略 periodTimes）",
+      "extracted": "fixtures/no-calendar-second-term.extracted.json",
+      "expected": "fixtures/no-calendar-second-term.expected.json"
+    },
+    {
+      "name": "合成用例：节次时间校验整表回退与 H3 顺推（接口与页面节次均非法整表弃用、>12 节按内置 12 节 + H3 顺推至第 13-14 节、第 15 节越 23:59 截停并提醒）",
+      "extracted": "fixtures/timeslots-invalid-and-h3.extracted.json",
+      "expected": "fixtures/timeslots-invalid-and-h3.expected.json"
+    },
+    {
+      "name": "合成用例：节次时间非法且最高第 10 节（<=12 节整表弃用后省略 periodTimes 并提醒）",
+      "extracted": "fixtures/timeslots-omitted.extracted.json",
+      "expected": "fixtures/timeslots-omitted.expected.json"
+    },
+    {
+      "name": "合成用例：长文本截短（超 20 字学期名、校区名、缺师缺地课名、节次/序号/备注/周次样本进提醒前均截到 20 字且单条不超 200 字）",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒满 20 条溢出计数精确（触发 25 条核对提示，保留前 19 条，第 20 条精确替换为「另有 6 条核对提示没有显示，请到教务系统核对原课表」）",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

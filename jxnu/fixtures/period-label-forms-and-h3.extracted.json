@@ -1,0 +1,89 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "xn": "2026",
+    "xq": "1",
+    "name": "2026-2027 学年第一学期",
+    "source": "selected"
+  },
+  "headers": ["时段", "节次", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"],
+  "rows": [
+    {
+      "periodText": "1",
+      "fallbackTexts": ["1"],
+      "cells": [
+        { "day": 1, "title": "", "pFonts": [], "rawText": "课程甲(A101)教师甲" }
+      ]
+    },
+    {
+      "periodText": "第2节",
+      "fallbackTexts": ["第2节"],
+      "cells": [
+        { "day": 2, "title": "", "pFonts": [], "rawText": "课程乙(A102)教师乙" }
+      ]
+    },
+    {
+      "periodText": "3至4",
+      "fallbackTexts": ["3至4"],
+      "cells": [
+        { "day": 3, "title": "", "pFonts": [], "rawText": "课程丙(A103)教师丙" }
+      ]
+    },
+    {
+      "periodText": "上午",
+      "fallbackTexts": ["上午", "第5节"],
+      "cells": [
+        { "day": 7, "title": "", "pFonts": [], "rawText": "课程庚(A107)教师庚" }
+      ]
+    },
+    {
+      "periodText": "第6-7节",
+      "fallbackTexts": ["第6-7节"],
+      "cells": [
+        { "day": 4, "title": "", "pFonts": [], "rawText": "课程丁(A104)教师丁" }
+      ]
+    },
+    {
+      "periodText": "8 9",
+      "fallbackTexts": ["8 9"],
+      "cells": [
+        { "day": 5, "title": "", "pFonts": [], "rawText": "课程戊(A105)教师戊" }
+      ]
+    },
+    {
+      "periodText": "10\n11",
+      "fallbackTexts": ["10\n11"],
+      "cells": [
+        { "day": 6, "title": "", "pFonts": [], "rawText": "课程己(A106)教师己" }
+      ]
+    },
+    {
+      "periodText": "1,3",
+      "fallbackTexts": ["1,3"],
+      "cells": [
+        { "day": 2, "title": "", "pFonts": [], "rawText": "实验课(实验101)教师辛" }
+      ]
+    },
+    {
+      "periodText": "13",
+      "fallbackTexts": ["13"],
+      "cells": [
+        { "day": 1, "title": "", "pFonts": [], "rawText": "研讨课一(B201)教师壬" }
+      ]
+    },
+    {
+      "periodText": "14-15",
+      "fallbackTexts": ["14-15"],
+      "cells": [
+        { "day": 2, "title": "", "pFonts": [], "rawText": "研讨课二(B202)教师癸" }
+      ]
+    },
+    {
+      "periodText": "16",
+      "fallbackTexts": ["16"],
+      "cells": [
+        { "day": 3, "title": "", "pFonts": [], "rawText": "研讨课三(B203)教师子" }
+      ]
+    }
+  ]
+}

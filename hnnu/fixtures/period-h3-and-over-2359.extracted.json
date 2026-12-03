@@ -1,0 +1,42 @@
+{
+  "semester": {
+    "schoolYearKey": "2026-2027",
+    "nowDate": "2026-09-10",
+    "termCode": "autumn",
+    "termCodeInferred": false,
+    "failedWeeks": []
+  },
+  "items": [
+    {
+      "courseName": "夜间实验A",
+      "teacherName": "孙老师",
+      "address": "实验楼401",
+      "WEEK": 1,
+      "SESSION": 12,
+      "continuedSession": 2,
+      "count": "1-8",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "夜间实验B",
+      "teacherName": "钱老师",
+      "address": "实验楼402",
+      "WEEK": 2,
+      "SESSION": 14,
+      "continuedSession": 1,
+      "count": "1-4",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "跨零点实验",
+      "teacherName": "周老师",
+      "address": "实验楼403",
+      "WEEK": 3,
+      "SESSION": 15,
+      "continuedSession": 1,
+      "count": "1-2",
+      "queryWeek": 1
+    }
+  ],
+  "now": "2026-09-10"
+}

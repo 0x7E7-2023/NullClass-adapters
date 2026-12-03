@@ -1,0 +1,47 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "只导入了当前选中的学期（2026-2027学年第一学期）；如需其他学期，请在教务页面切换后再提取",
+    "学期总周数取自教务校历（18 周），如与实际不符可在学期管理里修改",
+    "教务系统给出的节次时间存在错误或重叠，未能采用",
+    "页面节次时间列存在错误或重叠，未能采用",
+    "教务系统没有给出可用的节次时间，且课表排到第 15 节，已按内置 12 节为基础顺推补齐，请在学期管理里核对",
+    "课表用到了第 13-14 节，现有节次时间未覆盖，已补齐：第 13-14 节按课间 5 分钟、每节 45 分钟顺推，请在学期管理里核对",
+    "课表用到了第 15 节及以后，顺推时间已超过当天 23:59，这些节次未补时间（课程已导入），请在学期管理里补上"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 18,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:45" },
+        { "periodIndex": 2, "start": "08:55", "end": "09:40" },
+        { "periodIndex": 3, "start": "10:00", "end": "10:45" },
+        { "periodIndex": 4, "start": "10:55", "end": "11:40" },
+        { "periodIndex": 5, "start": "14:00", "end": "14:45" },
+        { "periodIndex": 6, "start": "14:55", "end": "15:40" },
+        { "periodIndex": 7, "start": "16:00", "end": "16:45" },
+        { "periodIndex": 8, "start": "16:55", "end": "17:40" },
+        { "periodIndex": 9, "start": "18:30", "end": "19:15" },
+        { "periodIndex": 10, "start": "19:25", "end": "20:10" },
+        { "periodIndex": 11, "start": "20:20", "end": "21:05" },
+        { "periodIndex": 12, "start": "21:15", "end": "22:00" },
+        { "periodIndex": 13, "start": "22:05", "end": "22:50" },
+        { "periodIndex": 14, "start": "22:55", "end": "23:40" }
+      ],
+      "courses": [
+        {
+          "name": "夜间实训课",
+          "teacher": "黄老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 13, "endPeriod": 15, "startWeek": 1, "endWeek": 10, "weekType": "ALL", "location": "实训楼101" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "xn": "2026",
+    "xq": "1",
+    "name": "2026-2027 学年第一学期",
+    "source": "selected"
+  },
+  "headers": ["时段", "节次", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"],
+  "rows": [
+    {
+      "periodText": "1-2",
+      "fallbackTexts": ["上午", "1-2"],
+      "cells": [
+        {
+          "day": 1,
+          "title": "高等数学",
+          "pFonts": ["1-16周", "先骕楼3101", "张老师"],
+          "rawText": "高等数学 1-16周 先骕楼3101 张老师"
+        }
+      ]
+    },
+    {
+      "periodText": "3-4",
+      "fallbackTexts": ["3-4"],
+      "cells": [
+        {
+          "day": 1,
+          "title": "高等数学",
+          "pFonts": ["1-16周", "先骕楼3101", "张老师"],
+          "rawText": "高等数学 1-16周 先骕楼3101 张老师"
+        },
+        {
+          "day": 3,
+          "title": "",
+          "pFonts": [],
+          "rawText": "大学英语(文科楼204)教工李老师#"
+        }
+      ]
+    },
+    {
+      "periodText": "4",
+      "fallbackTexts": ["4"],
+      "cells": [
+        {
+          "day": 3,
+          "title": "",
+          "pFonts": [],
+          "rawText": "大学英语(文科楼204)教工李老师#"
+        }
+      ]
+    },
+    {
+      "periodText": "5-6",
+      "fallbackTexts": ["下午", "5-6"],
+      "cells": [
+        {
+          "day": 5,
+          "title": "",
+          "pFonts": [],
+          "rawText": "数据结构(实验楼108)合班王老师.2班"
+        }
+      ]
+    }
+  ]
+}

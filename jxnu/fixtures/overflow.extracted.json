@@ -1,0 +1,54 @@
+{
+  "now": "2026-09-16",
+  "term": null,
+  "headers": ["节次", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"],
+  "rows": [
+    {
+      "periodText": "1,3",
+      "fallbackTexts": ["1,3"],
+      "cells": [
+        { "day": 1, "title": "", "pFonts": [], "rawText": "课程甲" },
+        { "day": 2, "title": "", "pFonts": [], "rawText": "课程乙" },
+        { "day": 3, "title": "", "pFonts": [], "rawText": "课程丙" },
+        { "day": 4, "title": "", "pFonts": [], "rawText": "课程丁" },
+        { "day": 5, "title": "", "pFonts": [], "rawText": "课程戊" },
+        { "day": 6, "title": "", "pFonts": [], "rawText": "课程己" },
+        { "day": 7, "title": "", "pFonts": [], "rawText": "课程庚" }
+      ]
+    },
+    {
+      "periodText": "5-6",
+      "fallbackTexts": ["5-6"],
+      "cells": [
+        {
+          "day": 1,
+          "title": "这是一个超过五十字的超级无敌特别长的公共选修课课程名称用来测试超过五十个字符时自动截断为五十字的功能验证课",
+          "pFonts": ["1-16周", "艺术楼105", "周老师"],
+          "rawText": "这是一个超过五十字的超级无敌特别长的公共选修课课程名称用来测试超过五十个字符时自动截断为五十字的功能验证课 1-16周 艺术楼105 周老师"
+        },
+        { "day": 2, "title": "", "pFonts": [], "rawText": "12345" }
+      ]
+    },
+    {
+      "periodText": "13-15",
+      "fallbackTexts": ["13-15"],
+      "cells": [
+        { "day": 3, "title": "", "pFonts": [], "rawText": "晚间实验一(实验101)张老师" }
+      ]
+    },
+    {
+      "periodText": "16",
+      "fallbackTexts": ["16"],
+      "cells": [
+        { "day": 4, "title": "", "pFonts": [], "rawText": "晚间实验二(实验102)李老师" }
+      ]
+    },
+    {
+      "periodText": "午休",
+      "fallbackTexts": ["午休"],
+      "cells": [
+        { "day": 1, "title": "", "pFonts": [], "rawText": "缺节次课(A101)王老师" }
+      ]
+    }
+  ]
+}

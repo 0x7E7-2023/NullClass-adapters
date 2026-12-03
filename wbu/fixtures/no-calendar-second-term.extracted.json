@@ -1,0 +1,35 @@
+{
+  "mode": "api",
+  "term": {
+    "code": "2026-2027-2",
+    "text": "",
+    "source": "first"
+  },
+  "campusName": "观湖校区",
+  "campusFallback": false,
+  "now": "2027-02-15",
+  "rows": [
+    {
+      "kcmc": "概率论与数理统计",
+      "tmc": "吴老师",
+      "croommc": "教二301",
+      "xingqi": "2",
+      "djc": "3",
+      "zcstr": "1-22"
+    },
+    {
+      "kcmc": "概率论与数理统计",
+      "tmc": "吴老师",
+      "croommc": "教二301",
+      "xingqi": "2",
+      "djc": "4",
+      "zcstr": "1-22"
+    }
+  ],
+  "domCells": [],
+  "domTimeSlots": [],
+  "zclist": [
+    { "zc": 1, "minrq": "2025-09-01", "maxrq": "2025-09-07" }
+  ],
+  "jcsjszList": []
+}

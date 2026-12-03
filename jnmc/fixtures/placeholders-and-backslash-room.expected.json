@@ -1,0 +1,106 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "导入的是教务系统当前的学期（济宁医学院 学年学期），请在学期管理里核对",
+    "教务系统给的学期名里读不出学年和学期，已按当前日期推算学期，开学日期与总周数可能不准，请在学期管理里核对",
+    "没能取到教务系统的有效周历日期，已按当前日期所在周的周一推算为 2026-10-12，请在学期管理里核对成学校实际开学日",
+    "教务系统没有给出学期总周数，已按 20 周导入（课表最晚排到第 6 周），请在学期管理里核对",
+    "按周课表全部读取失败（共 6 周），已改用整学期课表导入，实际换教室或调课情况请在教务系统核对",
+    "有 1 门课没给上课教师（例如 儿科学）：已照常导入，教师暂时空着，可在「编辑课程」里补上",
+    "有 1 门课的教师为占位文字（例如 妇产科学）：已留空，可在「编辑课程」里补上",
+    "有 1 门课没给上课地点（例如 眼科学）：已照常导入，地点暂时空着，可在「编辑课程」里补上",
+    "有 1 门课的上课地点为占位文字（例如 儿科学）：已留空，可在「编辑课程」里补上",
+    "有 1 处周次同时包含「单」和「双」，已按每周都上处理，请对照教务系统核对"
+  ],
+  "terms": [
+    {
+      "name": "济宁医学院 学年学期",
+      "firstDay": "2026-10-12",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:40" },
+        { "periodIndex": 2, "start": "08:50", "end": "09:30" },
+        { "periodIndex": 3, "start": "09:50", "end": "10:30" },
+        { "periodIndex": 4, "start": "10:40", "end": "11:20" },
+        { "periodIndex": 5, "start": "11:30", "end": "12:10" },
+        { "periodIndex": 6, "start": "14:00", "end": "14:40" },
+        { "periodIndex": 7, "start": "14:50", "end": "15:30" },
+        { "periodIndex": 8, "start": "15:50", "end": "16:30" },
+        { "periodIndex": 9, "start": "16:40", "end": "17:20" },
+        { "periodIndex": 10, "start": "17:30", "end": "18:10" },
+        { "periodIndex": 11, "start": "19:00", "end": "19:40" },
+        { "periodIndex": 12, "start": "19:50", "end": "20:30" },
+        { "periodIndex": 13, "start": "20:50", "end": "21:30" },
+        { "periodIndex": 14, "start": "21:40", "end": "22:20" }
+      ],
+      "courses": [
+        {
+          "name": "外科学",
+          "teacher": "张一、李二",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 6,
+              "weekType": "ALL",
+              "location": "B205/206教室"
+            }
+          ]
+        },
+        {
+          "name": "妇产科学",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 4,
+              "weekType": "ALL",
+              "location": "临床技能楼302"
+            }
+          ]
+        },
+        {
+          "name": "儿科学",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 6,
+              "endPeriod": 7,
+              "startWeek": 1,
+              "endWeek": 4,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "眼科学",
+          "teacher": "赵医生",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 8,
+              "endPeriod": 9,
+              "startWeek": 1,
+              "endWeek": 4,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "导入的是教务系统当前的学期（2026-2027学年第一学期），请在学期管理里核对",
+    "开学日期由教务第 1 周日历推算：第 1 周从 2026-09-07 开始，请在学期管理里核对",
+    "教务系统没有给出学期总周数；课表最晚排到第 30 周，超过 20 周，已按 30 周导入，请在学期管理里核对",
+    "按周课表没有返回课程，已改用整学期课表导入，实际换教室或调课情况请在教务系统核对",
+    "课表用到了第 15 节，超出学校预设的 14 节，已按上一节下课后课间 5 分钟、每节 45 分钟顺推，请在学期管理里核对",
+    "课表用到了第 16 节及以后，顺推时间会越过当天 23:59，已停止补齐（课程已导入），请在学期管理里补上",
+    "有 1 个节次超出第 20 节上限，已忽略，请对照教务系统核对",
+    "有 5 个周次超出 1~30 周范围，已丢弃，请对照教务系统核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 30,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:40" },
+        { "periodIndex": 2, "start": "08:50", "end": "09:30" },
+        { "periodIndex": 3, "start": "09:50", "end": "10:30" },
+        { "periodIndex": 4, "start": "10:40", "end": "11:20" },
+        { "periodIndex": 5, "start": "11:30", "end": "12:10" },
+        { "periodIndex": 6, "start": "14:00", "end": "14:40" },
+        { "periodIndex": 7, "start": "14:50", "end": "15:30" },
+        { "periodIndex": 8, "start": "15:50", "end": "16:30" },
+        { "periodIndex": 9, "start": "16:40", "end": "17:20" },
+        { "periodIndex": 10, "start": "17:30", "end": "18:10" },
+        { "periodIndex": 11, "start": "19:00", "end": "19:40" },
+        { "periodIndex": 12, "start": "19:50", "end": "20:30" },
+        { "periodIndex": 13, "start": "20:50", "end": "21:30" },
+        { "periodIndex": 14, "start": "21:40", "end": "22:20" },
+        { "periodIndex": 15, "start": "22:25", "end": "23:10" }
+      ],
+      "courses": [
+        {
+          "name": "临床技能实训",
+          "teacher": "刘强",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 13,
+              "endPeriod": 15,
+              "startWeek": 1,
+              "endWeek": 4,
+              "weekType": "ALL",
+              "location": "技能中心101"
+            }
+          ]
+        },
+        {
+          "name": "夜间值班见习",
+          "teacher": "陈晨",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 16,
+              "endPeriod": 17,
+              "startWeek": 1,
+              "endWeek": 4,
+              "weekType": "ALL",
+              "location": "附属医院"
+            }
+          ]
+        },
+        {
+          "name": "实验选修",
+          "teacher": "李娜",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 28,
+              "endWeek": 30,
+              "weekType": "ALL",
+              "location": "实验楼303"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

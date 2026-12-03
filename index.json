@@ -1,7 +1,7 @@
 {
   "specVersion": 1,
   "name": "NullClass 官方适配器库",
-  "version": "2026.12.02.6",
+  "version": "2026.12.03.1",
   "homepage": "https://github.com/0x7E7-2023/NullClass-adapters",
   "adapters": [
     {
@@ -119,6 +119,12 @@
       "path": "cqepc"
     },
     {
+      "key": "cqie",
+      "name": "重庆工程学院",
+      "version": "1.0.0",
+      "path": "cqie"
+    },
+    {
       "key": "cqjtu",
       "name": "重庆交通大学",
       "version": "1.0.0",
@@ -141,6 +147,12 @@
       "name": "重庆大学",
       "version": "1.0.1",
       "path": "cqu"
+    },
+    {
+      "key": "cquet",
+      "name": "重庆电子科技职业大学",
+      "version": "1.0.0",
+      "path": "cquet"
     },
     {
       "key": "cqust",
@@ -587,6 +599,12 @@
       "path": "hniu"
     },
     {
+      "key": "hnnu",
+      "name": "淮南师范学院",
+      "version": "1.0.0",
+      "path": "hnnu"
+    },
+    {
       "key": "hnptc",
       "name": "湖南邮电职业技术学院",
       "version": "1.0.0",
@@ -755,6 +773,12 @@
       "path": "jngcxy"
     },
     {
+      "key": "jnmc",
+      "name": "济宁医学院",
+      "version": "1.0.0",
+      "path": "jnmc"
+    },
+    {
       "key": "jnu",
       "name": "暨南大学",
       "version": "1.0.0",
@@ -783,6 +807,12 @@
       "name": "江西飞行学院",
       "version": "1.0.0",
       "path": "jxfu"
+    },
+    {
+      "key": "jxnu",
+      "name": "江西师范大学",
+      "version": "1.0.0",
+      "path": "jxnu"
     },
     {
       "key": "jxust",
@@ -1091,6 +1121,12 @@
       "path": "scemi"
     },
     {
+      "key": "scetop",
+      "name": "四川托普信息技术职业学院",
+      "version": "1.0.0",
+      "path": "scetop"
+    },
+    {
       "key": "scnu",
       "name": "华南师范大学",
       "version": "1.0.0",
@@ -1377,6 +1413,12 @@
       "name": "枣庄学院",
       "version": "1.0.0",
       "path": "uzz"
+    },
+    {
+      "key": "wbu",
+      "name": "武汉商学院",
+      "version": "1.0.0",
+      "path": "wbu"
     },
     {
       "key": "wenhua",

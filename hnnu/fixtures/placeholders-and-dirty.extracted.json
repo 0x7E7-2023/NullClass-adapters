@@ -1,0 +1,92 @@
+{
+  "semester": {
+    "schoolYearKey": "",
+    "nowDate": "invalid-date",
+    "termCode": "",
+    "termCodeInferred": false,
+    "failedWeeks": []
+  },
+  "items": [
+    {
+      "courseName": "高等数学",
+      "teacherName": "未知教师",
+      "address": "<待定>",
+      "WEEK": 1,
+      "SESSION": 1,
+      "continuedSession": 2,
+      "count": "1-8",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "大学英语",
+      "teacherName": "暂无",
+      "address": "未指定",
+      "WEEK": 2,
+      "SESSION": 3,
+      "continuedSession": 2,
+      "count": "1-8",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "中国近代史",
+      "teacherName": "无",
+      "address": "待定教室",
+      "WEEK": 3,
+      "SESSION": 5,
+      "continuedSession": 2,
+      "count": "1-8",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "体育",
+      "teacherName": "未知",
+      "address": "空",
+      "WEEK": 4,
+      "SESSION": 7,
+      "continuedSession": 2,
+      "count": "1-8周 3-204",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "未知课程",
+      "teacherName": "张老师",
+      "address": "一教101",
+      "WEEK": 1,
+      "SESSION": 1,
+      "continuedSession": 2,
+      "count": "1-8",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "非法星期课",
+      "teacherName": "张老师",
+      "address": "一教101",
+      "WEEK": 8,
+      "SESSION": 1,
+      "continuedSession": 2,
+      "count": "1-8",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "零节次课",
+      "teacherName": "张老师",
+      "address": "一教101",
+      "WEEK": 1,
+      "SESSION": 1,
+      "continuedSession": 0,
+      "count": "1-8",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "数字教室周课",
+      "teacherName": "张老师",
+      "address": "一教101",
+      "WEEK": 2,
+      "SESSION": 1,
+      "continuedSession": 2,
+      "count": "3-204",
+      "queryWeek": 1
+    }
+  ],
+  "now": "2026-10-12"
+}

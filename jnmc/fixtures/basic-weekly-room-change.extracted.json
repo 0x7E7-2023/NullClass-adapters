@@ -1,0 +1,195 @@
+{
+  "selectedTerm": {
+    "value": "202601",
+    "label": "2026-2027学年第一学期",
+    "source": "default"
+  },
+  "otherTermCount": 2,
+  "kbxx": [
+    {
+      "kcmc": "人体解剖学",
+      "teaxms": "王明",
+      "jxcdmc": "教学楼101",
+      "jxcdmcs": "",
+      "xq": "1",
+      "jcdm2": "01,02",
+      "zcs": "1-3"
+    },
+    {
+      "kcmc": "生物化学",
+      "teaxms": "李华",
+      "jxcdmc": "教学楼202",
+      "jxcdmcs": "",
+      "xq": "3",
+      "jcdm2": "03,04",
+      "zcs": "1-3"
+    },
+    {
+      "kcmc": "生物化学",
+      "teaxms": "张敏",
+      "jxcdmc": "教学楼203",
+      "jxcdmcs": "",
+      "xq": "3",
+      "jcdm2": "03,04",
+      "zcs": "1-3"
+    },
+    {
+      "kcmc": "内科学",
+      "teaxms": "赵磊",
+      "jxcdmc": "临床楼401",
+      "jxcdmcs": "",
+      "xq": "5",
+      "jcdm2": "01,02",
+      "zcs": "1-2"
+    },
+    {
+      "kcmc": "内科学",
+      "teaxms": "赵磊",
+      "jxcdmc": "临床楼401",
+      "jxcdmcs": "",
+      "xq": "5",
+      "jcdm2": "03,04",
+      "zcs": "1-2"
+    }
+  ],
+  "weeklyRows": [
+    {
+      "kcmc": "人体解剖学",
+      "teaxms": "王明",
+      "jxcdmc": "教学楼101",
+      "jxcdmcs": "",
+      "xq": "1",
+      "jcdm2": "01,02",
+      "week": 1
+    },
+    {
+      "kcmc": "人体解剖学",
+      "teaxms": "王明",
+      "jxcdmc": "实验楼202",
+      "jxcdmcs": "",
+      "xq": "1",
+      "jcdm2": "01,02",
+      "week": 2
+    },
+    {
+      "kcmc": "人体解剖学",
+      "teaxms": "王明",
+      "jxcdmc": "教学楼101",
+      "jxcdmcs": "",
+      "xq": "1",
+      "jcdm2": "01,02",
+      "week": 3
+    },
+    {
+      "kcmc": "生物化学",
+      "teaxms": "李华",
+      "jxcdmc": "教学楼202",
+      "jxcdmcs": "",
+      "xq": "3",
+      "jcdm2": "03,04",
+      "week": 1
+    },
+    {
+      "kcmc": "生物化学",
+      "teaxms": "李华",
+      "jxcdmc": "教学楼202",
+      "jxcdmcs": "",
+      "xq": "3",
+      "jcdm2": "03,04",
+      "week": 1
+    },
+    {
+      "kcmc": "生物化学",
+      "teaxms": "李华",
+      "jxcdmc": "教学楼202",
+      "jxcdmcs": "",
+      "xq": "3",
+      "jcdm2": "03,04",
+      "week": 2
+    },
+    {
+      "kcmc": "生物化学",
+      "teaxms": "李华",
+      "jxcdmc": "教学楼202",
+      "jxcdmcs": "",
+      "xq": "3",
+      "jcdm2": "03,04",
+      "week": 3
+    },
+    {
+      "kcmc": "生物化学",
+      "teaxms": "张敏",
+      "jxcdmc": "教学楼203",
+      "jxcdmcs": "",
+      "xq": "3",
+      "jcdm2": "03,04",
+      "week": 1
+    },
+    {
+      "kcmc": "生物化学",
+      "teaxms": "张敏",
+      "jxcdmc": "教学楼203",
+      "jxcdmcs": "",
+      "xq": "3",
+      "jcdm2": "03,04",
+      "week": 2
+    },
+    {
+      "kcmc": "生物化学",
+      "teaxms": "张敏",
+      "jxcdmc": "教学楼203",
+      "jxcdmcs": "",
+      "xq": "3",
+      "jcdm2": "03,04",
+      "week": 3
+    },
+    {
+      "kcmc": "内科学",
+      "teaxms": "赵磊",
+      "jxcdmc": "临床楼401",
+      "jxcdmcs": "",
+      "xq": "5",
+      "jcdm2": "01,02",
+      "week": 1
+    },
+    {
+      "kcmc": "内科学",
+      "teaxms": "赵磊",
+      "jxcdmc": "临床楼401",
+      "jxcdmcs": "",
+      "xq": "5",
+      "jcdm2": "03,04",
+      "week": 1
+    },
+    {
+      "kcmc": "内科学",
+      "teaxms": "赵磊",
+      "jxcdmc": "临床楼401",
+      "jxcdmcs": "",
+      "xq": "5",
+      "jcdm2": "01,02",
+      "week": 2
+    },
+    {
+      "kcmc": "内科学",
+      "teaxms": "赵磊",
+      "jxcdmc": "临床楼401",
+      "jxcdmcs": "",
+      "xq": "5",
+      "jcdm2": "03,04",
+      "week": 2
+    }
+  ],
+  "weekDates": [
+    {
+      "week": 2,
+      "dates": [
+        { "xqmc": "1", "rq": "2026-09-14" },
+        { "xqmc": "2", "rq": "2026-09-15" }
+      ]
+    }
+  ],
+  "successfulWeeks": [1, 2, 3],
+  "failedWeeks": [],
+  "now": "2026-09-01"
+}

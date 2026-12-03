@@ -1,0 +1,66 @@
+{
+  "now": "2027-03-10",
+  "term": {
+    "xn": "2026",
+    "xq": "2",
+    "name": "2026-2027 学年第二学期",
+    "source": "page"
+  },
+  "headers": ["节次", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"],
+  "rows": [
+    {
+      "periodText": "1-2",
+      "fallbackTexts": ["1-2"],
+      "cells": [
+        {
+          "day": 1,
+          "title": "",
+          "pFonts": [],
+          "rawText": "线性代数(惟义楼1101)陈老师"
+        },
+        {
+          "day": 2,
+          "title": "",
+          "pFonts": [],
+          "rawText": "机器学习(先骕楼201)陈老师"
+        }
+      ]
+    },
+    {
+      "periodText": "3-4",
+      "fallbackTexts": ["3-4"],
+      "cells": [
+        {
+          "day": 2,
+          "title": "",
+          "pFonts": [],
+          "rawText": "机器学习(先骕楼201)周老师"
+        }
+      ]
+    },
+    {
+      "periodText": "晚上",
+      "fallbackTexts": ["晚上"],
+      "cells": [
+        {
+          "day": 4,
+          "title": "",
+          "pFonts": [],
+          "rawText": "创新创业(学生活动中心)刘老师"
+        }
+      ]
+    },
+    {
+      "periodText": "晚自习",
+      "fallbackTexts": ["晚自习"],
+      "cells": [
+        {
+          "day": 5,
+          "title": "",
+          "pFonts": [],
+          "rawText": "英语听力(语音室302)赵老师"
+        }
+      ]
+    }
+  ]
+}

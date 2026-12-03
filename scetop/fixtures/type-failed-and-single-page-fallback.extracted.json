@@ -1,0 +1,37 @@
+{
+  "now": "2027-03-01",
+  "term": {
+    "xn": "2026",
+    "xq": "2",
+    "name": "2026-2027学年第二学期",
+    "source": "page"
+  },
+  "hasTable": true,
+  "personalCells": [],
+  "classCells": [
+    {
+      "columnDay": 2,
+      "lines": [
+        "摄影基础",
+        "1-12(1,2)",
+        "周老师",
+        "A2-301"
+      ]
+    },
+    {
+      "columnDay": 4,
+      "lines": [
+        "数据结构",
+        "1-16(3,4)",
+        "吴老师",
+        "A1-405"
+      ]
+    }
+  ],
+  "courseTypes": [],
+  "typeLoaded": false,
+  "failedPages": [
+    "学生个人课表"
+  ],
+  "untimedCount": 0
+}

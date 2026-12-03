@@ -1,0 +1,139 @@
+{
+  "selectedTerm": {
+    "value": "202601",
+    "label": "2026-2027学年第一学期",
+    "source": "default"
+  },
+  "otherTermCount": 0,
+  "kbxx": [
+    {
+      "kcmc": "医学伦理学",
+      "teaxms": "周敏",
+      "jxcdmc": "教学楼101",
+      "jxcdmcs": "",
+      "xq": "1",
+      "jcdm2": "01,02,05,06",
+      "zcs": "1-9,11-16(单周)"
+    },
+    {
+      "kcmc": "卫生法学",
+      "teaxms": "吴磊",
+      "jxcdmc": "教学楼102",
+      "jxcdmcs": "",
+      "xq": "2",
+      "jcdm2": "03,04",
+      "zcs": "2-16 双周"
+    },
+    {
+      "kcmc": "医学心理学",
+      "teaxms": "郑雪",
+      "jxcdmc": "教学楼103",
+      "jxcdmcs": "",
+      "xq": "3",
+      "jcdm2": "01,02",
+      "zcs": "单周 1-8"
+    },
+    {
+      "kcmc": "预防医学",
+      "teaxms": "马军",
+      "jxcdmc": "教学楼104",
+      "jxcdmcs": "",
+      "xq": "4",
+      "jcdm2": "06,07",
+      "zcs": "1-8周 双周"
+    },
+    {
+      "kcmc": "流行病学",
+      "teaxms": "杨帆",
+      "jxcdmc": "教学楼105",
+      "jxcdmcs": "",
+      "xq": "5",
+      "jcdm2": "08,09",
+      "zcs": "1-9,11-16 双周"
+    },
+    {
+      "kcmc": "卫生统计学",
+      "teaxms": "黄伟",
+      "jxcdmc": "教学楼106",
+      "jxcdmcs": "",
+      "xq": "1",
+      "jcdm2": "06,07",
+      "zcs": "单1-8周(双) 9-16周"
+    },
+    {
+      "kcmc": "医学文献检索",
+      "teaxms": "郭琳",
+      "jxcdmc": "图书馆201",
+      "jxcdmcs": "",
+      "xq": "2",
+      "jcdm2": "08,09",
+      "zcs": "(单)1-8周,9-16周"
+    },
+    {
+      "kcmc": "康复医学",
+      "teaxms": "徐勇",
+      "jxcdmc": "实训楼301",
+      "jxcdmcs": "",
+      "xq": "3",
+      "jcdm2": "11,12",
+      "zcs": "1-4周(共4周),6-8周(1-2)(含实验)"
+    },
+    {
+      "kcmc": "中医学基础",
+      "teaxms": "高洁",
+      "jxcdmc": "教学楼201",
+      "jxcdmcs": "",
+      "xq": "4",
+      "jcdm2": "01,02",
+      "zcs": "1-3,32"
+    },
+    {
+      "kcmc": "",
+      "teaxms": "王一",
+      "jxcdmc": "教学楼202",
+      "jxcdmcs": "",
+      "xq": "1",
+      "jcdm2": "01,02",
+      "zcs": "1-4"
+    },
+    {
+      "kcmc": "星期异常课",
+      "teaxms": "王二",
+      "jxcdmc": "教学楼203",
+      "jxcdmcs": "",
+      "xq": "9",
+      "jcdm2": "01,02",
+      "zcs": "1-4"
+    },
+    {
+      "kcmc": "节次异常课",
+      "teaxms": "王三",
+      "jxcdmc": "教学楼204",
+      "jxcdmcs": "",
+      "xq": "2",
+      "jcdm2": "0",
+      "zcs": "1-4"
+    },
+    {
+      "kcmc": "孤立单双课",
+      "teaxms": "王四",
+      "jxcdmc": "教学楼205",
+      "jxcdmcs": "",
+      "xq": "3",
+      "jcdm2": "01,02",
+      "zcs": "单周"
+    }
+  ],
+  "weeklyRows": [],
+  "weekDates": [
+    {
+      "week": 1,
+      "dates": [
+        { "xqmc": "1", "rq": "2025-03-03" }
+      ]
+    }
+  ],
+  "successfulWeeks": [1],
+  "failedWeeks": [],
+  "now": "2026-09-02"
+}

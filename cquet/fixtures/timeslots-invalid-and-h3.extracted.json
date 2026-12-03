@@ -1,0 +1,58 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027-1",
+    "source": "selected",
+    "count": 1
+  },
+  "zcMaxWeek": 20,
+  "filtered": false,
+  "cols": 8,
+  "remarks": "",
+  "headers": [
+    { "col": 0, "span": 1, "text": "节次" },
+    { "col": 1, "span": 1, "text": "星期一" },
+    { "col": 2, "span": 1, "text": "星期二" },
+    { "col": 3, "span": 1, "text": "星期三" },
+    { "col": 4, "span": 1, "text": "星期四" },
+    { "col": 5, "span": 1, "text": "星期五" },
+    { "col": 6, "span": 1, "text": "星期六" },
+    { "col": 7, "span": 1, "text": "星期日" }
+  ],
+  "rows": [
+    {
+      "sectionHeader": "第一大节 (1,2节) 08:20-10:00",
+      "cells": [
+        {
+          "col": 1,
+          "span": 1,
+          "pBlocks": [],
+          "lines": ["大学物理", "张老师", "1-16(周)[01-02节]", "教学楼101"]
+        }
+      ]
+    },
+    {
+      "sectionHeader": "第二大节 (3,4节) 10:20-12:00",
+      "cells": [
+        {
+          "col": 2,
+          "span": 1,
+          "pBlocks": [],
+          "lines": ["晚间实验", "李老师", "1-12(周)[13-14节]", "实验楼501"]
+        }
+      ]
+    },
+    {
+      "sectionHeader": "第三大节 (5,6节) 25:00-26:00",
+      "cells": [
+        {
+          "col": 3,
+          "span": 1,
+          "pBlocks": [],
+          "lines": ["深夜专题", "王老师", "1-8(周)[15节]", "实验楼502"]
+        }
+      ]
+    }
+  ]
+}

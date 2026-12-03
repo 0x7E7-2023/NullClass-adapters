@@ -1,0 +1,51 @@
+{
+  "mode": "api",
+  "term": {
+    "code": "2026-2027-1",
+    "text": "2026-2027学年第一学期",
+    "source": "selected"
+  },
+  "campusName": "观湖校区",
+  "campusFallback": false,
+  "now": "2026-09-01",
+  "rows": [
+    {
+      "kcmc": "夜间实训课",
+      "tmc": "黄老师",
+      "croommc": "实训楼101",
+      "xingqi": "5",
+      "djc": "13",
+      "zcstr": "1-10"
+    },
+    {
+      "kcmc": "夜间实训课",
+      "tmc": "黄老师",
+      "croommc": "实训楼101",
+      "xingqi": "5",
+      "djc": "14",
+      "zcstr": "1-10"
+    },
+    {
+      "kcmc": "夜间实训课",
+      "tmc": "黄老师",
+      "croommc": "实训楼101",
+      "xingqi": "5",
+      "djc": "15",
+      "zcstr": "1-10"
+    }
+  ],
+  "domCells": [],
+  "domTimeSlots": [
+    { "jc": "1", "kssj": "25:00", "jssj": "25:45" }
+  ],
+  "zclist": [
+    { "zc": 1, "minrq": "2026-08-31", "maxrq": "2026-09-06" },
+    { "zc": 18, "minrq": "2026-12-28", "maxrq": "2027-01-03" }
+  ],
+  "jcsjszList": [
+    { "jc": "1", "kssj": "08:00", "jssj": "08:45" },
+    { "jc": "2", "kssj": "08:55", "jssj": "09:40" },
+    { "jc": "3", "kssj": "10:00", "jssj": "10:45" },
+    { "jc": "4", "kssj": "10:40", "jssj": "11:25" }
+  ]
+}

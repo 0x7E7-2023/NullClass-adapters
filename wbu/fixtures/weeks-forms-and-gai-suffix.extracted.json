@@ -1,0 +1,37 @@
+{
+  "mode": "api",
+  "term": {
+    "code": "2026-2027-1",
+    "text": "2026-2027学年第一学期",
+    "source": "selected"
+  },
+  "campusName": "观湖校区",
+  "campusFallback": false,
+  "now": "2026-09-01",
+  "rows": [
+    { "kcmc": "周次兜底单改", "tmc": "甲", "croommc": "101", "xingqi": "1", "djc": "1", "zcstr": "", "zc": "1-19(单)改" },
+    { "kcmc": "周次兜底双改", "tmc": "甲", "croommc": "102", "xingqi": "1", "djc": "2", "zcstr": "", "zc": "2-18(双)改" },
+    { "kcmc": "全局末尾单周", "tmc": "乙", "croommc": "103", "xingqi": "2", "djc": "1", "zcstr": "1-9,11-16(单周)" },
+    { "kcmc": "全局裸双周", "tmc": "乙", "croommc": "104", "xingqi": "2", "djc": "2", "zcstr": "1-9,11-16 双周" },
+    { "kcmc": "裸前置单周", "tmc": "丙", "croommc": "105", "xingqi": "3", "djc": "1", "zcstr": "单周 1-8" },
+    { "kcmc": "裸后置双周", "tmc": "丙", "croommc": "106", "xingqi": "3", "djc": "2", "zcstr": "1-8周 双周" },
+    { "kcmc": "混合前置粘连", "tmc": "丁", "croommc": "107", "xingqi": "4", "djc": "1", "zcstr": "单1-8周(双) 9-16周" },
+    { "kcmc": "无逗号双括号", "tmc": "丁", "croommc": "108", "xingqi": "4", "djc": "2", "zcstr": "(单)1-8周(双)9-16周" },
+    { "kcmc": "首段单次段全", "tmc": "戊", "croommc": "109", "xingqi": "5", "djc": "1", "zcstr": "(单)1-8周,9-16周" },
+    { "kcmc": "前缀单第字", "tmc": "戊", "croommc": "110", "xingqi": "5", "djc": "2", "zcstr": "(单)第1-8周" },
+    { "kcmc": "混节次与备注", "tmc": "己", "croommc": "111", "xingqi": "6", "djc": "1", "zcstr": "第3-4节,(1)1-8周(3学分),共8周" },
+    { "kcmc": "共N周不吞后续", "tmc": "己", "croommc": "112", "xingqi": "6", "djc": "2", "zcstr": "1-8周 共8周,9-12周" },
+    { "kcmc": "部分超三十周", "tmc": "庚", "croommc": "113", "xingqi": "7", "djc": "1", "zcstr": "28-32周" },
+    { "kcmc": "全超三十周", "tmc": "庚", "croommc": "114", "xingqi": "7", "djc": "2", "zcstr": "31-33周" }
+  ],
+  "domCells": [],
+  "domTimeSlots": [],
+  "zclist": [
+    { "zc": 1, "minrq": "2026-08-31", "maxrq": "2026-09-06" },
+    { "zc": 20, "minrq": "2027-01-11", "maxrq": "2027-01-17" }
+  ],
+  "jcsjszList": [
+    { "jc": "1", "kssj": "08:00", "jssj": "08:45" },
+    { "jc": "2", "kssj": "08:55", "jssj": "09:40" }
+  ]
+}

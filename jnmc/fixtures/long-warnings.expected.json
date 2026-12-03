@@ -1,0 +1,91 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "导入的是教务系统当前的学期（2026-2027学年第一学期全校统排…），请在学期管理里核对",
+    "开学日期由教务第 1 周日历倒推，并由 2026-09-09 回退到当周周一 2026-09-07，请在学期管理里核对",
+    "教务系统没有给出学期总周数，已按 20 周导入（课表最晚排到第 4 周），请在学期管理里核对",
+    "按周课表没有返回课程，已改用整学期课表导入，实际换教室或调课情况请在教务系统核对",
+    "有 1 行课表信息不全（周次为空或全超 1~30 周 1 行、未识别周次如「未排定特殊实践教学周次安排说明超长测试…」），已跳过，如发现少课请对照教务系统核对",
+    "课程「医学影像学综合病例分析与实操训练专题研…」没有可导入的上课安排（共 1 行无效或超出第 30 周），已跳过，请对照教务系统核对",
+    "有 1 门课没给上课教师（例如 临床医学综合实践技能实训课程第一阶段强…）：已照常导入，教师暂时空着，可在「编辑课程」里补上",
+    "有 1 门课的教师为占位文字（例如 基础医学分子生物学前沿专题讨论实验强化…）：已留空，可在「编辑课程」里补上",
+    "有 1 门课没给上课地点（例如 基础医学分子生物学前沿专题讨论实验强化…）：已照常导入，地点暂时空着，可在「编辑课程」里补上",
+    "有 1 门课的上课地点为占位文字（例如 临床医学综合实践技能实训课程第一阶段强…）：已留空，可在「编辑课程」里补上",
+    "有 1 处周次里的括号备注（如 (全校临床技能实训中心集中实践教学安排…）不是周次，已忽略，请核对周次"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期全校统排实践教学超长名称",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:40" },
+        { "periodIndex": 2, "start": "08:50", "end": "09:30" },
+        { "periodIndex": 3, "start": "09:50", "end": "10:30" },
+        { "periodIndex": 4, "start": "10:40", "end": "11:20" },
+        { "periodIndex": 5, "start": "11:30", "end": "12:10" },
+        { "periodIndex": 6, "start": "14:00", "end": "14:40" },
+        { "periodIndex": 7, "start": "14:50", "end": "15:30" },
+        { "periodIndex": 8, "start": "15:50", "end": "16:30" },
+        { "periodIndex": 9, "start": "16:40", "end": "17:20" },
+        { "periodIndex": 10, "start": "17:30", "end": "18:10" },
+        { "periodIndex": 11, "start": "19:00", "end": "19:40" },
+        { "periodIndex": 12, "start": "19:50", "end": "20:30" },
+        { "periodIndex": 13, "start": "20:50", "end": "21:30" },
+        { "periodIndex": 14, "start": "21:40", "end": "22:20" }
+      ],
+      "courses": [
+        {
+          "name": "临床医学综合实践技能实训课程第一阶段强化训练课甲",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 4,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "基础医学分子生物学前沿专题讨论实验强化课程乙",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 4,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "预防医学现场调查",
+          "teacher": "周老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 6,
+              "endPeriod": 7,
+              "startWeek": 1,
+              "endWeek": 4,
+              "weekType": "ALL",
+              "location": "公卫楼101"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

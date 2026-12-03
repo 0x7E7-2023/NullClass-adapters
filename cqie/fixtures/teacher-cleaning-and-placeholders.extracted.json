@@ -1,0 +1,74 @@
+{
+  "semester": {
+    "id": "202601",
+    "name": "2026-2027学年第一学期",
+    "beginDate": "2026-08-31",
+    "termInferred": false,
+    "detailFailed": false
+  },
+  "maxWeek": 20,
+  "timeSlotsFailed": false,
+  "timeSlots": [
+    { "smallPeriod": 1, "startTime": "08:30", "endTime": "09:15" },
+    { "smallPeriod": 2, "startTime": "09:25", "endTime": "10:10" },
+    { "smallPeriod": 3, "startTime": "10:30", "endTime": "11:15" },
+    { "smallPeriod": 4, "startTime": "11:25", "endTime": "12:10" },
+    { "smallPeriod": 5, "startTime": "14:00", "endTime": "14:45" },
+    { "smallPeriod": 6, "startTime": "14:55", "endTime": "15:40" },
+    { "smallPeriod": 7, "startTime": "16:00", "endTime": "16:45" },
+    { "smallPeriod": 8, "startTime": "16:55", "endTime": "17:40" }
+  ],
+  "items": [
+    {
+      "courseName": "软件工程",
+      "instructorName": "罗桓-03068[主讲]; 李四[实验]-00999; 罗桓-03068",
+      "position": "暂无教室",
+      "roomName": "实训楼 302",
+      "weekDay": 1,
+      "periodFormat": "1-2",
+      "teachingWeekFormat": "1-16周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "软件工程",
+      "instructorName": "王五-01234[主讲]",
+      "position": "实训楼 303",
+      "roomName": "",
+      "weekDay": 1,
+      "periodFormat": "3-4",
+      "teachingWeekFormat": "1-16周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "职业规划",
+      "instructorName": "未知教师",
+      "position": "<待定>",
+      "roomName": "未指定",
+      "weekDay": 2,
+      "periodFormat": "5-6",
+      "teachingWeekFormat": "1-8周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "待定课程",
+      "instructorName": "张三",
+      "position": "教学楼 101",
+      "roomName": "",
+      "weekDay": 3,
+      "periodFormat": "1-2",
+      "teachingWeekFormat": "1-8周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "形势与政策",
+      "instructorName": "暂无; --",
+      "position": "综合楼 105",
+      "roomName": "待定",
+      "weekDay": 4,
+      "periodFormat": "7-8",
+      "teachingWeekFormat": "1-4周",
+      "teachingWeek": ""
+    }
+  ],
+  "now": "2026-09-01"
+}

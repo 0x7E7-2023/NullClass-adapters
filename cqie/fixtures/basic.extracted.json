@@ -1,0 +1,68 @@
+{
+  "semester": {
+    "id": "202601",
+    "name": "2026-2027学年第一学期",
+    "beginDate": "2026-08-31",
+    "termInferred": false,
+    "detailFailed": false
+  },
+  "maxWeek": 20,
+  "timeSlotsFailed": false,
+  "timeSlots": [
+    { "smallPeriod": 1, "startTime": "08:30", "endTime": "09:15" },
+    { "smallPeriod": 2, "startTime": "09:25", "endTime": "10:10" },
+    { "smallPeriod": 3, "startTime": "10:30", "endTime": "11:15" },
+    { "smallPeriod": 4, "startTime": "11:25", "endTime": "12:10" },
+    { "smallPeriod": 0, "startTime": "12:10", "endTime": "14:00" },
+    { "smallPeriod": "午休", "startTime": "", "endTime": "" },
+    { "smallPeriod": 5, "startTime": "14:00", "endTime": "14:45" },
+    { "smallPeriod": 6, "startTime": "14:55", "endTime": "15:40" },
+    { "smallPeriod": 7, "startTime": "16:00", "endTime": "16:45" },
+    { "smallPeriod": 8, "startTime": "16:55", "endTime": "17:40" },
+    { "smallPeriod": 9, "startTime": "19:00", "endTime": "19:45" },
+    { "smallPeriod": 10, "startTime": "19:55", "endTime": "20:40" }
+  ],
+  "items": [
+    {
+      "courseName": "高等数学A",
+      "instructorName": "张教授",
+      "position": "第一教学楼 101",
+      "roomName": "101",
+      "weekDay": 1,
+      "periodFormat": "1-2",
+      "teachingWeekFormat": "1-16周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "高等数学A",
+      "instructorName": "李副教授",
+      "position": "第一教学楼 102",
+      "roomName": "102",
+      "weekDay": 1,
+      "periodFormat": "4-3",
+      "teachingWeekFormat": "1-15周(单)",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "大学英语(一)",
+      "instructorName": "王老师",
+      "position": "外语楼 205",
+      "roomName": "",
+      "weekDay": 3,
+      "periodFormat": "5-6",
+      "teachingWeekFormat": "2-16周(双)",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "数据结构",
+      "instructorName": "赵老师",
+      "position": "实训楼 401",
+      "roomName": "",
+      "weekDay": 5,
+      "periodFormat": "9-10",
+      "teachingWeekFormat": "1,3,5,6-8周",
+      "teachingWeek": ""
+    }
+  ],
+  "now": "2026-09-01"
+}

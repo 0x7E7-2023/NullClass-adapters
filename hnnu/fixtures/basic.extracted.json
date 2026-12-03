@@ -1,0 +1,42 @@
+{
+  "semester": {
+    "schoolYearKey": "2026-2027",
+    "nowDate": "2026-09-10",
+    "termCode": "autumn",
+    "termCodeInferred": false,
+    "failedWeeks": []
+  },
+  "items": [
+    {
+      "courseName": "高等数学",
+      "teacherName": "张老师",
+      "address": "博学楼101",
+      "WEEK": 1,
+      "SESSION": 1,
+      "continuedSession": 2,
+      "count": "1-16",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "大学英语",
+      "teacherName": "李老师",
+      "address": "致远楼203",
+      "WEEK": 3,
+      "SESSION": 3,
+      "continuedSession": 2,
+      "count": "1,3,5,7",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "形式与政策",
+      "teacherName": "王老师",
+      "address": "明理楼305",
+      "WEEK": 4,
+      "SESSION": 9,
+      "continuedSession": null,
+      "count": "2,4,6,8,9,10",
+      "queryWeek": 2
+    }
+  ],
+  "now": "2026-09-10"
+}

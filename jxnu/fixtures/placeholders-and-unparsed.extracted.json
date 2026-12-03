@@ -1,0 +1,41 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "xn": "2026",
+    "xq": "1",
+    "name": "2026-2027 学年第一学期",
+    "source": "selected"
+  },
+  "headers": ["节次", "星期一", "星期二", "星期三", "星期四", "星期五", "星期六", "星期日"],
+  "rows": [
+    {
+      "periodText": "1-2",
+      "fallbackTexts": ["1-2"],
+      "cells": [
+        {
+          "day": 1,
+          "title": "编译原理",
+          "pFonts": ["1-16周", "<待定>", "未知教师"],
+          "rawText": "编译原理 1-16周 <待定> 未知教师"
+        },
+        {
+          "day": 2,
+          "title": "操作系统",
+          "pFonts": ["先骕楼102", "待定教室", "刘老师"],
+          "rawText": "操作系统 先骕楼102 待定教室 刘老师"
+        },
+        { "day": 3, "title": "", "pFonts": [], "rawText": "数据库系统(未安排)暂无教师" },
+        { "day": 4, "title": "", "pFonts": [], "rawText": "软件工程(空)待定老师" },
+        { "day": 5, "title": "", "pFonts": [], "rawText": "12345" },
+        { "day": 6, "title": "", "pFonts": [], "rawText": "体育" }
+      ]
+    },
+    {
+      "periodText": "午休",
+      "fallbackTexts": ["午休"],
+      "cells": [
+        { "day": 1, "title": "", "pFonts": [], "rawText": "无节次课程(A101)张老师" }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,42 @@
+{
+  "semester": {
+    "schoolYearKey": "2026-2027",
+    "nowDate": "2026-09-10",
+    "termCode": "autumn",
+    "termCodeInferred": false,
+    "failedWeeks": []
+  },
+  "items": [
+    {
+      "courseName": "超长课程名称用于测试提醒长度截短功能甲乙丙丁",
+      "teacherName": "",
+      "address": "",
+      "WEEK": 1,
+      "SESSION": 1,
+      "continuedSession": 2,
+      "count": "1-10",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "超长跨周超限课程名称测试二十字截短甲乙丙丁戊",
+      "teacherName": "李老师",
+      "address": "博学楼102",
+      "WEEK": 2,
+      "SESSION": 3,
+      "continuedSession": 2,
+      "count": "29-31",
+      "queryWeek": 20
+    },
+    {
+      "courseName": "超长失效课程名称测试跳过提醒截短限制甲乙丙丁",
+      "teacherName": "王老师",
+      "address": "博学楼103",
+      "WEEK": 3,
+      "SESSION": 1,
+      "continuedSession": 2,
+      "count": "超长周次原文描述测试二十字截短限制一二三四五六",
+      "queryWeek": 1
+    }
+  ],
+  "now": "2026-09-10"
+}

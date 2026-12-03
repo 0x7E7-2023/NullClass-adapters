@@ -1,0 +1,112 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "只导入了教务系统当前的学期（2026-2027学年第一学期）；要导入别的学期，请在教务系统里切到那个学期再点「提取课表」",
+    "教务系统没有给出开学日期，第 1 周按「第一学期 = 9 月 1 日所在周的周一」推算为 2026-08-31，请在学期管理里核对成学校实际开学日",
+    "教务系统没有给出学期总周数，已按 20 周导入（课表里最晚排到第 16 周），如与实际不符可在学期管理里改",
+    "学校各节的上下课时间未从页面读取，已按学校 A 教学区常规 10 节节次时间导入，请在学期管理里核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:30", "end": "09:15" },
+        { "periodIndex": 2, "start": "09:20", "end": "10:05" },
+        { "periodIndex": 3, "start": "10:20", "end": "11:05" },
+        { "periodIndex": 4, "start": "11:10", "end": "11:55" },
+        { "periodIndex": 5, "start": "14:00", "end": "14:45" },
+        { "periodIndex": 6, "start": "14:50", "end": "15:35" },
+        { "periodIndex": 7, "start": "15:50", "end": "16:35" },
+        { "periodIndex": 8, "start": "16:40", "end": "17:25" },
+        { "periodIndex": 9, "start": "18:30", "end": "19:15" },
+        { "periodIndex": 10, "start": "19:20", "end": "20:05" }
+      ],
+      "courses": [
+        {
+          "name": "高等数学",
+          "teacher": "张老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "A1-201"
+            }
+          ]
+        },
+        {
+          "name": "大学英语",
+          "teacher": "李老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 14,
+              "weekType": "ALL",
+              "location": "A1-302"
+            }
+          ]
+        },
+        {
+          "name": "大学英语",
+          "teacher": "王老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 14,
+              "weekType": "ALL",
+              "location": "A1-302"
+            }
+          ]
+        },
+        {
+          "name": "体育与健康",
+          "teacher": "赵教练",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "A区操场"
+            }
+          ]
+        },
+        {
+          "name": "影视鉴赏",
+          "teacher": "刘老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 5,
+              "startPeriod": 9,
+              "endPeriod": 10,
+              "startWeek": 3,
+              "endWeek": 15,
+              "weekType": "ODD",
+              "location": "A3-201"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

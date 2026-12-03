@@ -1,0 +1,57 @@
+{
+  "specVersion": 1,
+  "key": "scetop",
+  "name": "四川托普信息技术职业学院",
+  "initial": "S",
+  "version": "1.0.0",
+  "author": "上游 psenY（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "http://zf.scetop.com/default2.aspx",
+  "scheduleUrlHint": "http://zf.scetop.com/default2.aspx",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：basic-three-page-merge · 三页合并（必修以班级课表为准、选修以个人课表为准、班级课表缺失必修由个人课表补齐）、A 区 10 节表与不同教师不合并",
+      "extracted": "fixtures/basic-three-page-merge.extracted.json",
+      "expected": "fixtures/basic-three-page-merge.expected.json"
+    },
+    {
+      "name": "合成用例：type-failed-and-single-page-fallback · 选课性质读取失败降级（全部按班级课表优先）、单课表页读取失败降级、第 2 学期 2 月 20 日锚点推算及页面切换来源提醒",
+      "extracted": "fixtures/type-failed-and-single-page-fallback.extracted.json",
+      "expected": "fixtures/type-failed-and-single-page-fallback.expected.json"
+    },
+    {
+      "name": "合成用例：area-outside-a-and-friday-pm · 非 A 教学区第 3~4 节顺延 20 分钟差时提醒、A1/A-区识别、周五第 5~8 节提前 30 分钟差时提醒、跨晚间第 8~9 节不触发周五下午提醒",
+      "extracted": "fixtures/area-outside-a-and-friday-pm.extracted.json",
+      "expected": "fixtures/area-outside-a-and-friday-pm.expected.json"
+    },
+    {
+      "name": "合成用例：weeks-forms-and-noncontiguous · 全角符号、单双周前后缀与末尾全局单双、共 N 周剥离、混入节次、序号与备注括号、逆序、第 1,2,4 节拆段及 22 周抬高",
+      "extracted": "fixtures/weeks-forms-and-noncontiguous.extracted.json",
+      "expected": "fixtures/weeks-forms-and-noncontiguous.expected.json"
+    },
+    {
+      "name": "合成用例：untimed-and-unrecognized · 实践实训未排课计数提醒、无法识别内容计数提醒、占位词转 null、数字教室 3-204 保留、缺课程名/坏星期/坏节次/全超周跳过与 now 周一推算",
+      "extracted": "fixtures/untimed-and-unrecognized.extracted.json",
+      "expected": "fixtures/untimed-and-unrecognized.expected.json"
+    },
+    {
+      "name": "合成用例：period-h3-and-over-2359 · 超出 10 节表按 H3 补齐（11~12 节沿用默认节次时间、13~14 节顺推）、第 15 节越过 23:59 截停提醒、超 30 周丢弃及总周数 30 周封顶",
+      "extracted": "fixtures/period-h3-and-over-2359.extracted.json",
+      "expected": "fixtures/period-h3-and-over-2359.expected.json"
+    },
+    {
+      "name": "合成用例：long-warnings · 超长学期名（截 40 字、提醒内截 20 字）、长课名、长备注与长未识别内容经 shortName 截到 20 字且每条提醒不超过 200 字",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：overflow · 触发 22 条提醒，前 19 条正常展示、第 20 条替换为「另有 3 条核对提示超出上限未显示，请以教务系统为准核对」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

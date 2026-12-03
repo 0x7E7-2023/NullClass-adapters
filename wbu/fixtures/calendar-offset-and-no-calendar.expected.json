@@ -1,0 +1,31 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "只导入了当前选中的学期（2026-2027学年第一学期）；如需其他学期，请在教务页面切换后再提取",
+    "教务校历里有 1 条日期格式无效，已忽略",
+    "教务校历缺少第 1 周日期，已按第 3 周的日期倒推为 2026-08-31，请在学期管理里核对成学校实际开学日",
+    "教务校历的总周数（32 周）超过 30 周，已按 30 周导入，请在学期管理里核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 30,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:45" }
+      ],
+      "courses": [
+        {
+          "name": "程序设计基础",
+          "teacher": "刘老师",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 1, "startWeek": 1, "endWeek": 16, "weekType": "ALL", "location": "机房201" }
+          ]
+        }
+      ]
+    }
+  ]
+}

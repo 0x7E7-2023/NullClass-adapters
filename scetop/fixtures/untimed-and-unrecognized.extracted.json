@@ -1,0 +1,71 @@
+{
+  "now": "2026-10-14",
+  "term": null,
+  "hasTable": true,
+  "personalCells": [],
+  "classCells": [
+    {
+      "columnDay": 1,
+      "lines": [
+        "计算机网络",
+        "1-16(1,2)",
+        "未知教师",
+        "3-204"
+      ]
+    },
+    {
+      "columnDay": 2,
+      "lines": [
+        "操作系统",
+        "1-16(3,4)",
+        "陈老师",
+        "<待定>"
+      ]
+    },
+    {
+      "columnDay": 3,
+      "lines": [
+        "调课通知：本周暂停一次"
+      ]
+    },
+    {
+      "columnDay": 4,
+      "lines": [
+        "1-16(1,2)",
+        "李老师",
+        "A1-101"
+      ]
+    },
+    {
+      "columnDay": 8,
+      "lines": [
+        "软件工程",
+        "1-16(5,6)",
+        "王老师",
+        "A1-202"
+      ]
+    },
+    {
+      "columnDay": 5,
+      "lines": [
+        "编译原理",
+        "1-16(25,26)",
+        "赵老师",
+        "A1-303"
+      ]
+    },
+    {
+      "columnDay": 6,
+      "lines": [
+        "毕业设计",
+        "31-35(1,2)",
+        "孙老师",
+        "A1-404"
+      ]
+    }
+  ],
+  "courseTypes": [],
+  "typeLoaded": true,
+  "failedPages": [],
+  "untimedCount": 3
+}

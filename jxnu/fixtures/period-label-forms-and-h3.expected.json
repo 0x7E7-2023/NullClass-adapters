@@ -1,0 +1,127 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "学校课表页面未提供教学周历，开学日期已按学期推算为 2026-09-07，请在「学期管理」里核对",
+    "教务页面未提供各课程的上课周次范围，已统一按第 1~20 周导入，请在「编辑课程」中核对",
+    "课表用到了第 13 至 15 节，内置节次时间只有 12 节，已按上一节下课后课间 5 分钟、每节 45 分钟顺推补上，请在「学期管理」里核对",
+    "课表用到了第 16 节及以后，顺推的时间会越过当天 23:59，这些节次没有补上时间（课程已导入），请在「学期管理」里补上",
+    "有 1 行的节次标注不连续（如「1,3」），已拆成多段导入，请核对节次"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027 学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:00", "end": "08:40" },
+        { "periodIndex": 2, "start": "08:50", "end": "09:30" },
+        { "periodIndex": 3, "start": "09:40", "end": "10:20" },
+        { "periodIndex": 4, "start": "10:30", "end": "11:10" },
+        { "periodIndex": 5, "start": "11:20", "end": "12:00" },
+        { "periodIndex": 6, "start": "14:00", "end": "14:40" },
+        { "periodIndex": 7, "start": "14:50", "end": "15:30" },
+        { "periodIndex": 8, "start": "15:40", "end": "16:20" },
+        { "periodIndex": 9, "start": "16:30", "end": "17:10" },
+        { "periodIndex": 10, "start": "19:00", "end": "19:40" },
+        { "periodIndex": 11, "start": "19:50", "end": "20:30" },
+        { "periodIndex": 12, "start": "20:40", "end": "21:20" },
+        { "periodIndex": 13, "start": "21:25", "end": "22:10" },
+        { "periodIndex": 14, "start": "22:15", "end": "23:00" },
+        { "periodIndex": 15, "start": "23:05", "end": "23:50" }
+      ],
+      "courses": [
+        {
+          "name": "课程甲",
+          "teacher": "教师甲",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 1, "endPeriod": 1, "startWeek": 1, "endWeek": 20, "weekType": "ALL", "location": "A101" }
+          ]
+        },
+        {
+          "name": "课程乙",
+          "teacher": "教师乙",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 2, "endPeriod": 2, "startWeek": 1, "endWeek": 20, "weekType": "ALL", "location": "A102" }
+          ]
+        },
+        {
+          "name": "课程丙",
+          "teacher": "教师丙",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 3, "endPeriod": 4, "startWeek": 1, "endWeek": 20, "weekType": "ALL", "location": "A103" }
+          ]
+        },
+        {
+          "name": "课程庚",
+          "teacher": "教师庚",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 7, "startPeriod": 5, "endPeriod": 5, "startWeek": 1, "endWeek": 20, "weekType": "ALL", "location": "A107" }
+          ]
+        },
+        {
+          "name": "课程丁",
+          "teacher": "教师丁",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 4, "startPeriod": 6, "endPeriod": 7, "startWeek": 1, "endWeek": 20, "weekType": "ALL", "location": "A104" }
+          ]
+        },
+        {
+          "name": "课程戊",
+          "teacher": "教师戊",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 5, "startPeriod": 8, "endPeriod": 9, "startWeek": 1, "endWeek": 20, "weekType": "ALL", "location": "A105" }
+          ]
+        },
+        {
+          "name": "课程己",
+          "teacher": "教师己",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 6, "startPeriod": 10, "endPeriod": 11, "startWeek": 1, "endWeek": 20, "weekType": "ALL", "location": "A106" }
+          ]
+        },
+        {
+          "name": "实验课",
+          "teacher": "教师辛",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 1, "endPeriod": 1, "startWeek": 1, "endWeek": 20, "weekType": "ALL", "location": "实验101" },
+            { "dayOfWeek": 2, "startPeriod": 3, "endPeriod": 3, "startWeek": 1, "endWeek": 20, "weekType": "ALL", "location": "实验101" }
+          ]
+        },
+        {
+          "name": "研讨课一",
+          "teacher": "教师壬",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 1, "startPeriod": 13, "endPeriod": 13, "startWeek": 1, "endWeek": 20, "weekType": "ALL", "location": "B201" }
+          ]
+        },
+        {
+          "name": "研讨课二",
+          "teacher": "教师癸",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 2, "startPeriod": 14, "endPeriod": 15, "startWeek": 1, "endWeek": 20, "weekType": "ALL", "location": "B202" }
+          ]
+        },
+        {
+          "name": "研讨课三",
+          "teacher": "教师子",
+          "note": null,
+          "blocks": [
+            { "dayOfWeek": 3, "startPeriod": 16, "endPeriod": 16, "startWeek": 1, "endWeek": 20, "weekType": "ALL", "location": "B203" }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,60 @@
+{
+  "semester": {
+    "id": "202601",
+    "name": "2026年秋季重庆工程学院本科生实验与创新实践超长测试专用学期名称",
+    "beginDate": "2026年九月一日开学时间格式非常长需要截断显示测试",
+    "termInferred": true,
+    "detailFailed": false
+  },
+  "maxWeek": 20,
+  "timeSlotsFailed": false,
+  "timeSlots": [
+    { "smallPeriod": 1, "startTime": "08:30", "endTime": "09:15" },
+    { "smallPeriod": 2, "startTime": "09:25", "endTime": "10:10" },
+    { "smallPeriod": 3, "startTime": "10:30", "endTime": "11:15" },
+    { "smallPeriod": 4, "startTime": "11:25", "endTime": "12:10" }
+  ],
+  "items": [
+    {
+      "courseName": "面向企业级分布式微服务架构设计与工程实践综合实训课程",
+      "instructorName": "",
+      "position": "",
+      "roomName": "",
+      "weekDay": 1,
+      "periodFormat": "1-2",
+      "teachingWeekFormat": "1-12周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "人工智能与大数据前沿技术专题研讨及课程设计实践项目",
+      "instructorName": "张老师",
+      "position": "实训楼 301",
+      "roomName": "",
+      "weekDay": 2,
+      "periodFormat": "<待定>",
+      "teachingWeekFormat": "1-8周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "数字信号处理实验",
+      "instructorName": "李老师",
+      "position": "实验楼 201",
+      "roomName": "",
+      "weekDay": 3,
+      "periodFormat": "3-4",
+      "teachingWeekFormat": "无法解析的超长畸形周次说明文字内容需要在这里被截断成二十字",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "毕业设计综合实践与工程伦理专题高级研讨课程",
+      "instructorName": "王老师",
+      "position": "综合楼 401",
+      "roomName": "",
+      "weekDay": 4,
+      "periodFormat": "1-2",
+      "teachingWeekFormat": "31-35周",
+      "teachingWeek": ""
+    }
+  ],
+  "now": "2026-09-01"
+}

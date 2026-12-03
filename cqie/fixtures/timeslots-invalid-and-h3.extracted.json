@@ -1,0 +1,33 @@
+{
+  "semester": {
+    "id": "202601",
+    "name": "2026-2027学年第一学期",
+    "beginDate": "2026-08-31",
+    "termInferred": false,
+    "detailFailed": false
+  },
+  "maxWeek": 20,
+  "timeSlotsFailed": false,
+  "timeSlots": [
+    { "smallPeriod": 1, "startTime": "08:30", "endTime": "09:15" },
+    { "smallPeriod": 2, "startTime": "09:25", "endTime": "10:10" },
+    { "smallPeriod": 3, "startTime": "10:30", "endTime": "11:15" },
+    { "smallPeriod": 4, "startTime": "11:25", "endTime": "12:10" },
+    { "smallPeriod": 0, "startTime": "12:10", "endTime": "14:00" },
+    { "smallPeriod": 5, "startTime": "14:30", "endTime": "15:15" },
+    { "smallPeriod": 6, "startTime": "15:00", "endTime": "15:45" }
+  ],
+  "items": [
+    {
+      "courseName": "晚间综合实验",
+      "instructorName": "张老师",
+      "position": "实验楼 501",
+      "roomName": "",
+      "weekDay": 2,
+      "periodFormat": "13-15",
+      "teachingWeekFormat": "1-10周",
+      "teachingWeek": ""
+    }
+  ],
+  "now": "2026-09-01"
+}

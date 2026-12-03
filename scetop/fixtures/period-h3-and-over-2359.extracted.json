@@ -1,0 +1,35 @@
+{
+  "now": "2026-09-07",
+  "term": {
+    "xn": "2026",
+    "xq": "1",
+    "name": "2026-2027学年第一学期",
+    "source": "selected"
+  },
+  "hasTable": true,
+  "personalCells": [],
+  "classCells": [
+    {
+      "columnDay": 1,
+      "lines": [
+        "晚间拓展",
+        "1-16(11,12,13,14,15)",
+        "李老师",
+        "A1-101"
+      ]
+    },
+    {
+      "columnDay": 2,
+      "lines": [
+        "项目冲刺",
+        "28-32(9,10)",
+        "王老师",
+        "A1-102"
+      ]
+    }
+  ],
+  "courseTypes": [],
+  "typeLoaded": true,
+  "failedPages": [],
+  "untimedCount": 0
+}

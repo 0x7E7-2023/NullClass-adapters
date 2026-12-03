@@ -1,0 +1,100 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 20,
+      "periodTimes": [
+        { "periodIndex": 1, "start": "08:30", "end": "09:15" },
+        { "periodIndex": 2, "start": "09:25", "end": "10:10" },
+        { "periodIndex": 3, "start": "10:30", "end": "11:15" },
+        { "periodIndex": 4, "start": "11:25", "end": "12:10" },
+        { "periodIndex": 5, "start": "14:00", "end": "14:45" },
+        { "periodIndex": 6, "start": "14:55", "end": "15:40" },
+        { "periodIndex": 7, "start": "16:00", "end": "16:45" },
+        { "periodIndex": 8, "start": "16:55", "end": "17:40" },
+        { "periodIndex": 9, "start": "19:00", "end": "19:45" },
+        { "periodIndex": 10, "start": "19:55", "end": "20:40" }
+      ],
+      "courses": [
+        {
+          "name": "高等数学A",
+          "teacher": "张教授",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "第一教学楼 101"
+            }
+          ]
+        },
+        {
+          "name": "高等数学A",
+          "teacher": "李副教授",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 15,
+              "weekType": "ODD",
+              "location": "第一教学楼 102"
+            }
+          ]
+        },
+        {
+          "name": "大学英语(一)",
+          "teacher": "王老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 5,
+              "endPeriod": 6,
+              "startWeek": 2,
+              "endWeek": 16,
+              "weekType": "EVEN",
+              "location": "外语楼 205"
+            }
+          ]
+        },
+        {
+          "name": "数据结构",
+          "teacher": "赵老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 5,
+              "startPeriod": 9,
+              "endPeriod": 10,
+              "startWeek": 1,
+              "endWeek": 5,
+              "weekType": "ODD",
+              "location": "实训楼 401"
+            },
+            {
+              "dayOfWeek": 5,
+              "startPeriod": 9,
+              "endPeriod": 10,
+              "startWeek": 6,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "实训楼 401"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

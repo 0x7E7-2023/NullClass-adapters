@@ -1,0 +1,38 @@
+{
+  "mode": "api",
+  "term": {
+    "code": "2026-2027-1",
+    "text": "2026-2027学年第一学期",
+    "source": "selected"
+  },
+  "campusName": "观湖校区",
+  "campusFallback": false,
+  "now": "2026-09-01",
+  "rows": [
+    {
+      "kcmc": "管理学原理",
+      "tmc": "郑老师",
+      "croommc": "商学楼401",
+      "xingqi": "3",
+      "djc": "9",
+      "zcstr": "1-16"
+    },
+    {
+      "kcmc": "管理学原理",
+      "tmc": "郑老师",
+      "croommc": "商学楼401",
+      "xingqi": "3",
+      "djc": "10",
+      "zcstr": "1-16"
+    }
+  ],
+  "domCells": [],
+  "domTimeSlots": [],
+  "zclist": [
+    { "zc": 1, "minrq": "2026-08-31", "maxrq": "2026-09-06" },
+    { "zc": 18, "minrq": "2026-12-28", "maxrq": "2027-01-03" }
+  ],
+  "jcsjszList": [
+    { "jc": "1", "kssj": "25:00", "jssj": "25:45" }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "semester": {
+    "schoolYearKey": "2026-2027",
+    "nowDate": "2026-09-10",
+    "termCode": "autumn",
+    "termCodeInferred": false,
+    "failedWeeks": []
+  },
+  "items": [
+    {
+      "courseName": "大学物理",
+      "teacherName": "刘老师",
+      "address": "致远楼101",
+      "WEEK": 1,
+      "SESSION": 1,
+      "continuedSession": 2,
+      "count": "1-4",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "大学物理",
+      "teacherName": "刘老师",
+      "address": "致远楼101",
+      "WEEK": 1,
+      "SESSION": 3,
+      "continuedSession": 2,
+      "count": "1-4",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "大学物理",
+      "teacherName": "刘老师",
+      "address": "实验楼202",
+      "WEEK": 2,
+      "SESSION": 1,
+      "continuedSession": 2,
+      "count": "5-8",
+      "queryWeek": 5
+    },
+    {
+      "courseName": "大学物理",
+      "teacherName": "赵老师",
+      "address": "致远楼101",
+      "WEEK": 1,
+      "SESSION": 1,
+      "continuedSession": 2,
+      "count": "1-4",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "程序设计实验",
+      "teacherName": "陈老师",
+      "address": "机房301",
+      "WEEK": 3,
+      "SESSION": 5,
+      "continuedSession": 2,
+      "count": "1-2",
+      "queryWeek": 1
+    },
+    {
+      "courseName": "程序设计实验",
+      "teacherName": "陈老师",
+      "address": "机房301",
+      "WEEK": 3,
+      "SESSION": 5,
+      "continuedSession": 3,
+      "count": "3-4",
+      "queryWeek": 3
+    }
+  ],
+  "now": "2026-09-10"
+}

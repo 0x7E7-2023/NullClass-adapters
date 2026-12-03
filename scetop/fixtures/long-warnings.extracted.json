@@ -1,0 +1,33 @@
+{
+  "now": "2026-09-07",
+  "term": {
+    "xn": "2026",
+    "xq": "1",
+    "name": "四川托普信息技术职业学院二零二六至二零二七学年第一学期全日制专科专业课程安排总表长标题",
+    "source": "selected"
+  },
+  "hasTable": true,
+  "personalCells": [
+    {
+      "columnDay": 1,
+      "lines": [
+        "新能源汽车高压电控系统结构原理与故障诊断综合实训课",
+        "周一第3,4节{第1-16周(实验分组编号第一组至第十组教学实验安排备注)}",
+        "未知教师",
+        "暂无教室"
+      ]
+    }
+  ],
+  "classCells": [
+    {
+      "columnDay": 2,
+      "lines": [
+        "关于本学期全校公共机房临时停电维护与调课安排通知请同学们相互转告"
+      ]
+    }
+  ],
+  "courseTypes": [],
+  "typeLoaded": true,
+  "failedPages": [],
+  "untimedCount": 0
+}

@@ -1,0 +1,73 @@
+{
+  "now": "2026-09-16",
+  "term": {
+    "code": null,
+    "name": null
+  },
+  "zcMaxWeek": null,
+  "filtered": true,
+  "cols": 9,
+  "remarks": "期末考试周不排课",
+  "headers": [
+    { "col": 0, "span": 1, "text": "节次" },
+    { "col": 1, "span": 1, "text": "星期二" },
+    { "col": 2, "span": 1, "text": "星期三" },
+    { "col": 3, "span": 1, "text": "星期四" },
+    { "col": 4, "span": 1, "text": "星期一" },
+    { "col": 5, "span": 1, "text": "星期一" },
+    { "col": 6, "span": 1, "text": "星期一" },
+    { "col": 7, "span": 1, "text": "星期五" },
+    { "col": 8, "span": 1, "text": "星期一" }
+  ],
+  "rows": [
+    {
+      "sectionHeader": "(1,2节) 08:00-09:40",
+      "cells": [
+        {
+          "col": 4,
+          "span": 2,
+          "pBlocks": [],
+          "lines": ["缺师课", "1-35(1)(实验)(周)[01-02节]", "明德楼101"]
+        },
+        {
+          "col": 1,
+          "span": 1,
+          "pBlocks": [],
+          "lines": ["晚课甲", "张老师", "1-16(周)[09节]", "明德楼102"]
+        },
+        {
+          "col": 2,
+          "span": 1,
+          "pBlocks": [],
+          "lines": ["晚课乙", "李老师", "1-16(周)[15节]", "明德楼103"]
+        },
+        {
+          "col": 3,
+          "span": 1,
+          "pBlocks": [],
+          "lines": ["无周次课", "王老师"]
+        },
+        {
+          "col": 7,
+          "span": 1,
+          "pBlocks": [],
+          "lines": ["孤立标记课", "孙老师", "单(周)[03-04节]"]
+        },
+        {
+          "col": 6,
+          "span": 1,
+          "pBlocks": [],
+          "lines": ["游离课", "赵老师", "1-16(周)[03-04节]", "明德楼104"]
+        },
+        {
+          "span": 1,
+          "pBlocks": [],
+          "lines": []
+        }
+      ]
+    },
+    { "sectionHeader": "(3,4节) 10:00-11:40", "cells": [] },
+    { "sectionHeader": "(5,6节) 14:00-15:40", "cells": [] },
+    { "sectionHeader": "(7,8节) 16:00-17:40", "cells": [] }
+  ]
+}

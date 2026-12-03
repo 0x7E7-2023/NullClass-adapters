@@ -1,0 +1,22 @@
+{
+  "semester": {
+    "schoolYearKey": "2026-2027",
+    "nowDate": "2027-03-10",
+    "termCode": "spring",
+    "termCodeInferred": true,
+    "failedWeeks": [2, 5, 9]
+  },
+  "items": [
+    {
+      "courseName": "马克思主义基本原理",
+      "teacherName": "马老师",
+      "address": "博学楼201",
+      "WEEK": 2,
+      "SESSION": 3,
+      "continuedSession": 2,
+      "count": "1-16",
+      "queryWeek": 1
+    }
+  ],
+  "now": "2027-03-10"
+}

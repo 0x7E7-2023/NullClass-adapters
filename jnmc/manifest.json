@@ -1,0 +1,57 @@
+{
+  "specVersion": 1,
+  "key": "jnmc",
+  "name": "济宁医学院",
+  "initial": "J",
+  "version": "1.0.0",
+  "author": "上游 yukoimi（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "http://210.44.16.13/",
+  "scheduleUrlHint": "http://210.44.16.13/xsgrkbcx!getXsgrbkList.action",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：按周课表优先与换教室拆分 · 学期取默认项（2026-2027学年第一学期，另有 2 个学期），第 2 周周一倒推第 1 周开学日 2026-09-07，内置 14 节（08:00-22:20），总周数默认 20；同课按周换教室拆段、不同教师不合并、相邻节次合并并去重重复行",
+      "extracted": "fixtures/basic-weekly-room-change.extracted.json",
+      "expected": "fixtures/basic-weekly-room-change.expected.json"
+    },
+    {
+      "name": "合成用例：部分周失败用整学期补齐 · 学期无默认项取首项（source: first）并提醒，第 1 周周三日期 2027-02-24 回退对齐周一 2027-02-22；第 3、5 周按周失败由 kbxx 补齐并保留第 4 周换教室差异",
+      "extracted": "fixtures/weekly-partial-fallback-kbxx.extracted.json",
+      "expected": "fixtures/weekly-partial-fallback-kbxx.expected.json"
+    },
+    {
+      "name": "合成用例：周课表全失败整学期兜底 · 学期取页面切换项（2026-2027-1 格式化为 2026-2027学年第一学期），共 9 周全部失败后由 kbxx 完整兜底；无周历时按 9 月 1 日推算周一 2026-08-31，第 22 周课程将总周数抬高至 22",
+      "extracted": "fixtures/weekly-all-failed-fallback.extracted.json",
+      "expected": "fixtures/weekly-all-failed-fallback.expected.json"
+    },
+    {
+      "name": "合成用例：多写法周次与不连续节次拆分 · 覆盖整串末尾(单周)、裸前置与裸后置单双周（兼容可选周字）、单双粘合、共N周只剥备注、教学班序号、备注括号与超 30 周丢弃；jcdm2「01,02,05,06」拆为 1-2 与 5-6 两段；跨学期日历 2025-03-03 被拒回退 2026-08-31，周课表空返回改用整学期并跳过 4 行异常数据（3 门全异常课单独提醒）",
+      "extracted": "fixtures/weeks-and-noncontiguous-jcdm2.extracted.json",
+      "expected": "fixtures/weeks-and-noncontiguous-jcdm2.expected.json"
+    },
+    {
+      "name": "合成用例：占位词清洗、反斜杠教室与学期兜底推导 · 学期名无法识别时按 now（2026-10-14）推算并对齐周一 2026-10-12；教室反斜杠转斜杠（B205\\206教室 -> B205/206教室），主字段过滤待定后回落备用字段 jxcdmcs，无有效值置 null；教师拆分去重滤占位词并保序顿号拼接，无有效值置 null；同时含单双周按全周处理",
+      "extracted": "fixtures/placeholders-and-backslash-room.extracted.json",
+      "expected": "fixtures/placeholders-and-backslash-room.expected.json"
+    },
+    {
+      "name": "合成用例：节次 H3 顺推与越 23:59 截停 · 第 15 节按 H3 顺推为 22:25-23:10，第 16 节越过 23:59 截停并提醒（课程保留第 16-17 节）；超 20 节（第 21 节）忽略并提醒；超 30 周（28-35）截断至 30 周并抬高总周数为 30",
+      "extracted": "fixtures/period-h3-and-over-2359.extracted.json",
+      "expected": "fixtures/period-h3-and-over-2359.expected.json"
+    },
+    {
+      "name": "合成用例：超长动态原文截断与周一回退 · 超 20 字学期名、课名、未识别周次与括号备注进入提醒前全部经 shortName 截到 20 字内，全部提醒均不超过 200 字，周三开学日 2026-09-09 回退对齐周一 2026-09-07",
+      "extracted": "fixtures/long-warnings.extracted.json",
+      "expected": "fixtures/long-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：提醒满 20 条溢出截断 · 触发 23 条独立核对提示，前 19 条正常展示，第 20 条替换为「另有 4 条核对提示超出上限未显示，请对照教务系统核对」（N = 23 - 19）",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

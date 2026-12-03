@@ -1,0 +1,108 @@
+{
+  "semester": {
+    "id": "202601",
+    "name": "",
+    "beginDate": "2026-09-02",
+    "termInferred": false,
+    "detailFailed": false
+  },
+  "maxWeek": 35,
+  "timeSlotsFailed": false,
+  "timeSlots": [
+    { "smallPeriod": 1, "startTime": "10:00", "endTime": "09:00" }
+  ],
+  "items": [
+    null,
+    {
+      "courseName": "",
+      "instructorName": "张老师",
+      "position": "101",
+      "roomName": "",
+      "weekDay": 1,
+      "periodFormat": "1-2",
+      "teachingWeekFormat": "1-8周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "待定排课甲",
+      "instructorName": "张老师",
+      "position": "101",
+      "roomName": "",
+      "weekDay": 1,
+      "periodFormat": "待定",
+      "teachingWeekFormat": "1-8周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "错星期课乙",
+      "instructorName": "张老师",
+      "position": "102",
+      "roomName": "",
+      "weekDay": 9,
+      "periodFormat": "1-2",
+      "teachingWeekFormat": "1-8周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "错节次课丙",
+      "instructorName": "张老师",
+      "position": "103",
+      "roomName": "",
+      "weekDay": 2,
+      "periodFormat": "abc",
+      "teachingWeekFormat": "1-8周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "错周次课丁",
+      "instructorName": "张老师",
+      "position": "104",
+      "roomName": "",
+      "weekDay": 3,
+      "periodFormat": "1-2",
+      "teachingWeekFormat": "10-5周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "超周次课戊",
+      "instructorName": "张老师",
+      "position": "105",
+      "roomName": "",
+      "weekDay": 4,
+      "periodFormat": "1-2",
+      "teachingWeekFormat": "31-32周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "停排测试己",
+      "instructorName": "张老师",
+      "position": "106",
+      "roomName": "",
+      "weekDay": 5,
+      "periodFormat": "待定",
+      "teachingWeekFormat": "1-8周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "超长周期课",
+      "instructorName": "李老师",
+      "position": "实训楼 502",
+      "roomName": "",
+      "weekDay": 2,
+      "periodFormat": "13-15",
+      "teachingWeekFormat": "25-32周",
+      "teachingWeek": ""
+    },
+    {
+      "courseName": "无师测试课",
+      "instructorName": "暂无",
+      "position": "待定",
+      "roomName": "未知",
+      "weekDay": 4,
+      "periodFormat": "1-2",
+      "teachingWeekFormat": "1-12周",
+      "teachingWeek": ""
+    }
+  ],
+  "now": "2026-09-02"
+}
