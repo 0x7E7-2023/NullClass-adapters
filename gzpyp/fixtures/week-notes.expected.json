@@ -1,0 +1,169 @@
+{
+ "specVersion": 1,
+ "kind": "schedule",
+ "ocrAssisted": false,
+ "warnings": [
+  "课表里有到第 30 周的课，比学期总周数多，已把学期总周数抬到 30 周，请在「学期管理」里核对",
+  "有 3 处上课安排的周次有特殊说明，已跳过，请手动添加（除外课、不含课、停课周）",
+  "有 1 处上课安排的周次都超过第 30 周，已跳过（全超周）",
+  "有 1 处上课安排的周次超过第 30 周，超出的周次没有导入（裸超周）",
+  "有 1 处上课安排的周次写着「单双周」，已按每周导入（单双课），请核对",
+  "有 1 处上课安排的周次带有说明文字，只按认出的周次导入，请核对：「学分课」的1-8周(3学分)"
+ ],
+ "terms": [
+  {
+   "name": "2026-2027学年第一学期",
+   "firstDay": "2026-09-07",
+   "totalWeeks": 30,
+   "periodTimes": [
+    {
+     "periodIndex": 1,
+     "start": "08:30",
+     "end": "09:15"
+    },
+    {
+     "periodIndex": 2,
+     "start": "09:15",
+     "end": "10:00"
+    },
+    {
+     "periodIndex": 3,
+     "start": "10:25",
+     "end": "11:10"
+    },
+    {
+     "periodIndex": 4,
+     "start": "11:10",
+     "end": "11:55"
+    },
+    {
+     "periodIndex": 5,
+     "start": "12:40",
+     "end": "13:25"
+    },
+    {
+     "periodIndex": 6,
+     "start": "13:25",
+     "end": "14:10"
+    },
+    {
+     "periodIndex": 7,
+     "start": "14:30",
+     "end": "15:15"
+    },
+    {
+     "periodIndex": 8,
+     "start": "15:15",
+     "end": "16:00"
+    },
+    {
+     "periodIndex": 9,
+     "start": "16:25",
+     "end": "17:10"
+    },
+    {
+     "periodIndex": 10,
+     "start": "17:10",
+     "end": "17:55"
+    },
+    {
+     "periodIndex": 11,
+     "start": "19:00",
+     "end": "19:45"
+    },
+    {
+     "periodIndex": 12,
+     "start": "19:45",
+     "end": "20:30"
+    },
+    {
+     "periodIndex": 13,
+     "start": "20:35",
+     "end": "21:20"
+    }
+   ],
+   "courses": [
+    {
+     "name": "空格两周",
+     "teacher": "甲老师",
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 1,
+       "startPeriod": 1,
+       "endPeriod": 2,
+       "startWeek": 1,
+       "endWeek": 3,
+       "weekType": "ODD",
+       "location": "教1-101"
+      }
+     ]
+    },
+    {
+     "name": "空格三周",
+     "teacher": "甲老师",
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 2,
+       "startPeriod": 1,
+       "endPeriod": 2,
+       "startWeek": 1,
+       "endWeek": 5,
+       "weekType": "ODD",
+       "location": "教1-101"
+      }
+     ]
+    },
+    {
+     "name": "单双课",
+     "teacher": "甲老师",
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 6,
+       "startPeriod": 1,
+       "endPeriod": 2,
+       "startWeek": 1,
+       "endWeek": 8,
+       "weekType": "ALL",
+       "location": "教1-101"
+      }
+     ]
+    },
+    {
+     "name": "学分课",
+     "teacher": "甲老师",
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 7,
+       "startPeriod": 1,
+       "endPeriod": 2,
+       "startWeek": 1,
+       "endWeek": 8,
+       "weekType": "ALL",
+       "location": "教1-101"
+      }
+     ]
+    },
+    {
+     "name": "裸超周",
+     "teacher": "甲老师",
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 1,
+       "startPeriod": 1,
+       "endPeriod": 2,
+       "startWeek": 1,
+       "endWeek": 30,
+       "weekType": "ALL",
+       "location": "教1-101"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

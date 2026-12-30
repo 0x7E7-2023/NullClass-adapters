@@ -1,0 +1,16 @@
+{
+  "_note": "合成 fixture：不是真实抓取。日历有起止日期但括号里没有周数：开学日照用，只有总周数推算。",
+  "today": "2026-10-08",
+  "semester": {
+    "id": "1",
+    "schoolYear": "2026-2027",
+    "rawName": "1",
+    "source": "page"
+  },
+  "campus": {
+    "key": "SXH",
+    "source": "default"
+  },
+  "calendar": "开始/结束日期： Sep 14, 2026~Jan 22, 2027 ()",
+  "courseTable": "new CourseTable(); var unitCount = 11;\nvar actTeachers = [{name:\"甲老师\"}];\nactivity = new TaskActivity(\"\", actTeacherName.join(','), \"\", \"甲课\", \"\", \"综合楼\", \"011\", \"\");\nindex = 0*unitCount+0;\n"
+}

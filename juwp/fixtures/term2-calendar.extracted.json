@@ -1,0 +1,271 @@
+{
+  "source": "qz-jsxsd-juwp",
+  "pageUrl": "https://jiaowu.juwp.edu.cn:81/jsxsd/xskb/xskb_list.do",
+  "now": "2026-03-10",
+  "loginTitle": false,
+  "loginForm": false,
+  "term": {
+    "code": "2025-2026-2",
+    "label": "2025-2026-2"
+  },
+  "tables": [
+    {
+      "head": [
+        [
+          {
+            "text": "",
+            "col": 0,
+            "colSpan": 1
+          },
+          {
+            "text": "星期一",
+            "col": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "星期二",
+            "col": 2,
+            "colSpan": 1
+          },
+          {
+            "text": "星期三",
+            "col": 3,
+            "colSpan": 1
+          },
+          {
+            "text": "星期四",
+            "col": 4,
+            "colSpan": 1
+          },
+          {
+            "text": "星期五",
+            "col": 5,
+            "colSpan": 1
+          },
+          {
+            "text": "星期六",
+            "col": 6,
+            "colSpan": 1
+          },
+          {
+            "text": "星期日",
+            "col": 7,
+            "colSpan": 1
+          }
+        ]
+      ],
+      "body": [
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "测试甲",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：(单)1-8周(双)9-16周 [01-02-05-06节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "测试乙",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：单1-8周(双) 9-16周 [01-02-03-04节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          }
+        ],
+        [],
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 7,
+            "hasText": true,
+            "cards": []
+          }
+        ],
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "测试丙",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：第 1 周-第 16 周 [7-8节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "测试丁",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-9,11-16(单周) [7-8节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          }
+        ]
+      ]
+    }
+  ],
+  "calendar": {
+    "rows": [
+      {
+        "label": "第1周",
+        "cells": [
+          {
+            "text": "23",
+            "title": ""
+          },
+          {
+            "text": "24",
+            "title": ""
+          },
+          {
+            "text": "25",
+            "title": ""
+          },
+          {
+            "text": "26",
+            "title": ""
+          },
+          {
+            "text": "27",
+            "title": ""
+          },
+          {
+            "text": "28",
+            "title": ""
+          },
+          {
+            "text": "03月01日",
+            "title": ""
+          }
+        ]
+      },
+      {
+        "label": "第18周",
+        "cells": []
+      }
+    ]
+  }
+}

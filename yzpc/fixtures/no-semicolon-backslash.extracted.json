@@ -1,0 +1,16 @@
+{
+  "_note": "合成 fixture：不是真实抓取。actTeachers 后缺分号；课名以转义反斜杠结尾。",
+  "today": "2026-10-08",
+  "semester": {
+    "id": "1",
+    "schoolYear": "2026-2027",
+    "rawName": "1",
+    "source": "page"
+  },
+  "campus": {
+    "key": "SXH",
+    "source": "default"
+  },
+  "calendar": "开始/结束日期： 2026-08-31 ~ 2027-01-15",
+  "courseTable": "new CourseTable(); var unitCount = 11;\nvar actTeachers = [{name:\"甲老师\"}]\nactivity = new TaskActivity(\"\", actTeacherName.join(','), \"\", \"甲课\\\\\", \"\", \"综合楼\", \"011\", \"\");\nindex = 0*unitCount+0;\nvar actTeachers = [{name:\"乙老师\"}]\nactivity = new TaskActivity(\"\", actTeacherName.join(','), \"\", \"乙课\", \"\", \"综合楼\", \"011\", \"\");\nindex = 1*unitCount+0;\n"
+}

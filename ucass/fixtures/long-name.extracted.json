@@ -1,0 +1,10 @@
+{
+  "_note": "合成数据，不是真实抓取。",
+  "source": "ucass-timetable",
+  "pageUrl": "https://ut.ucass.edu.cn/Student/CourseTimetable/MyCourseTimeTable.aspx",
+  "now": "2026-09-16",
+  "term": { "code": "2026-2027-1", "name": "2026-2027学年第一学期" },
+  "rows": [
+    { "name": "线性代数与数值分析联合研讨课程名字特别特别特别长的一门选修课", "text": "1-16周,星期四,19:00-22:15 教1 周九" }
+  ]
+}

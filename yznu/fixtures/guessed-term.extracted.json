@@ -1,0 +1,625 @@
+{
+  "source": "yznu-jsxsd",
+  "now": "2026-09-10",
+  "term": "2026-2027-1",
+  "termSource": "guessed",
+  "blocks": [
+    {
+      "day": 1,
+      "tokens": [
+        {
+          "t": "t",
+          "v": "缺字段课"
+        },
+        {
+          "t": "f",
+          "title": "周次(节次)",
+          "v": "1-16(周)[01-02节]"
+        }
+      ]
+    }
+  ],
+  "calendar": {
+    "heading": "2026-2027学年第1学期教学周历",
+    "rows": [
+      [
+        {
+          "text": "周号",
+          "title": ""
+        },
+        {
+          "text": "星期一",
+          "title": ""
+        },
+        {
+          "text": "星期二",
+          "title": ""
+        },
+        {
+          "text": "星期三",
+          "title": ""
+        },
+        {
+          "text": "星期四",
+          "title": ""
+        },
+        {
+          "text": "星期五",
+          "title": ""
+        },
+        {
+          "text": "星期六",
+          "title": ""
+        },
+        {
+          "text": "星期日",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "1",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年09月02日"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "2",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年09月09"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "3",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年09月16"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "4",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年09月23"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "5",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年09月30"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "6",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年10月07"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "7",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年10月14"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "8",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年10月21"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "9",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年10月28"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "10",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年11月04"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "11",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年11月11"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "12",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年11月18"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "13",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年11月25"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "14",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年12月02"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "15",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年12月09"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "16",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": "2026年12月16"
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ],
+      [
+        {
+          "text": "",
+          "title": ""
+        },
+        {
+          "text": "",
+          "title": ""
+        }
+      ]
+    ]
+  }
+}

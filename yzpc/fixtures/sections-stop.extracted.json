@@ -1,0 +1,16 @@
+{
+  "_note": "合成 fixture：不是真实抓取。不连续节次（1 与 3）；同课不同教师分两条；停课记录跳过；学期日历中文格式，第二学期。课程、教师、教室均为虚构，不含学号、姓名。只保证同样的输入永远得到同样的输出。",
+  "today": "2026-10-08",
+  "semester": {
+    "id": "1003",
+    "schoolYear": "2026-2027",
+    "rawName": "2",
+    "source": "page"
+  },
+  "campus": {
+    "key": "GYH",
+    "source": "auto"
+  },
+  "calendar": "<div>开始/结束日期： 2027-02-22 ~ 2027-07-04 (18)</div>",
+  "courseTable": "new CourseTable(); var unitCount = 11;\nvar actTeachers = [{id:1,name:\"张老师\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"3001\", \"大学英语\", \"1\", \"(高)2教学楼101(高邮湖校区)\", \"011111111\", null, null, assistantName, \"\", \"\");\nindex = 0*unitCount+0;\nindex = 0*unitCount+1;\nvar actTeachers = [{id:2,name:\"李老师\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"3002\", \"大学英语\", \"1\", \"(高)2教学楼101(高邮湖校区)\", \"011111111\", null, null, assistantName, \"\", \"\");\nindex = 0*unitCount+0;\nindex = 0*unitCount+1;\nvar actTeachers = [{id:3,name:\"周老师\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"3003\", \"体育\", \"1\", \"综合楼\", \"01111\", null, null, assistantName, \"\", \"\");\nindex = 1*unitCount+0;\nindex = 1*unitCount+2;\nvar actTeachers = [{id:4,name:\"陈老师\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"3004\", \"线性代数\", \"1\", \"停课\", \"0111111111111111\", null, null, assistantName, \"\", \"\");\nindex = 2*unitCount+0;"
+}

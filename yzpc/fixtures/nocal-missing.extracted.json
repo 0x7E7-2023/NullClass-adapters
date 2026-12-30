@@ -1,0 +1,16 @@
+{
+  "_note": "合成 fixture：不是真实抓取。学期日历取不到：推算第二学期开学日；缺教师（无任何教师块）与缺教室；数据不完整的上课安排计入提醒。课程、教师、教室均为虚构，不含学号、姓名。只保证同样的输入永远得到同样的输出。",
+  "today": "2026-10-08",
+  "semester": {
+    "id": "1005",
+    "schoolYear": "2026-2027",
+    "rawName": "2",
+    "source": "page"
+  },
+  "campus": {
+    "key": "SXH",
+    "source": "default"
+  },
+  "calendar": "",
+  "courseTable": "new CourseTable(); var unitCount = 11;\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"11001\", \"程序设计\", \"1\", \"\", \"01111111111\", null, null, assistantName, \"\", \"\");\nindex = 2*unitCount+3;\nactivity = new TaskActivity(\"1\", \"某老师\", \"x\", \"\", \"y\", \"综合楼\", \"0000000\", null, null, a, \"\", \"\");\nindex = 1*unitCount+0;"
+}

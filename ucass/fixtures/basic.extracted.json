@@ -1,0 +1,11 @@
+{
+  "_note": "合成数据，不是真实抓取。",
+  "source": "ucass-timetable",
+  "pageUrl": "https://ut.ucass.edu.cn/Student/CourseTimetable/MyCourseTimeTable.aspx",
+  "now": "2026-09-16",
+  "term": { "code": "2026-2027-1", "name": "2026-2027学年第一学期" },
+  "rows": [
+    { "name": "高等数学", "text": "1-16周,星期一,08:00-09:35 教学楼A101 张三" },
+    { "name": "大学英语", "text": "1-8周,星期三,09:45-11:20 教二303 李四" }
+  ]
+}

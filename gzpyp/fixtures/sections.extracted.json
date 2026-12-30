@@ -1,0 +1,120 @@
+{
+ "source": "qz-jsxsd",
+ "pageUrl": "https://jiaowu.gzpyp.edu.cn/jsxsd/xskb/xskb_list.do",
+ "now": "2026-09-10",
+ "term": {
+  "code": "2026-2027-1",
+  "label": "2026-2027学年第一学期"
+ },
+ "rows": [
+  {
+   "blocks": [
+    {
+     "day": 1,
+     "name": "两节课",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-16周(2节)",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 2,
+     "name": "括号范围",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-16周(01-02节)",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 3,
+     "name": "括号第几",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-16周(第3节)",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 4,
+     "name": "括号两位",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-16周(03节)",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 1,
+     "name": "重名课",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周[01-02节] 9周",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 3,
+     "name": "重名课",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周[01-02节] 10-16周",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 5,
+     "name": "两节课",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-16周(2节)",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 1,
+     "name": "重名课",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周[01-02节] 9周",
+     "rooms": [
+      "教1-101"
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": {
+  "rows": [
+   {
+    "first": "1",
+    "dates": [
+     "2026年09月07日"
+    ]
+   },
+   {
+    "first": "18",
+    "dates": []
+   }
+  ]
+ },
+ "floating": [
+  "军训"
+ ]
+}

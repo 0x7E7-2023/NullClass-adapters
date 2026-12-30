@@ -3,7 +3,7 @@
   "key": "gdou-wfw",
   "name": "广东海洋大学（校外通道）",
   "initial": "G",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "上游 Mccurtain（MIT）；移植 0x7E7-2023",
   "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
   "loginUrl": "https://wfw.gdou.edu.cn/https://jw.gdou.edu.cn/",
@@ -72,6 +72,76 @@
       "name": "合成用例：无逗号的前置单双标记 —— 全部周次写成「(单)1-8周(双)9-16周」（第二个标记夹在两段中间、前面紧挨「周」），应读成 1-7 单周 + 10-16 双周；期望取修订前代码对等价的后置写法「1-8周(单),9-16周(双)」的输出",
       "extracted": "fixtures/weeks-prefix-glued.extracted.json",
       "expected": "fixtures/weeks-prefix-glued.expected.json"
+    },
+    {
+      "name": "合成用例：节次时间取自教务（1.1.2 跟进上游）· 教务节次表 10 节，第 4 节误填 11:05-11:55 修正为 11:50 并采用；校区按课程识别：湖光广学楼 3-4 命中、湖光实验楼 3-4 与海滨广学楼 7-8 不命中（并集会误中）；课上无校区的篮球场 3-4 按课表里最多的校区（湖光）判断、不命中",
+      "extracted": "fixtures/period-fetched.extracted.json",
+      "expected": "fixtures/period-fetched.expected.json"
+    },
+    {
+      "name": "合成用例：教务节次时间有误未采用 · 教务表第 3 节开始时间 25:00 不合法，整张候选表作废 → 用本校固定 10 节，提醒写「教务给的节次时间有误，未采用」",
+      "extracted": "fixtures/period-invalid.extracted.json",
+      "expected": "fixtures/period-invalid.expected.json"
+    },
+    {
+      "name": "合成用例：节次时间部分取自教务 · 教务表只给第 1-8 节，课在第 9-10 节 → 第 9 节 19:30-20:15、第 10 节 20:25-21:10 用本校固定同号时间；提醒写「节次时间：第 1-8 节取自教务系统，第 9-10 节用本校固定时间」",
+      "extracted": "fixtures/period-partial.extracted.json",
+      "expected": "fixtures/period-partial.expected.json"
+    },
+    {
+      "name": "合成用例：第 10 节起止为空 · 第 1-9 节取自教务、第 10 节起止为空 → 第 10 节用本校固定 20:25-21:10；提醒写「节次时间：第 1-9 节取自教务系统，第 10 节用本校固定时间」",
+      "extracted": "fixtures/period-empty-tail.extracted.json",
+      "expected": "fixtures/period-empty-tail.expected.json"
+    },
+    {
+      "name": "合成用例：「0-16周」「16-1周」照能读的周次导入并提醒核对；全部超过第 30 周的行跳过；「[01-02-05-06节]」拆成 1-2 与 5-6；「第 1 周-第 16 周」取完整区间；「单1-8周(双) 9-16周」分别归段；学期下拉框没有选中项时提醒核对",
+      "extracted": "fixtures/week-faults.extracted.json",
+      "expected": "fixtures/week-faults.expected.json"
+    },
+    {
+      "name": "合成用例：按主校区查到的节次表起止颠倒、作废，换用空校区查到的那张；结果与 period-fetched 相同，不提示节次时间有误",
+      "extracted": "fixtures/period-second.extracted.json",
+      "expected": "fixtures/period-second.expected.json"
+    },
+    {
+      "name": "合成用例：「1-8周,0周」导入 1-8 周、「1-8周,16-9周」导入 1-16 周并提醒写法不正常；「每周」「实验」等文字忽略并提醒；首尾带单双标记时前缀只管紧跟的一段；节次里的空格是分隔；[1-16周]、1-16周[单]、句号、斜杠、「和」、<br/> 能导入，[3组] 按备注忽略",
+      "extracted": "fixtures/week-parts.extracted.json",
+      "expected": "fixtures/week-parts.expected.json"
+    },
+    {
+      "name": "合成用例：教务只给 1-8 节且第 8 节 19:35 下课 → 第 9 节固定时间用不上、顺推 19:40-20:25，第 10 节仍用固定时间；提醒按节次分别说明来源",
+      "extracted": "fixtures/period-skip.extracted.json",
+      "expected": "fixtures/period-skip.expected.json"
+    },
+    {
+      "name": "合成用例：校历第 1 周从周日 2026-09-06 排起 → 开学日取同一周的周一 2026-09-07，其余与 basic 相同",
+      "extracted": "fixtures/calendar-sunday.extracted.json",
+      "expected": "fixtures/calendar-sunday.expected.json"
+    },
+    {
+      "name": "合成用例：两门湖光课，加一门霞山实验楼、一门没写校区的运动场 → 认不出校区的课按湖光规则判断，特殊场地提醒 0 门",
+      "extracted": "fixtures/campus-main.extracted.json",
+      "expected": "fixtures/campus-main.expected.json"
+    },
+    {
+      "name": "合成用例：带停课或排除说明的整串按 1.1.1 读法导入（除第5周、第5周停课、(停第5周)、除第5、6周、5-8周停等），提醒引用整串原文、仍按有课导入；「16至9周」提醒写法不正常",
+      "extracted": "fixtures/week-excluded.extracted.json",
+      "expected": "fixtures/week-excluded.expected.json"
+    },
+    {
+      "name": "合成用例：紧跟周次的普通备注（外教、户外、外语楼、课外、停车场集合、拆除实验、不含实验、可调课、第3-4节、理论/实验）周次照常导入、不提示停课；「实验单周」按单周导入并提醒核对",
+      "extracted": "fixtures/week-notes.extracted.json",
+      "expected": "fixtures/week-notes.expected.json"
+    },
+    {
+      "name": "合成用例：海滨、湖光校区各两门平票 → 认不出校区的课按先出现的海滨判断，特殊场地提醒 2 门",
+      "extracted": "fixtures/campus-tie.extracted.json",
+      "expected": "fixtures/campus-tie.expected.json"
+    },
+    {
+      "name": "合成用例：周次先统一解析、读不准退回已发布版读法 · 排除说明（暂停、取消、休息、不包括、跳过、除春节）、写法不常见（0周）、需核对（单双同写、上机、第1-8次课）三种提醒各一条；两种读法都读不出的跳过并点名；末尾单双只管最后一段；超过 30 周照旧提醒",
+      "extracted": "fixtures/week-fallback.extracted.json",
+      "expected": "fixtures/week-fallback.expected.json"
     }
   ]
 }

@@ -89,6 +89,20 @@
       "location": "C110",
       "classWeekDetails": "28-33周",
       "classTime": "50304"
+    },
+    {
+      "courseName": "连写带第课",
+      "teacherName": "壬老师",
+      "location": "C109",
+      "classWeekDetails": "第1周第3周",
+      "classTime": "50102"
+    },
+    {
+      "courseName": "连写区间课",
+      "teacherName": "癸老师",
+      "location": "C110",
+      "classWeekDetails": "1-8周10-16周",
+      "classTime": "50304"
     }
   ]
 }

@@ -3,7 +3,7 @@
   "key": "xjie",
   "name": "新疆工程学院",
   "initial": "X",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "上游 星河欲转（拾光课程表社区 shiguang_warehouse，MIT）；移植 NullClass",
   "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
   "loginUrl": "https://authserver.xjie.edu.cn/authserver/login?service=https%3A%2F%2Fjwxt.xjie.edu.cn%2Fjsxsd%2F",
@@ -29,6 +29,61 @@
       "name": "节次写法与总周数（合成数据：0102节 / 03-04-05节 / 第9,10节 / 读不出节次的块 / 第22周把总周数抬高 / 第12节超出内置作息表）",
       "extracted": "fixtures/sections.extracted.json",
       "expected": "fixtures/sections.expected.json"
+    },
+    {
+      "name": "合成用例：教学周历给开学日与 18 周（第 1 周首格是周日，取周一）；相邻节次接成 1-4、同节次周次合并、01-02-05-06 拆两段、教师 title「老师」",
+      "extracted": "fixtures/calendar.extracted.json",
+      "expected": "fixtures/calendar.expected.json"
+    },
+    {
+      "name": "合成用例：周历缺第 1 周（开学日推算并提醒，总周数仍取周历 19）",
+      "extracted": "fixtures/calendar-no-week1.extracted.json",
+      "expected": "fixtures/calendar-no-week1.expected.json"
+    },
+    {
+      "name": "合成用例：周历第 1 周首日是周三（回退到周一）；两种前置单双与后置单双分段",
+      "extracted": "fixtures/calendar-midweek.extracted.json",
+      "expected": "fixtures/calendar-midweek.expected.json"
+    },
+    {
+      "name": "合成用例：周历 16 周少于课表最晚第 18 周（抬高并提醒）；第 0 周起与夹字母的周次各跳过一条",
+      "extracted": "fixtures/calendar-short.extracted.json",
+      "expected": "fixtures/calendar-short.expected.json"
+    },
+    {
+      "name": "合成用例：周历日期属于别的学期（整张不用，按 20 周推算）",
+      "extracted": "fixtures/calendar-other-term.extracted.json",
+      "expected": "fixtures/calendar-other-term.expected.json"
+    },
+    {
+      "name": "合成用例：周次说明文字按原文提醒、「单、双」、1-31周(双)、含「停」整条跳过、一条两组周次节次、两组节次、空格分隔、只少一段的提醒",
+      "extracted": "fixtures/notes.extracted.json",
+      "expected": "fixtures/notes.expected.json"
+    },
+    {
+      "name": "合成用例：只读到第 3 周的提醒；周历标题是别的学期不采用",
+      "extracted": "fixtures/week-only.extracted.json",
+      "expected": "fixtures/week-only.expected.json"
+    },
+    {
+      "name": "合成用例：周历跳了一周：仍用第 1 周日期并提醒核对",
+      "extracted": "fixtures/calendar-mismatch.extracted.json",
+      "expected": "fixtures/calendar-mismatch.expected.json"
+    },
+    {
+      "name": "合成用例：周次写法：「1-16周/单」单周、「。」与「线上」照常、方括号后写停课整条跳过（两组节次一起）、整串末尾单双只管最后一段",
+      "extracted": "fixtures/writings.extracted.json",
+      "expected": "fixtures/writings.expected.json"
+    },
+    {
+      "name": "合成用例：表头缺首格且某行多一个空格子（按放课的格子对应星期并提醒）、网址不是本校、一格两份明细",
+      "extracted": "fixtures/columns.extracted.json",
+      "expected": "fixtures/columns.expected.json"
+    },
+    {
+      "name": "合成用例：周历末行备注以数字开头不算第 30 周",
+      "extracted": "fixtures/calendar-footer.extracted.json",
+      "expected": "fixtures/calendar-footer.expected.json"
     }
   ]
 }

@@ -6,26 +6,31 @@
     // jwxt.xjie.edu.cn/jsxsd/；课表接口 /jsxsd/xskb/xskb_list.do 是强智学生端的路径
     // （正方新版是 /jwglxt/ + xskbcx_cxXsKb.html），与已移植的 hynu 同一条。详见 AUDIT.md。
     //
-    // 取数方式：DOM 抓取（强智的课表页是服务端渲染的 HTML，不是 JSON）。三级兜底：
-    //   ① 当前页面（含同源 iframe：强智的 jsxsd 是框架页，CAS 登录后先落到外壳页）里已有课表 → 直接用
-    //   ② GET  /jsxsd/xskb/xskb_list.do   教务默认的当前学期
-    //   ③ POST /jsxsd/xskb/xskb_list.do   body 与上游一字不差，取「学年学期」下拉框里选中的那个学期
+    // 取数方式：DOM 抓取（强智的课表页是服务端渲染的 HTML，不是 JSON）。
+    //   ① 当前页面与所有同源框架里，先取有课的那张课表；
+    //   ② 那张表停在某一周时，按它的学期 POST 取整学期；取不到就用眼前这张并交 weekOnly；
+    //   ③ 页面上没有有课的课表：看到的是某个学期的空课表就 POST 那个学期，否则 GET 课表页；
+    //   ④ 最后按课表学期 POST 教学周历（开学日、总周数），取不到交 calendar: null，不致命。
     //
     // 移植改动：
-    //   ① 不再弹窗问「起始学年 / 第几学期」（上游是 showPrompt 输年份 + showSingleSelection 选第一/第二
-    //      学期，两步拼出 xnxq01id）：学期直接从课表页的「学年学期」下拉框里取选中项 ——
-    //      用户在页面上切学期，适配器就跟着他走，比弹窗更清楚；
-    //   ② 只交原始结构出去（学期 + 每一格的原始 HTML），周次 / 节次 / 课程名的解释全在 parse.js；
-    //   ③ 删掉上游的「请确认已登录」弹窗、一串 toast，以及它写进页面的 window.validateYearInput ——
-    //      extract 对页面只读，空课的导入流程自己会确认；
-    //   ④ 学期下拉框认不出时的兜底不读整页文字（上游没有这条路径，是照 hynu 的处理加的兜底），
-    //      收窄成「页面标题 + 各下拉框的选项文字 + id/class 含 xnxq 的元素文字（且只在很短时）」，
-    //      详见 AUDIT.md 的「读取面」一节。
+    //   ① 不弹窗问学年学期：取「学年学期」下拉框里服务端标了 selected 的那一项；
+    //   ② 课程格用 DOM 拆成课名与带 title 的几项文字，不交 HTML；隐藏的内容只读认得的那几项；
+    //      其余格子只交认出来的星期和节次；解释全在 parse.js；
+    //   ③ 删掉上游的弹窗、toast 和写进页面的 window.validateYearInput；
+    //   ④ 单请求 8 秒超时（管到正文读完），整次 18 秒内结束。
     //
-    // 只请求 jwxt.xjie.edu.cn（同一台教务服务器）：不读账号密码、不写页面、不外发任何数据。
-    var KB_URL = 'https://jwxt.xjie.edu.cn/jsxsd/xskb/xskb_list.do';
+    // 快照 6e802a4，跟进上游提交 eec4d40（1.0.1）。
+    // 只请求当前页同源（jwxt.xjie.edu.cn）：不读账号密码、不写页面、不外发任何数据。
+    var JW_HOST = 'jwxt.xjie.edu.cn';
+    var KB_PATH = '/jsxsd/xskb/xskb_list.do';
+    var CALENDAR_PATH = '/jsxsd/jxzl/jxzl_query';
+    var REQUEST_TIMEOUT_MS = 8000;
+    var TOTAL_BUDGET_MS = 18000;
+    var DEADLINE = new Date().getTime() + TOTAL_BUDGET_MS;
     var LOGIN_HINT = '请先在统一身份认证页（https://authserver.xjie.edu.cn/authserver/login）登录，' +
         '进到教务系统的「课表查询」页再点提取';
+    var onHost = String(window.location.hostname || '').toLowerCase() === JW_HOST;
+    var EXPIRED = '教务系统的登录已过期，请重新登录。' + LOGIN_HINT;
 
     function clean(value) {
         if (value === null || value === undefined) return '';
@@ -46,39 +51,236 @@
         return String((node && node.tagName) || '').toUpperCase();
     }
 
-    // 一格里的「明细」：强智把课程名 + 教师/周次/节次/教室一起放在 class 含 kbcontent 的 div 里，
-    // 旁边那份可见的 div 是同一门课的简写。优先取带 display:none 的那份（上游用的就是这个），
-    // 没有隐藏的就取第一份 —— 只取一份，避免同一门课被算两次。
+    var DASHES = /-{5,}/;
+    var KEPT_TITLE = /^(教师|老师|任课教师|授课教师|教师姓名|教室|上课地点|上课教室|地点|教室名称|课程|课程名称|课程名|科目)$|周次|节次/;
+
+    function isHidden(el) {
+        var style = String(el.getAttribute('style') || '').replace(/\s/g, '').toLowerCase();
+        return el.hasAttribute('hidden') || el.getAttribute('aria-hidden') === 'true' ||
+            style.indexOf('display:none') >= 0 || style.indexOf('visibility:hidden') >= 0;
+    }
+
+    var WORD = /[A-Za-z0-9\u4e00-\u9fa5]/;
+    var SPEC = /周次|节次/;
+
+    // 一项里的 <br> 不能丢、也不能让两边粘起来：周次、节次换成逗号，其他项换成空格。周次、节次只接
+    // 像周次节次的行（没闭合的 <font> 会把后面无关的内容套进来）。
+    function fontText(item) {
+        var spec = SPEC.test(item.title);
+        var text = clean(item.lines[0]);
+        for (var i = 1; i < item.lines.length; i++) {
+            var more = clean(item.lines[i]);
+            if (!more) continue;
+            if (!spec) {
+                text = clean(text + ' ' + more);
+                continue;
+            }
+            if (more.length > 60 || !(/[\[【\]】]|周|节/.test(more) || /^[\d\s,，、\-—–~～至到单双.]+$/.test(more))) break;
+            // 断在连接号或「周 / 节」前面时直接接上
+            var glue = !text || /[-—–~～至到\[【,，、]$/.test(text) || /^([-—–~～至到\]】,，、节周]|[（(]周[)）])/.test(more);
+            text += (glue ? '' : ',') + more;
+        }
+        return text;
+    }
+
+    // 把一个明细 div 拆成若干课程：{ name, fonts: [{ title, text }] }。课名取第一个带 title 的 <font>
+    // 之前的第一行：先取直接文字，没有才取第一个链接 / 无 title 的元素。只留 KEPT_TITLE 认得的几项；
+    // 输入框、注释不读；隐藏元素里只读认得的那几项。减号分隔线开始下一门。
+    function blocksOf(div) {
+        var blocks = [];
+        var block = null;
+        var line = '';
+        var wraps = [];
+        function endLine() {
+            if (!block.name) {
+                if (WORD.test(line)) block.name = clean(line);
+                for (var i = 0; i < wraps.length && !block.name; i++) {
+                    if (WORD.test(wraps[i].text)) block.name = clean(wraps[i].text);
+                }
+            }
+            line = '';
+            wraps = [];
+        }
+        function next() {
+            if (block) {
+                endLine();
+                if (block.name || block.seen) {
+                    blocks.push({ name: block.name, fonts: block.fonts });
+                }
+            }
+            block = { name: '', seen: false, fonts: [] };
+            line = '';
+            wraps = [];
+        }
+        // font：当前所在的带 title 的 <font>；wrap：当前所在的顶层普通元素；hidden：在隐藏元素里
+        function walk(node, font, wrap, hidden) {
+            var kids = node.childNodes;
+            for (var i = 0; i < kids.length; i++) {
+                var kid = kids[i];
+                if (kid.nodeType === 3) {
+                    var pieces = String(kid.nodeValue).split(DASHES);
+                    for (var p = 0; p < pieces.length; p++) {
+                        if (p > 0) {
+                            next();
+                            font = null;
+                            wrap = null;
+                        }
+                        if (hidden) continue;
+                        if (font) font.lines[font.lines.length - 1] += pieces[p];
+                        else if (!block.seen) {
+                            if (wrap) wrap.text += pieces[p];
+                            else line += pieces[p];
+                        }
+                    }
+                    continue;
+                }
+                if (kid.nodeType !== 1) continue;
+                var tag = tagOf(kid);
+                if (tag === 'BR') {
+                    if (hidden) continue;
+                    if (font) font.lines.push('');
+                    else if (!block.seen) endLine();
+                    continue;
+                }
+                if (/^(INPUT|SCRIPT|STYLE|SELECT|TEXTAREA)$/.test(tag)) continue;
+                var titled = tag === 'FONT' && kid.getAttribute('title');
+                var title = titled ? clean(titled) : '';
+                var kept = !!titled && KEPT_TITLE.test(title);
+                // 认得的那几项即使页面藏起来了也是课程信息（1.0.0 就读得到）；其余隐藏文字不读
+                if (!kept && (hidden || isHidden(kid))) {
+                    walk(kid, null, null, true);
+                    continue;
+                }
+                if (titled) {
+                    endLine();
+                    block.seen = true;
+                    var item = { title: title, lines: [''] };
+                    if (kept) block.fonts.push(item);
+                    walk(kid, item, null, false);
+                    continue;
+                }
+                var inside = wrap;
+                if (!font && !inside && !block.seen) {
+                    inside = { text: '' };
+                    wraps.push(inside);
+                }
+                walk(kid, font, inside, false);
+            }
+        }
+        next();
+        walk(div, null, null, false);
+        next();
+        for (var b = 0; b < blocks.length; b++) {
+            var fonts = blocks[b].fonts;
+            for (var f = 0; f < fonts.length; f++) {
+                fonts[f] = { title: fonts[f].title, text: fontText(fonts[f]) };
+            }
+        }
+        return blocks;
+    }
+
+    // 一格里的明细：class 含 kbcontent 的 div（含只有 kbcontent1 的页面）。有带 display:none 的就只看
+    // 那些（旁边可见的是简写），没有就看全部；其中优先 kbcontent。只取一种，避免同一门课算两次。
     function partsOf(cell) {
         var divs = cell.getElementsByTagName('div');
+        var all = [];
         var hidden = [];
-        var any = [];
         for (var i = 0; i < divs.length; i++) {
             if (String(divs[i].className || '').indexOf('kbcontent') < 0) continue;
-            any.push(divs[i]);
-            var style = divs[i].getAttribute ? String(divs[i].getAttribute('style') || '') : '';
-            if (style.indexOf('none') >= 0) hidden.push(divs[i]);
+            all.push(divs[i]);
+            if (String(divs[i].getAttribute('style') || '').indexOf('none') >= 0) hidden.push(divs[i]);
         }
-        var picked = hidden.length ? hidden : (any.length ? [any[0]] : []);
-        var parts = [];
-        for (var j = 0; j < picked.length; j++) {
-            var html = String(picked[j].innerHTML || '').trim();
-            if (html && html !== '&nbsp;') parts.push(html);
+        var pool = hidden.length ? hidden : all;
+        pool = pool.filter(isExact).concat(pool.filter(function (div) { return !isExact(div); }));
+        for (var j = 0; j < pool.length; j++) {
+            var parts = blocksOf(pool[j]);
+            // 隐藏的有几份就都读；都可见时只读第一份有内容的
+            if (hidden.length) {
+                for (var k = j + 1; k < pool.length; k++) {
+                    if (isExact(pool[k]) === isExact(pool[j])) parts = parts.concat(blocksOf(pool[k]));
+                }
+            }
+            if (parts.length) return { parts: parts, more: !hidden.length && hasOther(pool, j, parts) };
         }
-        return parts;
+        return { parts: [], more: false };
     }
 
-    function cellOf(cell) {
-        var text = cell.textContent !== undefined ? cell.textContent : cell.innerText;
-        return { text: clean(text), parts: partsOf(cell) };
+    // 可见的同类明细有两份且后面那份有别的课：没读它，交给 parse.js 提醒
+    function hasOther(pool, j, parts) {
+        var names = parts.map(function (part) { return part.name; });
+        for (var k = j + 1; k < pool.length; k++) {
+            if (isExact(pool[k]) !== isExact(pool[j])) continue;
+            var others = blocksOf(pool[k]);
+            for (var o = 0; o < others.length; o++) {
+                if (others[o].name && names.indexOf(others[o].name) < 0) return true;
+            }
+        }
+        return false;
     }
 
-    function cellsOfRow(row) {
+    function isExact(div) {
+        return (' ' + String(div.className || '').replace(/\s+/g, ' ') + ' ').indexOf(' kbcontent ') >= 0;
+    }
+
+    // 节次标签里允许的字。7 位以上的数字串只有两位一节连着写（01020304）才留，学号、手机号不会是这样
+    var PERIOD_CHARS = /[\s第节次大小0-9一二三四五六七八九十至到\-—–－~～,，、()（）:：.]/g;
+
+    function periodLabel(text) {
+        if (!text || text.length > 40 || text.replace(PERIOD_CHARS, '')) return false;
+        var runs = text.match(/\d{7,}/g) || [];
+        for (var i = 0; i < runs.length; i++) {
+            if (runs[i].length % 2) return false;
+            for (var k = 2; k < runs[i].length; k += 2) {
+                if (Number(runs[i].substr(k, 2)) !== Number(runs[i].substr(k - 2, 2)) + 1) return false;
+            }
+        }
+        return true;
+    }
+
+    // 不带课程明细的格子，只有星期表头和节次标签有用；别的文字（姓名、学号、备注）不交出去
+    function cellOf(cell, col, span) {
+        var found = partsOf(cell);
+        var parts = found.parts;
+        var label = '';
+        if (!parts.length) {
+            var text = clean(cell.textContent !== undefined ? cell.textContent : cell.innerText);
+            var day = text.length <= 30 ? /(?:星期|周|礼拜)\s*([一二三四五六日天1-7])/.exec(text) : null;
+            if (day) label = '星期' + (day[1] === '天' ? '日' : day[1]);
+            else if (periodLabel(text)) label = text;
+        }
+        // slot：这是一个放课的格子（有明细 div，哪怕是空的）
+        var out = { col: col, span: span, text: label, parts: parts };
+        if (cell.querySelector('div[class*="kbcontent"]')) out.slot = true;
+        if (found.more) out.more = true;
+        return out;
+    }
+
+    function spanOfAttr(node, name) {
+        var value = parseInt(node.getAttribute(name), 10);
+        return value >= 1 && value <= 50 ? value : 1;
+    }
+
+    // 按合并单元格还原列号。carry[c] = 第 c 列还被前面的行占着几行
+    function cellsOfRow(row, carry) {
         var out = [];
         var kids = row.children || [];
+        var occupied = {};
+        for (var k = 0; k < carry.length; k++) {
+            if (carry[k] > 0) {
+                occupied[k] = true;
+                carry[k]--;
+            }
+        }
+        var col = 0;
         for (var i = 0; i < kids.length; i++) {
             var tag = tagOf(kids[i]);
-            if (tag === 'TD' || tag === 'TH') out.push(cellOf(kids[i]));
+            if (tag !== 'TD' && tag !== 'TH') continue;
+            while (occupied[col]) col++;
+            var span = spanOfAttr(kids[i], 'colspan');
+            var down = spanOfAttr(kids[i], 'rowspan');
+            out.push(cellOf(kids[i], col, span));
+            for (var s = 0; down > 1 && s < span; s++) carry[col + s] = down - 1;
+            col += span;
         }
         return out;
     }
@@ -97,15 +299,16 @@
     function findTable(doc) {
         var byId = doc.getElementById('timetable') || doc.getElementById('kbtable');
         if (byId) return byId;
-        var cell = doc.querySelector ? doc.querySelector('.kbcontent') : null;
+        var cell = doc.querySelector ? doc.querySelector('div[class*="kbcontent"]') : null;
         return cell ? closestTable(cell) : null;
     }
 
     function rowsOfTable(table) {
         var out = [];
         var trs = table.rows || table.getElementsByTagName('tr');
+        var carry = [];
         for (var i = 0; i < trs.length; i++) {
-            var cells = cellsOfRow(trs[i]);
+            var cells = cellsOfRow(trs[i], carry);
             for (var c = 0; c < cells.length; c++) {
                 if (cells[c].text || cells[c].parts.length) {
                     out.push(cells);
@@ -153,10 +356,10 @@
         return hints;
     }
 
-    // 学年学期：课表页顶部的下拉框（强智是 select[id|name 含 xnxq]），取「选中」的那一项 ——
-    // 用户在页面上切过学期，这里就跟着他走（不再弹窗问）。source 交给 parse.js 决定要不要提醒用户：
-    //   select-selected 正常；select-first 下拉框没标记选中项、只能取第一项；text 从页面文字里认出来；
-    //   none 认不出来（由 parse.js 用适配器名兜底）。
+    // 学年学期：课表页的下拉框（id 或 name 含 xnxq）。课表是按服务端渲染时带 selected 属性的
+    // 那一项查出来的；不用 el.selected / el.value —— 用户改了下拉框没点查询时它们是新值。
+    // source：select-selected 正常；select-guessed 没有任何一项带属性，只能取浏览器当前选中项（要提醒）；
+    // text 从页面文字里认出来；none 认不出来。
     function readTerm(doc) {
         var code = null;
         var name = null;
@@ -166,26 +369,21 @@
             var identity = String(selects[i].id || '') + ' ' + String(selects[i].name || '');
             if (identity.indexOf('xnxq') < 0) continue;
             var options = selects[i].options || [];
-            var firstCode = null;
-            var firstName = null;
+            var shown = null;
             for (var j = 0; j < options.length; j++) {
                 var value = clean(options[j].value);
                 if (!/^\d{4}-\d{4}-\d$/.test(value)) continue;
-                if (firstCode === null) {
-                    firstCode = value;
-                    firstName = clean(options[j].text);
-                }
-                if (options[j].selected) {
+                if (!shown || options[j].selected) shown = { code: value, name: clean(options[j].text) };
+                if (options[j].hasAttribute('selected')) {
                     code = value;
                     name = clean(options[j].text);
+                    source = 'select-selected';
                 }
             }
-            if (!code && firstCode) {
-                code = firstCode;
-                name = firstName;
-                source = 'select-first';
-            } else if (code) {
-                source = 'select-selected';
+            if (!code && shown) {
+                code = shown.code;
+                name = shown.name;
+                source = 'select-guessed';
             }
         }
         if (!code) {
@@ -203,11 +401,30 @@
         return { code: code, name: name, source: source };
     }
 
+    // 课表页停在第几周（周次下拉框 zc 服务端选中了 1-30 的数字）；0 = 整学期
+    function weekOfView(doc) {
+        var selects = doc.getElementsByTagName('select');
+        for (var i = 0; i < selects.length; i++) {
+            if (selects[i].id !== 'zc' && selects[i].name !== 'zc') continue;
+            var options = selects[i].options || [];
+            for (var j = 0; j < options.length; j++) {
+                var value = clean(options[j].value);
+                if (options[j].hasAttribute('selected') && /^\d{1,2}$/.test(value) &&
+                    Number(value) >= 1 && Number(value) <= 30) return Number(value);
+            }
+        }
+        return 0;
+    }
+
     function harvest(doc) {
         var table = findTable(doc);
         return {
             term: readTerm(doc),
-            rows: table ? rowsOfTable(table) : []
+            rows: table ? rowsOfTable(table) : [],
+            // 空学期的课表也有明细 div；周历页的 #kbtable 没有，不能当课表
+            isSchedule: !!(table && table.querySelector('div[class*="kbcontent"]')),
+            weekOnly: weekOfView(doc),
+            loginPage: !!doc.querySelector('input[type="password"]')
         };
     }
 
@@ -223,14 +440,13 @@
     }
 
     // 强智的 jsxsd 是框架页：CAS 登录后先落到外壳页，课表在它的主框架里。
-    // 同源框架直接读（跨源读会抛异常，catch 掉当没看见），读到课表就省一次请求，
-    // 也跟得上用户在页面上选的学期。深度限 2 层，够 jsxsd 的外壳 + 内容两层。
-    function harvestFrames(win, depth) {
+    // 把同源框架里的课表都收进 found（跨源读会抛异常，跳过），深度限 2 层。
+    function collectFrames(win, depth, found) {
         var frames;
         try {
             frames = win.frames || [];
         } catch (e) {
-            return null;
+            return;
         }
         for (var i = 0; i < frames.length; i++) {
             var doc = null;
@@ -241,37 +457,39 @@
             }
             if (!doc) continue;
             var got = harvest(doc);
-            if (courseCells(got.rows) > 0) return got;
-            if (depth > 1) {
-                var inner = harvestFrames(frames[i], depth - 1);
-                if (inner) return inner;
-            }
+            if (got.isSchedule) found.push(got);
+            if (depth > 1) collectFrames(frames[i], depth - 1, found);
         }
-        return null;
     }
 
-    function payloadOf(flight) {
-        return JSON.stringify({
-            now: todayIso(),
-            term: flight.term,
-            rows: flight.rows
-        });
+    function offline() {
+        throw new Error('连不上教务系统：可能是登录已过期，请重新登录；也请确认已连校园网 / VPN。' + LOGIN_HINT);
     }
 
+    // 单请求 8 秒超时，覆盖响应头和正文；同时受整次提取的总时限约束
     function requestHtml(url, init) {
+        var controller = typeof AbortController === 'function' ? new AbortController() : null;
+        var left = Math.max(0, Math.min(REQUEST_TIMEOUT_MS, DEADLINE - new Date().getTime()));
+        var timer = controller ? setTimeout(function () { controller.abort(); }, left) : null;
+        if (controller) init.signal = controller.signal;
+        init.credentials = 'same-origin';
+        function done() {
+            if (timer) clearTimeout(timer);
+        }
         return fetch(url, init).then(function (response) {
             if (response.status === 401 || response.status === 403) {
-                throw new Error('教务系统拒绝访问（' + response.status + '）：' + LOGIN_HINT);
+                throw new Error('教务系统拒绝访问（代码 ' + response.status + '）：' + LOGIN_HINT);
             }
             if (response.status < 200 || response.status >= 300) {
-                throw new Error('教务系统返回 HTTP ' + response.status + '：' + LOGIN_HINT);
+                throw new Error('教务系统返回错误（代码 ' + response.status + '）：' + LOGIN_HINT);
             }
-            return response.text();
-        }, function () {
-            // 课表在 jwxt.xjie.edu.cn 上：当前页若是 CAS 登录域（authserver），这次请求是跨域的，
-            // 浏览器会直接拦掉。把当前主机报出来，用户才知道该先打开哪个页面。
-            var here = (window.location && window.location.hostname) ? window.location.hostname : '当前页面';
-            throw new Error('连不上教务系统（当前页面在 ' + here + '）：可能是跨域，或登录状态已失效。' + LOGIN_HINT);
+            return response.text().then(null, offline);
+        }, offline).then(function (text) {
+            done();
+            return text;
+        }, function (error) {
+            done();
+            throw error;
         });
     }
 
@@ -279,40 +497,145 @@
         return new DOMParser().parseFromString(html, 'text/html');
     }
 
-    // 上游的请求体，一字未改（cj0701id 是班级、zc 是周次，两个都留空 = 全部）
-    function postTerm(code) {
-        return requestHtml(KB_URL, {
+    function postForm(url, body) {
+        return requestHtml(url, {
             method: 'POST',
-            credentials: 'include',
             headers: { 'Content-Type': 'application/x-www-form-urlencoded' },
-            body: 'cj0701id=&zc=&demo=&xnxq01id=' + encodeURIComponent(code)
+            body: body
         });
     }
 
-    var live = harvest(document);
-    if (courseCells(live.rows) > 0) return payloadOf(live);
+    // 上游的请求体（cj0701id 是班级、zc 是周次，留空 = 全部）
+    function postTerm(term) {
+        return postForm(KB_PATH, 'jx0404id=&cj0701id=&zc=&demo=&xnxq01id=' + encodeURIComponent(term.code))
+            .then(function (html) {
+                var again = harvest(htmlToDoc(html));
+                if (again.term.source === 'select-selected' && again.term.code !== term.code) {
+                    throw new Error('教务系统返回的不是 ' + term.code + ' 学期的课表。请在「课表查询」页选好学期、' +
+                        '点查询后再提取');
+                }
+                if (courseCells(again.rows) === 0) {
+                    if (again.loginPage && !again.isSchedule) throw new Error(EXPIRED);
+                    throw new Error('教务返回的课表是空的（' + term.code + '）：可能这个学期还没排课；' +
+                        '如果登录已过期，请重新登录。' + LOGIN_HINT);
+                }
+                // 回来的页面没写明学期时，沿用请求用的那个
+                if (again.term.source !== 'select-selected') again.term = term;
+                return again;
+            });
+    }
 
-    var framed = harvestFrames(window, 2);
-    if (framed) return payloadOf(framed);
+    // 课表有课就用；停在某一周时先试整学期，取不到就用眼前这张（parse.js 按 weekOnly 提醒）
+    function wholeTerm(flight) {
+        if (!onHost || !flight.weekOnly || !flight.term.code) return Promise.resolve(flight);
+        return postTerm(flight.term).then(null, function () {
+            return flight;
+        });
+    }
 
-    return requestHtml(KB_URL, { method: 'GET', credentials: 'include' }).then(function (html) {
-        var got = harvest(htmlToDoc(html));
-        if (courseCells(got.rows) > 0) return payloadOf(got);
-        if (!got.term.code) {
-            throw new Error('教务页面里没找到课表，也没找到学年学期下拉框：' + LOGIN_HINT);
-        }
-        return postTerm(got.term.code).then(function (posted) {
-            var again = harvest(htmlToDoc(posted));
-            if (courseCells(again.rows) === 0) {
-                throw new Error(
-                    '教务返回的课表是空的（' + got.term.code + '）：可能本学期还没排课，' +
-                    '或者登录状态已失效。' + LOGIN_HINT
-                );
+    // 教学周历：只交标题写明的学期、每行首列的周次和格子 title 里的日期。取不到不致命
+    function fetchCalendar(term) {
+        if (!onHost || !term || !term.code) return Promise.resolve(null);
+        return postForm(CALENDAR_PATH, 'xnxq01id=' + encodeURIComponent(term.code)).then(function (html) {
+            var doc = htmlToDoc(html);
+            var table = doc.getElementById('kbtable');
+            if (!table) return null;
+            // 周历页的学期下拉框固定显示当前学期，不能拿来判断；只认同一个元素自身文字里的
+            // 「…学期教学周历」标题，有一个与请求的学期相符就采用
+            var titles = calendarTitles(doc);
+            var weeks = [];
+            var trs = table.getElementsByTagName('tr');
+            for (var r = 0; r < trs.length; r++) {
+                var tds = trs[r].getElementsByTagName('td');
+                if (!tds.length) continue;
+                var week = weekNumber(clean(tds[0].textContent));
+                if (!week) continue;
+                var dates = [];
+                for (var c = 0; c < tds.length; c++) {
+                    var date = clean(tds[c].getAttribute('title'));
+                    if (/^\d{4}年\d{1,2}月\d{1,2}日?$/.test(date)) dates.push(date);
+                }
+                weeks.push({ week: week, dates: dates });
             }
-            return payloadOf({
-                term: (again.term && again.term.code) ? again.term : got.term,
-                rows: again.rows
+            return {
+                term: titles.indexOf(term.code) >= 0 ? term.code : (titles[0] || null),
+                weeks: weeks
+            };
+        }).then(null, function () {
+            return null;
+        });
+    }
+
+    function calendarTitles(doc) {
+        var texts = [doc.title];
+        var nodes = doc.body ? doc.body.getElementsByTagName('*') : [];
+        for (var i = -1; i < nodes.length; i++) {
+            var node = i < 0 ? doc.body : nodes[i];
+            if (!node || /^(SELECT|OPTION|OPTGROUP|SCRIPT|STYLE)$/.test(tagOf(node))) continue;
+            var own = '';
+            for (var k = 0; k < node.childNodes.length; k++) {
+                if (node.childNodes[k].nodeType === 3) own += node.childNodes[k].nodeValue;
+            }
+            texts.push(own);
+        }
+        var out = [];
+        for (var t = 0; t < texts.length; t++) {
+            var m = /(20\d{2})\s*-\s*(20\d{2})\s*学年\s*第?\s*([一二三123])\s*学期\s*(?:教学)?周历/.exec(clean(texts[t]));
+            if (m) out.push(m[1] + '-' + m[2] + '-' + cnNumber(m[3]));
+        }
+        return out;
+    }
+
+    // 首列写法照上游 parseInt 的宽松度：「1」「1(单)」「1 九月」「第1周」「第一周」
+    function weekNumber(text) {
+        var m = /^第?\s*(\d{1,2})(?!\d)/.exec(text);
+        if (m) return Number(m[1]);
+        m = /^第\s*([一二三四五六七八九十]{1,3})/.exec(text) || /^([一二三四五六七八九十]{1,3})\s*周/.exec(text);
+        if (!m) return 0;
+        var digits = '一二三四五六七八九';
+        var parts = m[1].split('十');
+        if (parts.length === 1) return digits.indexOf(m[1]) + 1;
+        return (parts[0] ? digits.indexOf(parts[0]) + 1 : 1) * 10 + (parts[1] ? digits.indexOf(parts[1]) + 1 : 0);
+    }
+
+    function finish(flight) {
+        return fetchCalendar(flight.term).then(function (calendar) {
+            return JSON.stringify({
+                now: todayIso(),
+                term: flight.term,
+                weekOnly: flight.weekOnly,
+                // 按域名后缀比：不是 xjie.edu.cn 或它的子域就让 parse.js 提醒核对
+                offSchool: !/(^|\.)xjie\.edu\.cn$/.test(String(window.location.hostname || '').toLowerCase()),
+                calendar: calendar,
+                rows: flight.rows
             });
         });
+    }
+
+    var found = [];
+    var live = harvest(document);
+    if (live.isSchedule) found.push(live);
+    collectFrames(window, 2, found);
+    var i;
+    for (i = 0; i < found.length; i++) {
+        if (courseCells(found[i].rows) > 0) return wholeTerm(found[i]).then(finish);
+    }
+    // 页面上读得到课表时不看主机（经别的地址打开也能导）；要另发请求时才要求在教务主机上
+    if (!onHost) {
+        throw new Error('当前打开的不是新疆工程学院教务系统。' + LOGIN_HINT);
+    }
+    // 眼前是某个学期的空课表：只取这个学期，不改导别的学期
+    for (i = 0; i < found.length; i++) {
+        if (found[i].term.source === 'select-selected') return postTerm(found[i].term).then(finish);
+    }
+
+    return requestHtml(KB_PATH, { method: 'GET' }).then(function (html) {
+        var got = harvest(htmlToDoc(html));
+        if (courseCells(got.rows) > 0) return wholeTerm(got).then(finish);
+        if (got.loginPage && !got.isSchedule) throw new Error(EXPIRED);
+        if (!got.term.code) {
+            throw new Error('教务页面里没找到课表和学年学期选项。' + LOGIN_HINT);
+        }
+        return postTerm(got.term).then(finish);
     });
 })()

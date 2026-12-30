@@ -1,0 +1,807 @@
+{
+  "source": "qz-jsxsd-juwp",
+  "pageUrl": "https://jiaowu.juwp.edu.cn:81/jsxsd/xskb/xskb_list.do",
+  "now": "2026-09-20",
+  "loginTitle": false,
+  "loginForm": false,
+  "term": {
+    "code": "2026-2027-1",
+    "label": "2026-2027-1",
+    "guessed": true
+  },
+  "tables": [
+    {
+      "head": [
+        [
+          {
+            "text": "",
+            "col": 0,
+            "colSpan": 1
+          },
+          {
+            "text": "星期一",
+            "col": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "星期二",
+            "col": 2,
+            "colSpan": 1
+          },
+          {
+            "text": "星期三",
+            "col": 3,
+            "colSpan": 1
+          },
+          {
+            "text": "星期四",
+            "col": 4,
+            "colSpan": 1
+          },
+          {
+            "text": "星期五",
+            "col": 5,
+            "colSpan": 1
+          },
+          {
+            "text": "星期六",
+            "col": 6,
+            "colSpan": 1
+          },
+          {
+            "text": "星期日",
+            "col": 7,
+            "colSpan": 1
+          }
+        ]
+      ],
+      "body": [
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 2,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "跨天课",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          }
+        ],
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1周 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "缺时间",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101"
+                ]
+              },
+              {
+                "title": "缺时间二",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101"
+                ]
+              },
+              {
+                "title": "缺时间三",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101"
+                ]
+              },
+              {
+                "title": "缺时间四",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "怪写法",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：甲乙丙 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "零周",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：0-3周 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "超周",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：31-32周 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "空周",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-16周 除第8周 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "缺项",
+                "details": [
+                  "老师：暂无教师",
+                  "地点：()",
+                  "时间：1-2周 [12-13节]"
+                ]
+              },
+              {
+                "title": "无周次",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：[1-2节]"
+                ]
+              },
+              {
+                "title": "缺段",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周,8-3周 [12-13节]"
+                ]
+              },
+              {
+                "title": "尾字",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周 [12-13节] 甲乙"
+                ]
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "晚课",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周 [15-16节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "多周",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：29-31周 [3-4节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "序号",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周(1,2) [3-4节],31周 [5-6节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "备注",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周(实验) [3-4节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "单双",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周(单双周) [3-4节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          }
+        ]
+      ]
+    },
+    {
+      "head": [
+        [
+          {
+            "text": "",
+            "col": 0,
+            "colSpan": 1
+          },
+          {
+            "text": "星期一",
+            "col": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "星期二",
+            "col": 2,
+            "colSpan": 1
+          },
+          {
+            "text": "星期三",
+            "col": 3,
+            "colSpan": 1
+          },
+          {
+            "text": "星期四",
+            "col": 4,
+            "colSpan": 1
+          },
+          {
+            "text": "星期五",
+            "col": 5,
+            "colSpan": 1
+          },
+          {
+            "text": "星期六",
+            "col": 6,
+            "colSpan": 1
+          },
+          {
+            "text": "星期日",
+            "col": 7,
+            "colSpan": 1
+          }
+        ]
+      ],
+      "body": [
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 2,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "跨天课",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          }
+        ],
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1周 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "缺时间",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101"
+                ]
+              },
+              {
+                "title": "缺时间二",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101"
+                ]
+              },
+              {
+                "title": "缺时间三",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101"
+                ]
+              },
+              {
+                "title": "缺时间四",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "怪写法",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：甲乙丙 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "零周",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：0-3周 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "超周",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：31-32周 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "空周",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-16周 除第8周 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "缺项",
+                "details": [
+                  "老师：暂无教师",
+                  "地点：()",
+                  "时间：1-2周 [12-13节]"
+                ]
+              },
+              {
+                "title": "无周次",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：[1-2节]"
+                ]
+              },
+              {
+                "title": "缺段",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周,8-3周 [12-13节]"
+                ]
+              },
+              {
+                "title": "尾字",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周 [12-13节] 甲乙"
+                ]
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "晚课",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周 [15-16节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "多周",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：29-31周 [3-4节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "序号",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周(1,2) [3-4节],31周 [5-6节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "备注",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周(实验) [3-4节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "单双",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-2周(单双周) [3-4节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          }
+        ]
+      ]
+    }
+  ],
+  "calendar": {
+    "rows": [
+      {
+        "label": "第1周",
+        "cells": [
+          {
+            "text": "09月06日",
+            "title": ""
+          },
+          {
+            "text": "09月07日",
+            "title": ""
+          },
+          {
+            "text": "09月09日",
+            "title": ""
+          },
+          {
+            "text": "09月09日",
+            "title": ""
+          },
+          {
+            "text": "09月10日",
+            "title": ""
+          },
+          {
+            "text": "09月11日",
+            "title": ""
+          },
+          {
+            "text": "09月12日",
+            "title": ""
+          }
+        ]
+      },
+      {
+        "label": "第31周",
+        "cells": []
+      }
+    ]
+  }
+}

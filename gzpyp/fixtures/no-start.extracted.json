@@ -1,0 +1,28 @@
+{
+ "source": "qz-jsxsd",
+ "pageUrl": "https://jiaowu.gzpyp.edu.cn/jsxsd/xskb/xskb_list.do",
+ "now": "2026-09-10",
+ "term": {
+  "code": "2026-2027-1",
+  "label": "2026-2027-1",
+  "guessed": true
+ },
+ "rows": [
+  {
+   "blocks": [
+    {
+     "day": 1,
+     "name": "高等数学",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-12(周)[01-02节]",
+     "rooms": [
+      "教1-101"
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": null
+}

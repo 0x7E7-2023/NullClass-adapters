@@ -3,7 +3,7 @@
   "key": "hnust",
   "name": "湖南科技大学",
   "initial": "H",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "上游 dezige131（MIT）；移植 0x7E7-2023",
   "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
   "loginUrl": "https://kdjw.hnust.edu.cn/",
@@ -13,6 +13,16 @@
   "parse": "parse.js",
   "allowHosts": [],
   "fixtures": [
+    {
+      "name": "合成用例：课表是 2025-2026-2、教学周历却是 2026 年 9 月开始的，不采用周历，开学日与总周数改推算并提醒",
+      "extracted": "fixtures/calendar-other-term.extracted.json",
+      "expected": "fixtures/calendar-other-term.expected.json"
+    },
+    {
+      "name": "合成用例：下拉框没有写明课表属于哪一学期，按显示的那一项导入并提醒核对",
+      "extracted": "fixtures/term-guessed.extracted.json",
+      "expected": "fixtures/term-guessed.expected.json"
+    },
     {
       "name": "合成用例：基本课表（无逗号前置单双、后置单双、缺教师缺教室、非夏季节次时间）",
       "extracted": "fixtures/basic.extracted.json",
@@ -44,14 +54,39 @@
       "expected": "fixtures/summer.expected.json"
     },
     {
-      "name": "合成用例：没选季节时按非夏季并提醒",
+      "name": "合成用例：没有节次标签时按行序当成第 1-2 节并提醒",
+      "extracted": "fixtures/row-index.extracted.json",
+      "expected": "fixtures/row-index.expected.json"
+    },
+    {
+      "name": "合成用例：教学周历第 1 周是周日 9 月 13 日，开学日取该周周日 9 月 13 日，总周数用周历的 18 周",
+      "extracted": "fixtures/calendar-sunday.extracted.json",
+      "expected": "fixtures/calendar-sunday.expected.json"
+    },
+    {
+      "name": "合成用例：教学周历第 1 周是周一 9 月 14 日，开学日回退到当周周日 9 月 13 日，总周数取周历的 24 周",
+      "extracted": "fixtures/calendar-total.extracted.json",
+      "expected": "fixtures/calendar-total.expected.json"
+    },
+    {
+      "name": "合成用例：教学周历第 1 周是周二 9 月 15 日，开学日回退到当周周日 9 月 13 日",
+      "extracted": "fixtures/calendar-tue.extracted.json",
+      "expected": "fixtures/calendar-tue.expected.json"
+    },
+    {
+      "name": "合成用例：教学周历第 1 周是周一 9 月 14 日，开学日回退到当周周日 9 月 13 日",
+      "extracted": "fixtures/calendar-mon.extracted.json",
+      "expected": "fixtures/calendar-mon.expected.json"
+    },
+    {
+      "name": "合成用例：没选季节、提取日在 9 月按夏季推定，第 5 节从 14:30 开始并提醒",
       "extracted": "fixtures/season-unset.extracted.json",
       "expected": "fixtures/season-unset.expected.json"
     },
     {
-      "name": "合成用例：没有节次标签时按行序当成第 1-2 节并提醒",
-      "extracted": "fixtures/row-index.extracted.json",
-      "expected": "fixtures/row-index.expected.json"
+      "name": "合成用例：没选季节、提取日 12 月 30 日按非夏季推定，第 5 节从 14:00 开始并提醒",
+      "extracted": "fixtures/season-unset-winter.extracted.json",
+      "expected": "fixtures/season-unset-winter.expected.json"
     }
   ]
 }

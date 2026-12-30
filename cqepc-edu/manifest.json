@@ -1,0 +1,114 @@
+{
+  "specVersion": 1,
+  "key": "cqepc-edu",
+  "name": "重庆电力高等专科学校",
+  "initial": "C",
+  "version": "1.0.0",
+  "author": "上游 16Mu（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://auth.cqepc.edu.cn/cas/login?service=http%3A%2F%2Fjwxt.cqepc.edu.cn%2Fjwglxt%2Fkbcx%2Fxskbcx_cxXskbcxIndex.html%3Fgnmkdm%3DN2151%26layout%3Ddefault",
+  "scheduleUrlHint": "https://jwxt.cqepc.edu.cn/jwglxt/kbcx/xskbcx_cxXskbcxIndex.html?gnmkdm=N2151&layout=default",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [
+    "jwxt.cqepc.edu.cn"
+  ],
+  "fixtures": [
+    {
+      "name": "合成用例：读不出的段单独丢 · 「第1节-第4节」是区间；坏段前后的单双标记不串到别的段；写明除第几周、停课的整条跳过；校历从周三排起往前回退到周一",
+      "extracted": "fixtures/partial-segments.extracted.json",
+      "expected": "fixtures/partial-segments.expected.json"
+    },
+    {
+      "name": "合成用例：校历第 1 周年份对、月份不对（第一学期却在 3 月）→ 开学日与周数都不采用",
+      "extracted": "fixtures/calendar-month.extracted.json",
+      "expected": "fixtures/calendar-month.expected.json"
+    },
+    {
+      "name": "合成用例：基本 · 节次时间与校历都取不到 → 本校 12 节表、开学日推算、总周数 20；单周、双周各一门；缺教师、缺教室各一门照常导入",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：周次各写法 · 「1-8周(单) 9-16周(双)」、「(单)1-8周(双)9-16周」、「1-16(单周)」、「1-9,11-16(双周)」整串末尾标记作用于所有段、「2-16 双周」、单周「3周」；校历 18 周",
+      "extracted": "fixtures/week-markers.extracted.json",
+      "expected": "fixtures/week-markers.expected.json"
+    },
+    {
+      "name": "合成用例：合并 · 1-2 与 3-4 首尾相接合并成 1-4 节；完全重复的 3-4 行只留一条；同节次的 1-8 与 9-16 周取并集",
+      "extracted": "fixtures/merge-consecutive.extracted.json",
+      "expected": "fixtures/merge-consecutive.expected.json"
+    },
+    {
+      "name": "合成用例：校历第 1 周是周三（2026-09-09）→ 开学日回退到当周周一 2026-09-07；校历 20 周",
+      "extracted": "fixtures/calendar-weekday.extracted.json",
+      "expected": "fixtures/calendar-weekday.expected.json"
+    },
+    {
+      "name": "合成用例：取不到校历与作息 · 课表最晚排到第 22 周 → 总周数抬到 22 并说明；第 13-14 节超出上游 12 节表 → 按课间 5 分钟、每节 45 分钟顺推补上",
+      "extracted": "fixtures/no-calendar-overweek.extracted.json",
+      "expected": "fixtures/no-calendar-overweek.expected.json"
+    },
+    {
+      "name": "合成用例：长课名 + 缺教师 / 缺教室 · 25 字课名截到 20 字并以「…」结尾；占位词「未知老师」当作缺教师；不丢课（teacher / location 为 null）",
+      "extracted": "fixtures/long-name-missing.extracted.json",
+      "expected": "fixtures/long-name-missing.expected.json"
+    },
+    {
+      "name": "合成用例：提醒溢出 · 共 21 条提醒 → 前 19 条照常，第 20 条为「另有 2 条核对提示未显示…」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    },
+    {
+      "name": "合成用例：节次时间重叠 → 说「有误」并回落本校 12 节；周次 28-32 → 第 31、32 周丢弃，总周数抬到 30；缺节次的一条点名跳过",
+      "extracted": "fixtures/period-bad-overweek.extracted.json",
+      "expected": "fixtures/period-bad-overweek.expected.json"
+    },
+    {
+      "name": "合成用例：校历第 1 周在 2027-03-01，不属于本学期 → 开学日与周数都不采用，只出这一条校历提醒",
+      "extracted": "fixtures/calendar-rejected.extracted.json",
+      "expected": "fixtures/calendar-rejected.expected.json"
+    },
+    {
+      "name": "合成用例：单双冲突 · 「1-16周(单双周)」同时写了单与双 → 按每周都上处理，并在提醒里计数",
+      "extracted": "fixtures/both-marks.extracted.json",
+      "expected": "fixtures/both-marks.expected.json"
+    },
+    {
+      "name": "合成用例：周次区间与末尾单双 · 异常周次跳过点名；校历 zcrq「第1周(起至止)」",
+      "extracted": "fixtures/week-ranges.extracted.json",
+      "expected": "fixtures/week-ranges.expected.json"
+    },
+    {
+      "name": "合成用例：节次连写与拆段 · 节次时间只给一部分、集中实践课、猜的学期；校历 zsmc 加 rq",
+      "extracted": "fixtures/sections-partial-periods.extracted.json",
+      "expected": "fixtures/sections-partial-periods.expected.json"
+    },
+    {
+      "name": "合成用例：校历周序号是中文数字（第一周、第十八周），从周日排起 → 开学日取其中的星期一",
+      "extracted": "fixtures/calendar-chinese.extracted.json",
+      "expected": "fixtures/calendar-chinese.expected.json"
+    },
+    {
+      "name": "合成用例：校历没有第 1 周那一行，只有第三周与第 18 周 → 按周序号反推",
+      "extracted": "fixtures/calendar-week3.extracted.json",
+      "expected": "fixtures/calendar-week3.expected.json"
+    },
+    {
+      "name": "合成用例：校历完全没有周序号、顺序打乱，相邻正好差 7 天 → 最早一行当第 1 周，总周数不从行数猜",
+      "extracted": "fixtures/calendar-unnumbered.extracted.json",
+      "expected": "fixtures/calendar-unnumbered.expected.json"
+    },
+    {
+      "name": "合成用例：校历没有周序号且相邻不差 7 天 → 如实说认不出第 1 周",
+      "extracted": "fixtures/calendar-unreadable.extracted.json",
+      "expected": "fixtures/calendar-unreadable.expected.json"
+    },
+    {
+      "name": "合成用例：括号备注里的单双周照用；「共 N 次/学时/周」只剥备注；「3,4节」不当周次；单独周数在全局单双下保留；空格分隔；坏的时间段单独丢并点名",
+      "extracted": "fixtures/week-notes.extracted.json",
+      "expected": "fixtures/week-notes.expected.json"
+    }
+  ]
+}

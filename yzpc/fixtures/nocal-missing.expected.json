@@ -1,0 +1,94 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "本次导入的是教务页面的当前学期：2026-2027 第2学期，请核对是不是要导入的学期。",
+    "没能判断校区，已先按瘦西湖校区的节次时间导入（共 11 节），如与学校实际不符请在学期管理里改。",
+    "教务没有给出这个学期的开始日期，已推算第 1 周从 2027 年 2 月 15 日开始，请在学期管理里核对成学校实际开学日。",
+    "教务没有给出学期周数，总周数暂按 20 周计算，如与实际不符请在学期管理里改。",
+    "有 1 个上课安排的数据不完整（缺课程名、周次或上课时间），没有导入，请反馈。"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027 第2学期",
+      "firstDay": "2027-02-15",
+      "totalWeeks": 20,
+      "periodTimes": [
+        {
+          "periodIndex": 1,
+          "start": "07:50",
+          "end": "08:35"
+        },
+        {
+          "periodIndex": 2,
+          "start": "08:45",
+          "end": "09:30"
+        },
+        {
+          "periodIndex": 3,
+          "start": "09:50",
+          "end": "10:35"
+        },
+        {
+          "periodIndex": 4,
+          "start": "10:45",
+          "end": "11:30"
+        },
+        {
+          "periodIndex": 5,
+          "start": "14:00",
+          "end": "14:45"
+        },
+        {
+          "periodIndex": 6,
+          "start": "14:55",
+          "end": "15:40"
+        },
+        {
+          "periodIndex": 7,
+          "start": "15:55",
+          "end": "16:40"
+        },
+        {
+          "periodIndex": 8,
+          "start": "16:50",
+          "end": "17:35"
+        },
+        {
+          "periodIndex": 9,
+          "start": "18:30",
+          "end": "19:15"
+        },
+        {
+          "periodIndex": 10,
+          "start": "19:25",
+          "end": "20:10"
+        },
+        {
+          "periodIndex": 11,
+          "start": "20:20",
+          "end": "21:05"
+        }
+      ],
+      "courses": [
+        {
+          "name": "程序设计",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 4,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 10,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

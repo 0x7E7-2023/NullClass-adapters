@@ -1,0 +1,16 @@
+{
+  "_note": "合成 fixture：不是真实抓取。周次交错：单周 1,3,5,7 成 ODD 段；2,3,4,6,8 拆成 ALL 2-4 与 EVEN 6-8；连堂 5-6 节合并。课程、教师、教室均为虚构，不含学号、姓名。只保证同样的输入永远得到同样的输出。",
+  "today": "2026-10-08",
+  "semester": {
+    "id": "1008",
+    "schoolYear": "2026-2027",
+    "rawName": "1",
+    "source": "page"
+  },
+  "campus": {
+    "key": "SXH",
+    "source": "auto"
+  },
+  "calendar": "<div>开始/结束日期： 2026-08-31 ~ 2027-01-15 (18)</div>",
+  "courseTable": "new CourseTable(); var unitCount = 11;\nvar actTeachers = [{id:1,name:\"郑老师\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"8001\", \"信号与系统(00D10010.01)\", \"1\", \"综合楼A(瘦西湖校区)\", \"01010101\", null, null, assistantName, \"\", \"\");\nindex = 0*unitCount+4;\nindex = 0*unitCount+5;\nvar actTeachers = [{id:2,name:\"何老师\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"8002\", \"微积分(00D10020.01)\", \"1\", \"综合楼B\", \"001110101\", null, null, assistantName, \"\", \"\");\nindex = 1*unitCount+0;"
+}

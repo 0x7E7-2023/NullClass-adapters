@@ -1,0 +1,16 @@
+{
+  "_note": "合成 fixture：不是真实抓取。页面无当前学期、按日期也找不到时取最近学年：没有学期日历，按 9 月 1 日所在周推算；教室名判断为高邮湖。课程、教师、教室均为虚构，不含学号、姓名。只保证同样的输入永远得到同样的输出。",
+  "today": "2026-10-08",
+  "semester": {
+    "id": "1006",
+    "schoolYear": "2025-2026",
+    "rawName": "1",
+    "source": "latest"
+  },
+  "campus": {
+    "key": "GYH",
+    "source": "auto"
+  },
+  "calendar": "",
+  "courseTable": "new CourseTable(); var unitCount = 12;\nvar actTeachers = [{id:1,name:\"杨老师\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"6001\", \"形势与政策\", \"1\", \"教学楼A(高邮湖校区)\", \"011111111111111111111\", null, null, assistantName, \"\", \"\");\nindex = 0*unitCount+0;\nindex = 0*unitCount+1;"
+}

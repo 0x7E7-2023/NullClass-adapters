@@ -1,0 +1,172 @@
+{
+  "source": "qz-jsxsd",
+  "pageUrl": "https://jwc.gdsspt.edu.cn/jsxsd/xskb/xskb_list.do",
+  "now": "2026-03-04",
+  "term": {
+    "code": "2025-2026-2",
+    "label": "2025-2026学年第二学期"
+  },
+  "rows": [
+    {
+      "blocks": [
+        {
+          "day": 1,
+          "name": "甲",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周[1-4,7-8节]",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第9-10节"
+        },
+        {
+          "day": 2,
+          "name": "乙",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周[1-3,5节]",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第9-10节"
+        },
+        {
+          "day": 3,
+          "name": "丙",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周[第1节-第4节]",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第9-10节"
+        },
+        {
+          "day": 4,
+          "name": "丁",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周[1节-4节]",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第9-10节"
+        },
+        {
+          "day": 5,
+          "name": "戊",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周[第01-02节]",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第9-10节"
+        },
+        {
+          "day": 6,
+          "name": "己",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周[0102节]",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第9-10节"
+        },
+        {
+          "day": 7,
+          "name": "庚",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周[1-2小节]",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第9-10节"
+        },
+        {
+          "day": 1,
+          "name": "辛",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周(01-02节)",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第9-10节"
+        },
+        {
+          "day": 2,
+          "name": "壬",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-4,7-8节"
+        },
+        {
+          "day": 3,
+          "name": "癸",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1节-第4节"
+        },
+        {
+          "day": 4,
+          "name": "子",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1节至第2节"
+        }
+      ]
+    }
+  ],
+  "calendar": {
+    "rows": [
+      {
+        "first": "1",
+        "dates": [
+          "2026年02月23日"
+        ]
+      },
+      {
+        "first": "18",
+        "dates": []
+      }
+    ]
+  }
+}

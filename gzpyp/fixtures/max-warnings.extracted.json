@@ -1,0 +1,177 @@
+{
+ "source": "qz-jsxsd",
+ "pageUrl": "https://jiaowu.gzpyp.edu.cn/jsxsd/xskb/xskb_list.do",
+ "now": "2026-09-10",
+ "term": {
+  "code": "x",
+  "label": "",
+  "guessed": true
+ },
+ "rows": [
+  {
+   "blocks": [
+    {
+     "day": 1,
+     "name": "正常课",
+     "teachers": [],
+     "weekText": "1-16周[01-02节]",
+     "rooms": []
+    },
+    {
+     "day": 2,
+     "name": "",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周[01-02节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 2,
+     "name": "缺周次",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 2,
+     "name": "缺节次",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 3,
+     "name": "零周",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "0周[01-02节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 3,
+     "name": "反写",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "8-1周[01-02节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 3,
+     "name": "怪字",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "怪[01-02节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 3,
+     "name": "停课",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周停[01-02节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 3,
+     "name": "超周",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "31周[01-02节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 3,
+     "name": "超节",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周[20节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 4,
+     "name": "坏段",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周,0周[01-02节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 5,
+     "name": "截周",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-31周[13-14节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 6,
+     "name": "单双",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周(单双周)[01-02节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 7,
+     "name": "年级",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周(2024级)[01-02节]",
+     "rooms": [
+      "教1-101"
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": null,
+ "dayUnsure": true,
+ "outside": [
+  "备注课"
+ ],
+ "floating": [
+  "军训"
+ ],
+ "spanned": [
+  "正常课"
+ ]
+}

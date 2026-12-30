@@ -1,0 +1,196 @@
+{
+  "source": "qz-jsxsd-juwp",
+  "pageUrl": "https://jiaowu.juwp.edu.cn:81/jsxsd/xskb/xskb_list.do",
+  "now": "2026-10-20",
+  "loginTitle": false,
+  "loginForm": false,
+  "term": {
+    "code": "2026-2027-1",
+    "label": "2026-2027-1"
+  },
+  "tables": [
+    {
+      "head": [
+        [
+          {
+            "text": "",
+            "col": 0,
+            "colSpan": 1
+          },
+          {
+            "text": "星期一",
+            "col": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "星期二",
+            "col": 2,
+            "colSpan": 1
+          },
+          {
+            "text": "星期三",
+            "col": 3,
+            "colSpan": 1
+          },
+          {
+            "text": "星期四",
+            "col": 4,
+            "colSpan": 1
+          },
+          {
+            "text": "星期五",
+            "col": 5,
+            "colSpan": 1
+          },
+          {
+            "text": "星期六",
+            "col": 6,
+            "colSpan": 1
+          },
+          {
+            "text": "星期日",
+            "col": 7,
+            "colSpan": 1
+          }
+        ]
+      ],
+      "body": [
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "高等数学",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-16周 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          }
+        ],
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "体育",
+                "details": [
+                  "老师：暂无教师",
+                  "地点：()",
+                  "时间：1-8周 [3-4节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          }
+        ]
+      ]
+    }
+  ],
+  "calendar": null
+}

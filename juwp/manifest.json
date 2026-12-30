@@ -1,0 +1,156 @@
+{
+  "specVersion": 1,
+  "key": "juwp",
+  "name": "江西水利电力大学",
+  "initial": "J",
+  "version": "1.0.0",
+  "author": "上游 江西水利电力大学校学生会（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://jiaowu.juwp.edu.cn:81/sso.jsp",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表：跨两行的格子、一格两门课、连写节次，第 1 周周一只写日号、开学日 2026-09-07 且不误报",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：第二学期周历只有 03月01日 带月份、开学日 2026-02-23；两种前置单双、连写节次、带空格的周次区间、末尾单周只管最后一段、空行与整行备注",
+      "extracted": "fixtures/term2-calendar.extracted.json",
+      "expected": "fixtures/term2-calendar.expected.json"
+    },
+    {
+      "name": "合成用例：周次各写法（单双周前后缀、括号单双、第N-第M周、1,3,5-7周混排、单周）",
+      "extracted": "fixtures/week-forms.extracted.json",
+      "expected": "fixtures/week-forms.expected.json"
+    },
+    {
+      "name": "合成用例：周次边界：超 30 周截掉、第 0 周整条跳过并点名、单双同写、括号序号与组号不当周次、总周数被课表抬到 30",
+      "extracted": "fixtures/week-edge.extracted.json",
+      "expected": "fixtures/week-edge.expected.json"
+    },
+    {
+      "name": "合成用例：同课合并（同周相邻节次并成一段，只有部分周相邻的不扩到整学期，同名不同教师分开）",
+      "extracted": "fixtures/merge-partial.extracted.json",
+      "expected": "fixtures/merge-partial.expected.json"
+    },
+    {
+      "name": "合成用例：教学周历取不到（开学日按最近周一推算并提醒，总周数按 20 周，教师占位词与地点「()」留空）",
+      "extracted": "fixtures/no-calendar.extracted.json",
+      "expected": "fixtures/no-calendar.expected.json"
+    },
+    {
+      "name": "合成用例：节次超出内置表：第 1 周从星期日排起时取当周星期一、非连续节次、第 12-14 节顺推、第 15 节起越界提醒",
+      "extracted": "fixtures/period-extend.extracted.json",
+      "expected": "fixtures/period-extend.expected.json"
+    },
+    {
+      "name": "合成用例：长课名截到 20 字：没有上课时间、写法认不出、第 0 周各一条提醒",
+      "extracted": "fixtures/long-name.extracted.json",
+      "expected": "fixtures/long-name.expected.json"
+    },
+    {
+      "name": "合成用例：上游能认的写法（[周] 括号、周次前带节次、整段括号、每周、尾随星期、共N周、节次空格）与一条时间里只丢超周的那一段",
+      "extracted": "fixtures/upstream-forms.extracted.json",
+      "expected": "fixtures/upstream-forms.expected.json"
+    },
+    {
+      "name": "合成用例：午休与备注行跳过、少一格的行按页面位置导入并提醒、「第一周」标签、第 1 周从周三起回退到周一",
+      "extracted": "fixtures/odd-rows.extracted.json",
+      "expected": "fixtures/odd-rows.expected.json"
+    },
+    {
+      "name": "合成用例：周历标题写着别的学期时不采用，推算开学日",
+      "extracted": "fixtures/calendar-other-term.extracted.json",
+      "expected": "fixtures/calendar-other-term.expected.json"
+    },
+    {
+      "name": "合成用例：周历标题没写学期、第 1 周日期不在第二学期时不采用",
+      "extracted": "fixtures/calendar-other-date.extracted.json",
+      "expected": "fixtures/calendar-other-date.expected.json"
+    },
+    {
+      "name": "合成用例：第三学期 8 月开学归学年后一年",
+      "extracted": "fixtures/summer-term.extracted.json",
+      "expected": "fixtures/summer-term.expected.json"
+    },
+    {
+      "name": "合成用例：没有星期表头、每行 7 个课程格时按周一到周日",
+      "extracted": "fixtures/no-header.extracted.json",
+      "expected": "fixtures/no-header.expected.json"
+    },
+    {
+      "name": "合成用例：周次带说明文字照常导入、括号里的单双保留、写明有几周不上的整条跳过、提醒引用页面原文",
+      "extracted": "fixtures/week-notes.extracted.json",
+      "expected": "fixtures/week-notes.expected.json"
+    },
+    {
+      "name": "合成用例：表头只写周一到周五、后两列空白时照常导入，周六的课提醒是推断的",
+      "extracted": "fixtures/partial-header.extracted.json",
+      "expected": "fixtures/partial-header.expected.json"
+    },
+    {
+      "name": "合成用例：表头重复两行时照常导入",
+      "extracted": "fixtures/double-header.extracted.json",
+      "expected": "fixtures/double-header.expected.json"
+    },
+    {
+      "name": "合成用例：星期日右边多一列备注时整表照常导入，那一列里的课点名",
+      "extracted": "fixtures/remark-column.extracted.json",
+      "expected": "fixtures/remark-column.expected.json"
+    },
+    {
+      "name": "合成用例：行头是没有标记的普通格子时照常导入",
+      "extracted": "fixtures/plain-row-head.extracted.json",
+      "expected": "fixtures/plain-row-head.expected.json"
+    },
+    {
+      "name": "合成用例：第三学期周历从 5 月 31 日周日排起，取 6 月 1 日并采用",
+      "extracted": "fixtures/season3-sunday.extracted.json",
+      "expected": "fixtures/season3-sunday.expected.json"
+    },
+    {
+      "name": "合成用例：标题行横跨整表、下面只写周一到周五时按列号定星期",
+      "extracted": "fixtures/title-row.extracted.json",
+      "expected": "fixtures/title-row.expected.json"
+    },
+    {
+      "name": "合成用例：表头有时段、节次两列、行头是普通格子时星期日的课不丢",
+      "extracted": "fixtures/two-label-cols.extracted.json",
+      "expected": "fixtures/two-label-cols.expected.json"
+    },
+    {
+      "name": "合成用例：表头从周六排起只写 6 天时按表头文字定星期",
+      "extracted": "fixtures/saturday-first.extracted.json",
+      "expected": "fixtures/saturday-first.expected.json"
+    },
+    {
+      "name": "合成用例：「每周三」和节次后的说明不算丢段；节次后的「(单)」按单周",
+      "extracted": "fixtures/time-extras.extracted.json",
+      "expected": "fixtures/time-extras.expected.json"
+    },
+    {
+      "name": "合成用例：表头角格比正文节次列少时按第一门课是周一导入，并提醒核对星期",
+      "extracted": "fixtures/short-corner.extracted.json",
+      "expected": "fixtures/short-corner.expected.json"
+    },
+    {
+      "name": "合成用例：表头每天占两列时两列都算那一天",
+      "extracted": "fixtures/two-cols-per-day.extracted.json",
+      "expected": "fixtures/two-cols-per-day.expected.json"
+    },
+    {
+      "name": "合成用例：表头有字但认不出星期时按列序导入并提醒核对星期",
+      "extracted": "fixtures/unknown-head.extracted.json",
+      "expected": "fixtures/unknown-head.expected.json"
+    },
+    {
+      "name": "合成用例：提醒溢出 20 条：共 22 类提醒，前 19 条照常，第 20 条写成「另有 3 条」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    }
+  ]
+}

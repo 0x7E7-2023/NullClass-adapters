@@ -1,0 +1,16 @@
+{
+  "_note": "合成 fixture：不是真实抓取。教务周数 31 超过 30；一门课周次全在第 31-32 周；学期按今天日期选。",
+  "today": "2026-10-08",
+  "semester": {
+    "id": "1",
+    "schoolYear": "2026-2027",
+    "rawName": "1",
+    "source": "date"
+  },
+  "campus": {
+    "key": "SXH",
+    "source": "default"
+  },
+  "calendar": "开始/结束日期： 2026-08-31 ~ 2027-04-04 (31)",
+  "courseTable": "new CourseTable(); var unitCount = 11;\nvar actTeachers = [{name:\"甲老师\"}];\nactivity = new TaskActivity(\"\", actTeacherName.join(','), \"\", \"长学期课\", \"\", \"综合楼\", \"011\", \"\");\nindex = 0*unitCount+0;\nvar actTeachers = [{name:\"乙老师\"}];\nactivity = new TaskActivity(\"\", actTeacherName.join(','), \"\", \"返校实践\", \"\", \"综合楼\", \"000000000000000000000000000000011\", \"\");\nindex = 1*unitCount+0;\n"
+}

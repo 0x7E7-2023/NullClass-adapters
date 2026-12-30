@@ -3,7 +3,7 @@
   "key": "cqu",
   "name": "重庆大学",
   "initial": "C",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "author": "上游 茵符草（MIT）；移植 0x7E7-2023",
   "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
   "loginUrl": "https://my.cqu.edu.cn/",
@@ -15,6 +15,11 @@
     "my.cqu.edu.cn"
   ],
   "fixtures": [
+    {
+      "name": "合成用例：开学日带时区 · 2026-09-06T16:00:00.000+00:00 是北京时间 9 月 7 日零点，第 1 周从 2026-09-07 开始（与基本用例结果相同）",
+      "extracted": "fixtures/start-timezone.extracted.json",
+      "expected": "fixtures/start-timezone.expected.json"
+    },
     {
       "name": "合成用例：基本 · 学期名用学年 + 学期代号拼；开学日是周一；总周数用教务的 maxWeek；节次时间用教务的 classPeriodVOS；连堂与单节、「1-2」与「5」两种写法、单双周位串、缺教师、地点写「待定」、完全重复的行",
       "extracted": "fixtures/basic.extracted.json",

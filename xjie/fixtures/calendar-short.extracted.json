@@ -1,0 +1,101 @@
+{
+  "_note": "合成数据",
+  "now": "2026-09-12",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027学年第一学期",
+    "source": "select-selected"
+  },
+  "calendar": {
+    "weeks": [
+      {
+        "week": 1,
+        "dates": [
+          "2026年09月07日"
+        ]
+      },
+      {
+        "week": 16,
+        "dates": [
+          "2026年12月21日"
+        ]
+      }
+    ]
+  },
+  "rows": [
+    [
+      {
+        "text": "节次",
+        "parts": []
+      },
+      {
+        "text": "星期一",
+        "parts": []
+      },
+      {
+        "text": "星期二",
+        "parts": []
+      },
+      {
+        "text": "星期三",
+        "parts": []
+      },
+      {
+        "text": "星期四",
+        "parts": []
+      },
+      {
+        "text": "星期五",
+        "parts": []
+      },
+      {
+        "text": "星期六",
+        "parts": []
+      },
+      {
+        "text": "星期日",
+        "parts": []
+      }
+    ],
+    [
+      {
+        "text": "第1-2节",
+        "parts": []
+      },
+      {
+        "text": "",
+        "parts": [
+          "高等数学<br><font title=\"教师\">王丽</font><br><font title=\"周次(节次)\">1-18(周)[01-02节]</font><br><font title=\"教室\">教101</font>"
+        ]
+      },
+      {
+        "text": "",
+        "parts": [
+          "形势与政策<br><font title=\"教师\">王丽</font><br><font title=\"周次(节次)\">0-16(周)[01-02节]</font><br><font title=\"教室\">教102</font>"
+        ]
+      },
+      {
+        "text": "",
+        "parts": [
+          "军事理论<br><font title=\"教师\">王丽</font><br><font title=\"周次(节次)\">1-x6(周)[01-02节]</font><br><font title=\"教室\">教103</font>"
+        ]
+      },
+      {
+        "text": "",
+        "parts": []
+      },
+      {
+        "text": "",
+        "parts": []
+      },
+      {
+        "text": "",
+        "parts": []
+      },
+      {
+        "text": "",
+        "parts": []
+      }
+    ]
+  ]
+}

@@ -1,0 +1,12 @@
+{
+  "_note": "合成数据，不是真实抓取。",
+  "source": "ucass-timetable",
+  "pageUrl": "https://ut.ucass.edu.cn/Student/CourseTimetable/MyCourseTimeTable.aspx",
+  "now": "2026-09-16",
+  "term": { "code": "2026-2027-1", "name": "2026-2027学年第一学期" },
+  "rows": [
+    { "name": "形势与政策", "text": "1-8周,星期四,09:45-10:30 待定" },
+    { "name": "军事理论", "text": "1-16周,星期二,10:35-11:20 未知" },
+    { "name": "大学体育", "text": "1-16周,星期五,08:00-08:45 教二 暂无" }
+  ]
+}

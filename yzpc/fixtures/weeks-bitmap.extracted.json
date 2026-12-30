@@ -1,0 +1,16 @@
+{
+  "_note": "合成 fixture：不是真实抓取。周次写法：单周、双周、1-3,5 混排、超 30 周（25-35 只保留 25-30）；英文学期日历周数 20，超出时抬高到 30。课程、教师、教室均为虚构，不含学号、姓名。只保证同样的输入永远得到同样的输出。",
+  "today": "2026-10-08",
+  "semester": {
+    "id": "1002",
+    "schoolYear": "2026-2027",
+    "rawName": "1",
+    "source": "page"
+  },
+  "campus": {
+    "key": "GYH",
+    "source": "auto"
+  },
+  "calendar": "<div>开始/结束日期： Aug 31, 2026~Jan 15, 2027 (20)</div>",
+  "courseTable": "new CourseTable(); var unitCount = 11;\nvar actTeachers = [{id:1,name:\"王五\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"2001\", \"心理学\", \"1\", \"致远楼\", \"00000001\", null, null, assistantName, \"\", \"\");\nindex = 0*unitCount+0;\nvar actTeachers = [{id:2,name:\"赵六\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"2002\", \"数据结构\", \"1\", \"综合楼201\", \"01010101010101010000\", null, null, assistantName, \"\", \"\");\nindex = 1*unitCount+0;\nvar actTeachers = [{id:3,name:\"钱七\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"2003\", \"英语口语\", \"1\", \"外语楼105(高邮湖校区)\", \"00101010101010101000\", null, null, assistantName, \"\", \"\");\nindex = 2*unitCount+1;\nvar actTeachers = [{id:4,name:\"孙八\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"2004\", \"高等数学B\", \"1\", \"博学楼A301\", \"011101\", null, null, assistantName, \"\", \"\");\nindex = 3*unitCount+3;\nvar actTeachers = [{id:5,name:\"未知教师\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"2005\", \"体育\", \"1\", \"操场\", \"000000000000000000000000011111111111\", null, null, assistantName, \"\", \"\");\nindex = 4*unitCount+4;"
+}

@@ -2,7 +2,7 @@
     // 湖南科技大学（强智 · 高校综合管理教务系统 /jsxsd/）课表解析
     // 移植自 shiguang_warehouse 的 HNUST/HNUST_01.js（MIT，上游作者 dezige131）
     //   https://github.com/XingHeYuZhuan/shiguang_warehouse
-    // 上游快照 7c9e190；本校脚本 80e30cf（2026-09-23；任务卡写 03d161a，对不上）。
+    // 上游快照 6e802a4（1.0.1 跟进，原 7c9e190）；本校脚本提交 06b764c（2026-12-23）。
     // 模板是已审计的 zsc。上游读表格 id timetable 里 div.kbcontent：课程名取第一个文本节点，
     // font[title=教师] / font[title=教室] / font[title=周次(节次)] 取教师、教室、周次。
     // 没有方括号节次时，上游用行号推「第 1 行是 1-2 节」。开学日期上游没取。节次时间是写死的 10 节，分夏季和非夏季。
@@ -17,12 +17,16 @@
     //   ⑤ 只去掉完全相同的重复块（同一节的重复行不会叠成两门）；
     //   ⑥ 没课名 / 没周次 / 没节次 / 节次超范围的块计数并点名，课名截到 20 字；
     //   ⑦ 教师 / 教室拿不到就留空。「未知」「待定」不当真名，按类型汇总提醒；
-    //   ⑧ 节次时间用上游写死的 10 节。season 为 1 用夏季，为 0 用非夏季，没有选择就用非夏季并提醒。超出的按占位补上；
+    //   ⑧ 节次时间用上游写死的 10 节。season 为 1 用夏季，为 0 用非夏季，没有选择按提取日定并提醒。超出的按占位补上；
     //   ⑨ 学期取下拉框选中项，不弹窗；
-    //   ⑩ 上游不取开学日期和总周数：开学日期按提取日所在周的周一推算，总周数没有更晚的课就按 20 周，都要提醒。
+    //   ⑩ 开学日期与总周数：有教学周历（calendar）时，开学日取第 1 周的周日（本校一周从周日开始，不是周日就往前回退），
+    //      总周数取周历最大周次，课表最晚周更晚时抬高并提醒（上限 30）；取不到周历时开学日按提取日所在周的周日推算、
+    //      总周数按 20 周，都要提醒。周历里的总周数优先（不因为低于 20 就抬到 20），课表最晚周更晚时才抬高；
+    //   ⑪ 没有确认季节时按提取日定（5 月 6 日至 10 月 7 日为夏季），并提醒；1.0.0 一律按非夏季。
     //
     // 输入是 extract.js 交出来的原始结构（纯函数，运行时没有页面）：
-    //   { source, pageUrl, now: "2026-09-16", term: { code, name }, season: 0 或 1 或 null, cols: 8,
+    //   { source, pageUrl, now: "2026-09-16", term: { code, name }, season: 0 或 1 或 null,
+    //     calendar: null 或 { weeks: [ { week: "1", title: "2026年09月13日" } ] }, cols: 8,
     //     rows: [ [ { col, span, text, parts: [原始 HTML] } ] ] }
     var data = JSON.parse(__ncInput);
     var rows;
@@ -40,8 +44,11 @@
         '14:30-15:15', '15:25-16:10', '16:30-17:15', '17:25-18:10',
         '19:30-20:15', '20:25-21:10'
     ];
-    var seasonSummer = data.season === 1;
     var seasonUnset = data.season !== 0 && data.season !== 1;
+    // 没有确认季节：按提取日定（与提问的默认项一致），并在 warnings 里说明
+    var nowMd = /^\d{4}-(\d{1,2})-(\d{1,2})/.exec(String(data.now || ''));
+    var seasonByDate = !!nowMd && isSummerDay(Number(nowMd[1]), Number(nowMd[2]));
+    var seasonSummer = seasonUnset ? seasonByDate : data.season === 1;
     var SLOT_TIMES = seasonSummer ? SUMMER_TIMES : NON_SUMMER_TIMES;
     var PERIOD_COUNT = SLOT_TIMES.length;
 
@@ -152,12 +159,13 @@
         return date.getFullYear() + '-' + pad2(date.getMonth() + 1) + '-' + pad2(date.getDate());
     }
 
-    // 某个日期所在那一周的周一。不用 Date.parse：Rhino 对 ISO 串的支持不齐。
-    function mondayOf(isoDate) {
+    // 某个日期所在那一周的周日（含当天往前回退）。本校一周从周日开始（移植手册 §4.3：firstDay 取第 1 周的周日）。
+    // 不用 Date.parse：Rhino 对 ISO 串的支持不齐。
+    function sundayOnOrBefore(isoDate) {
         var m = /^(\d{4})-(\d{1,2})-(\d{1,2})/.exec(clean(isoDate));
         if (!m) return null;
         var day = new Date(Number(m[1]), Number(m[2]) - 1, Number(m[3]));
-        var back = (day.getDay() + 6) % 7;
+        var back = day.getDay();
         return isoOf(new Date(day.getFullYear(), day.getMonth(), day.getDate() - back));
     }
 
@@ -385,6 +393,8 @@
         text = text.replace(/([0-9])\s*周?\s*[（(]([单双])周?[)）](?=\s*[0-9])/g, '$1$2,');
         // 区间分隔符先归一：全角波浪、全角减、数学减、en dash、em dash、ASCII ~、以及「至 / 到」一律当 '-' 使。
         text = text.replace(/[～－−–—~至到]/g, '-');
+        // 「第1周第3周」「1-8周10-16周」连着写：后一段自己也写了「周」才补分隔，免得两段数字粘成一个
+        text = text.replace(/周(?=\s*第?\s*[0-9]+\s*周?\s*(?:-\s*第?\s*[0-9]+\s*)?(?:\(\s*周\s*\)|周))/g, '周,');
         // 区间终点前的「第」（「第1-第8周」）：去掉，否则会被拆成两个单周
         text = text.replace(/-\s*第\s*/g, '-');
         // 区间两端的空白吃掉（"1 - 16 周"）
@@ -583,6 +593,51 @@
             }
         }
         return width;
+    }
+
+    // 5 月 6 日至 10 月 7 日为夏季（与 extract.js 的默认项一致）
+    function isSummerDay(m, d) {
+        return (m === 5 && d >= 6) || (m > 5 && m < 10) || (m === 10 && d <= 7);
+    }
+
+    // 教学周历第 1 周的日期（"2026年09月13日"）→ 第 1 周的周日（含当天，周一到周六回退到那一周的周日）。取不到返回 null。
+    function calendarStartOf(calendar) {
+        var weeks = calendar && calendar.weeks ? calendar.weeks : [];
+        for (var i = 0; i < weeks.length; i++) {
+            if (Number(clean(weeks[i].week)) !== 1) continue;
+            var m = /^(\d{4})年(\d{1,2})月(\d{1,2})/.exec(clean(weeks[i].title));
+            if (!m) return null;
+            var y = Number(m[1]);
+            var mo = Number(m[2]);
+            var dy = Number(m[3]);
+            var day = new Date(y, mo - 1, dy);
+            if (day.getFullYear() !== y || day.getMonth() !== mo - 1 || day.getDate() !== dy) return null;
+            return sundayOnOrBefore(isoOf(day));
+        }
+        return null;
+    }
+
+    // 周历第 1 周的日期与课表学期对得上吗：-1 在前一年份 8–10 月，-2 在后一年份 1–4 月，-3 在后一年份 6–8 月
+    // （教务没录入某学期的周历时，可能返回别的学期）。学期代码认不出时不拦
+    function calendarFitsTerm(iso, code) {
+        var t = /^(\d{4})-(\d{4})-([123])$/.exec(clean(code));
+        if (!t) return true;
+        var year = iso.substring(0, 4);
+        var month = Number(iso.substring(5, 7));
+        if (t[3] === '1') return year === t[1] && month >= 8 && month <= 10;
+        if (t[3] === '2') return year === t[2] && month >= 1 && month <= 4;
+        return year === t[2] && month >= 6 && month <= 8;
+    }
+
+    // 教学周历里的最大周次；取不到返回 0
+    function calendarTotalOf(calendar) {
+        var weeks = calendar && calendar.weeks ? calendar.weeks : [];
+        var max = 0;
+        for (var i = 0; i < weeks.length; i++) {
+            var n = Number(clean(weeks[i].week));
+            if (n === Math.floor(n) && n >= 1 && n > max) max = n;
+        }
+        return max;
     }
 
     // 「2026-2027-1」→「2026-2027学年第一学期」（教务只给了学期代码时用它）
@@ -885,8 +940,12 @@
         });
     }
 
-    // 本校上游不取教学周历。开学日期按提取日所在周的周一推算，总周数没有更晚的课就按 20 周。
-    var wantedWeeks = Math.max(FALLBACK_TOTAL_WEEKS, maxWeek);
+    // 总周数：校历有就用校历，否则 20 周；课表最晚周更晚时抬高（上限 30，见下面的提醒）。
+    var calStart = calendarStartOf(data.calendar);
+    var calOther = !!calStart && !calendarFitsTerm(calStart, term.code);
+    if (calOther) calStart = null;
+    var calTotal = calOther ? 0 : calendarTotalOf(data.calendar);
+    var wantedWeeks = Math.max(calTotal || FALLBACK_TOTAL_WEEKS, maxWeek);
     var totalWeeks = Math.min(wantedWeeks, MAX_WEEK);
 
     // 节次时间：内置 10 节 + 占位（课表里出现更晚的节次时）。不补的话那些课会画到课表外面去。
@@ -903,10 +962,10 @@
     if (!data.now) throw new Error('无法确定今天的日期，无法推算开学日期，请重新导入');
     var termName = clean(term.name) || termNameFromCode(term.code);
 
-    // 开学日期：教务页面上没有。按提取时刻推算最近的周一，必须说清楚，否则「现在第几周」会悄悄错掉。
-    var firstDay = mondayOf(data.now);
+    // 开学日期：优先教学周历（第 1 周所在周的周日）；取不到按提取时刻推算所在周的周日，必须说清楚，否则「现在第几周」会悄悄错掉。
+    var firstDay = calStart || sundayOnOrBefore(data.now);
     if (!firstDay) throw new Error('无法确定今天的日期，无法推算开学日期，请重新导入');
-    pushWarning('开学日期教务页面上没有，已按最近的周一（' + firstDay + '）推算，请在「学期管理」里核对');
+    if (!calStart) pushWarning((calOther ? '教务给出的教学周历是别的学期的，没有采用，开学日期' : '开学日期教务页面上没有，') + '已按提取当天所在周的周日（' + firstDay + '）推算，请在「学期管理」里核对');
 
     // ---- 逐条说清楚推算 / 假定 / 丢弃的东西（规范 §4 的 warnings）------------------------
     if (!termName) {
@@ -918,14 +977,26 @@
         pushWarning('课表页上找不到「学年学期」下拉框，无法确认这张课表是哪一学期，学期名是「' +
             clipText(termName, MAX_NAME_IN_WARNING) + '」，请核对是否是要导入的那一学期');
     }
-    if (seasonUnset) {
-        pushWarning('没有确认夏季或非夏季节次时间，已按非夏季（第 5 节 14:00 上课）导入。如果学校现在用的是夏季时间，请到「学期管理」里改上下课时间');
+    if (term.guessed === true) {
+        pushWarning('课表页没有写明这张课表属于哪一学期，已按下拉框里显示的「' +
+            clipText(termName, MAX_NAME_IN_WARNING) + '」导入，学期不对的话开学日期也会错，请在「学期管理」里核对');
     }
+    // 每次都提醒换季（不论选了、取消了还是问不了）：5 月 6 日、10 月 8 日换季，届时要到「学期管理」改上下课时间
+    var seasonName = seasonSummer ? '夏季（第 5 节 14:30 上课）' : '非夏季（第 5 节 14:00 上课）';
+    pushWarning((seasonUnset
+        ? '没有确认夏季或非夏季节次时间，已按提取当天的日期推定为' + seasonName + '导入。'
+        : '已按你选的' + seasonName + '导入。') +
+        '学校每年 5 月 6 日和 10 月 8 日换季，换季那天请到「学期管理」改上下课时间');
     if (wantedWeeks > MAX_WEEK) {
         pushWarning('学期总周数算出来是 ' + wantedWeeks + ' 周，超过了上限 ' + MAX_WEEK +
             ' 周，已按 ' + MAX_WEEK + ' 周计，请在「学期管理」里核对');
     }
-    if (maxWeek > FALLBACK_TOTAL_WEEKS) {
+    if (calTotal) {
+        if (maxWeek > calTotal) {
+            pushWarning('课表里有到第 ' + maxWeek + ' 周的课，比教学周历的 ' + calTotal + ' 周还多，已把总周数抬到 ' +
+                totalWeeks + ' 周，请在「学期管理」里核对');
+        }
+    } else if (maxWeek > FALLBACK_TOTAL_WEEKS) {
         pushWarning('教务没有给出学期总周数，课表里有到第 ' + maxWeek + ' 周的课，已按 ' + totalWeeks +
             ' 周计，请在「学期管理」里核对');
     } else {

@@ -232,6 +232,8 @@
         if (!cleaned) return [];
         cleaned = cleaned.replace(/\s*[-～－−–—~至到]\s*/g, '-');
         cleaned = fullWidthToHalf(cleaned);
+        // 「第1周第3周」「1-8周10-16周」连着写：后一段自己也写了「周」才补分隔，免得两段数字粘成一个
+        cleaned = cleaned.replace(/周(?=\s*第?\s*[0-9]+\s*周?\s*(?:-\s*第?\s*[0-9]+\s*)?(?:\(\s*周\s*\)|周))/g, '周,');
         // 混在周次里的节次（「第3-4节,1-16周」）整段摘除
         cleaned = cleaned.replace(/第?\s*[0-9]+\s*(?:-\s*[0-9]+\s*)?节/g, ',');
         // 只剥「共 N 周」备注本身，不吞后面的真实周次
@@ -274,6 +276,8 @@
         cleaned = cleaned.replace(/周/g, '');
         cleaned = cleaned.replace(/第\s*(?=[0-9])/g, '');
         cleaned = cleaned.replace(/-\s*第\s*/g, '-');
+        // 「1 周-16周」去掉「周」后剩「1 -16」，连回区间；横线后是三位数或跟着别的字（「3 周-101教室」）的是备注，不连
+        cleaned = cleaned.replace(/([0-9])\s+-\s*(?=[0-9]{1,2}(?:[\s,单双]|$))/g, '$1-');
 
         var tokens = cleaned.replace(/\s+/g, ',').split(/[,]+/);
         var segments = [];
@@ -320,6 +324,7 @@
                     start = end;
                     end = swap;
                 }
+                if (end > 999) { droppedWeeks++; if (start > MAX_WEEK) continue; end = MAX_WEEK; }   // 多半是数字粘在一起了，不逐周数
                 for (var week = start; week <= end; week++) {
                     if (onlyOdd && week % 2 === 0) continue;
                     if (onlyEven && week % 2 === 1) continue;
@@ -725,16 +730,16 @@
 
     var mismatchCourses = {};
     var mismatchSamples = [];
-    if (periodTimes !== null) {
-        for (var ct = 0; ct < customTimeChecks.length; ct++) {
-            var chk = customTimeChecks[ct];
-            var sSlot = periodTimes[chk.startPeriod - 1];
-            var eSlot = periodTimes[chk.endPeriod - 1];
-            if (sSlot && eSlot && (sSlot.start !== chk.start || eSlot.end !== chk.end)) {
-                mismatchCourses['m' + chk.name] = true;
-                if (mismatchSamples.length < 3 && mismatchSamples.indexOf(chk.name) < 0) {
-                    mismatchSamples.push(chk.name);
-                }
+    // 没认出校区时应用按默认节次时间显示，就拿默认表核对
+    var checkTimes = periodTimes || DEFAULT_PERIOD_TIMES;
+    for (var ct = 0; ct < customTimeChecks.length; ct++) {
+        var chk = customTimeChecks[ct];
+        var sSlot = checkTimes[chk.startPeriod - 1];
+        var eSlot = checkTimes[chk.endPeriod - 1];
+        if (sSlot && eSlot && (sSlot.start !== chk.start || eSlot.end !== chk.end)) {
+            mismatchCourses['m' + chk.name] = true;
+            if (mismatchSamples.length < 3 && mismatchSamples.indexOf(chk.name) < 0) {
+                mismatchSamples.push(chk.name);
             }
         }
     }
@@ -796,7 +801,7 @@
 
     var mismatchCount = countKeys(mismatchCourses);
     if (mismatchCount > 0) {
-        warn('有 ' + mismatchCount + ' 门课的自定上下课时间与所选校区节次时间不一致（例如 ' + sampleText(mismatchSamples) + '），已按节次导入，请在「编辑课程」里核对');
+        warn('有 ' + mismatchCount + ' 门课的自定上下课时间与' + (matchedCampus ? '所选校区' : '默认') + '节次时间不一致（例如 ' + sampleText(mismatchSamples) + '），已按节次导入，请在「编辑课程」里核对');
     }
 
     if (missing.name > 0) {

@@ -3,7 +3,7 @@
     //
     // 移植自 shiguang_warehouse 的 GDOU/gdou2.js（与 gdou.js 逻辑一致；本文件除这段文件头外与 jw-adapters/gdou/parse.js 逐字相同，以后跟进上游一处改两件）
     //   https://github.com/XingHeYuZhuan/shiguang_warehouse  （MIT，作者 Mccurtain）
-    //   上游快照 e15c6274ac347c9642da890504651a9b4e374391（2026-10-26 拉取；首次移植时的快照是 19a65bf）
+    //   上游快照 6e802a4（2026-12-28；1.1.2 跟进，原快照 e15c6274ac347c9642da890504651a9b4e374391）
     //   本校脚本 gdou2.js 由 3976cfa 新增（2026-10-25，PR #892，作者 Mccurtain，上游版本号 1.0）
     //   同目录的阳江校区脚本 gdouyj.js / gdouyj2.js 不在本件范围内
     //
@@ -11,11 +11,9 @@
     // 取数全部在 extract.js 里，交出来的是教务行对象里 parse 用得到的字段（kbList / sjkList），外加学期周次校历。
     //
     // 移植改动（按移植手册 §4 与本批检查表逐条对照）：
-    //   ① 周次写法全认：「1-16周(单)」（标记在「周」后）、「(单)1-16周」（标记在最前）、「1-16(单周)」（标记在括号里、后面没有「周」字）、
-    //      「1-3,5-9周」（混排）、「第1-第8周」（区间终点前带「第」）。上游逐个逗号段只取第一个区间、只认半角的「(单)」「(双)」，
-    //      「1-4周 6-8周」这类空格分段只读到前一段，全角括号的「（单）」整个标记丢掉，这里都接住
-    //   ② 括号里的纯数字是教学班序号（"(1)"、"(1-2)"），整组摘掉再找周次，免得被当成第 1-2 周；
-    //      含非周次字的括号（"(3组)"）是备注，也摘掉并写进 warnings（检查表 2）
+    //   ① 周次分两步读：先用批次统一解析（下面「====」之间那段，各件逐字相同）；它说读不准或丢了段，就整串退回
+    //      已发布版（1.1.1 / 1.0.1）的 legacyWeeksOf。上游逐个逗号段只取第一个区间、只认半角的「(单)」「(双)」
+    //   ② 提醒一串只出一种：写着某几周不上（仍按有课导入）/ 写法不常见 / 已按能认出的周次导入，都引整串原文
     //   ③ 上游已经允许教师、教室为空，只要求课名 / 星期 / 节次 / 周次齐全；这里同样，缺教师或缺教室的课照常导入（对应项为空，
     //      手册 §4.7），按类型汇总计数写进 warnings，跳过的行按原因分类计数写进 warnings，不静默
     //   ④ 节次从 "1-2" 放宽到 "第9-10节" / "1,2" / 两位一拼的 "0102"（上游的节次格式正则认不出后两种），
@@ -23,12 +21,12 @@
     //   ⑤ 开学日与总周数：上游从学期周次校历（cxZcByXnxq）取第 1 周日期（zrq → zcrq → rq → ksrq，日期写法认「-」「/」「.」「年月日」），
     //      总周数取「校历周数」与「课表最大周次」中较大者；这里同样，开学日再回退到那一周的周一（手册 §4.3），校历取不到才推算并写 warnings；
     //      上游找不到第 1 周时拿第一行顶替，这里不顶替，宁可推算也不写错日期
-    //   ⑥ 节次时间：上游写死 10 节（TimeSlots）、不请求教务的节次时间接口；这里同样不请求，直接用这 10 节（逐节照抄），
-    //      并在 warnings 里说明是本校固定的；课表用到第 11 节及以后时，在上一节下课后顺推（课间 5 分钟、每节 45 分钟），
-    //      顺推越过 23:59 的如实说明（批次五统一修订 H3）
+    //   ⑥ 节次时间（1.1.2 跟进上游）：优先用教务节次时间接口返回的，逐行校验（格式、起止、从 1 连续、相邻不重叠），
+    //      第 4 节 11:05-11:55 按上游修正为 11:50；两张候选表按顺序取第一张合法的（逐行校验，不合法就换下一张）；都不合法或没给，用本校固定 10 节（逐节照抄上游 TimeSlots）；教务表只给前几节时，缺的节次先用同号固定表（开始不早于上一节下课才用），接不上再顺推；
+    //      warnings 说明来源；课表用到第 11 节及以后时，在上一节下课后顺推（课间 5 分钟、每节 45 分钟），顺推越过 23:59 的如实说明（批次五统一修订 H3）
     //   ⑦ 连堂特殊时间：上游给指定教学楼 / 室外场地的第 3-4 节、第 7-8 节打 isCustomTime（10:05-11:35、16:25-17:50）。
     //      载荷没有按课自定义时间的字段（手册 §4.4），所以课照节次导入，另用一条提醒说清楚有几门课、例子和这两段时间。
-    //      上游弹窗问校区（湖光 / 海滨）来决定哪些场地算数；这里不问（一条提醒不值得每次弹窗），始终按两个校区规则的并集判断
+    //      上游弹窗问校区（湖光 / 海滨）来决定哪些场地算数；这里不问（一条提醒不值得每次弹窗）。课程 xqmc / xqh1 认出湖光、海滨时按该校区规则判断，认不出的课按课表里最多的校区（平票取先出现的），整张课表都认不出才用两个校区规则的并集
     //      上游在合并之前逐行打标、合并后只撤销不新增；这里只在合并之后按最终节次区间判断（行 3 与行 4 分开写的同一节连堂也算）
     //   ⑧ 课名规范化：上游 normalizeCourseName 把开头括号里的标签挪到末尾（「（公选）大学英语」→「大学英语(公选)」），照搬
     //   ⑨ 学期名取教务下拉框的学年学期，不拿适配器名当学期名（手册 §4.7）；读不出学年时用「广东海洋大学 第 X 学期」
@@ -43,6 +41,7 @@
     var raw = data.raw || {};
     var rows = Array.isArray(raw.kbList) ? raw.kbList : [];
     var practiceRows = Array.isArray(raw.sjkList) ? raw.sjkList : [];
+    var fetchedPeriodRows = Array.isArray(data.periodRows) ? data.periodRows : [];
 
     var MAX_WEEK = 30;             // 载荷校验：totalWeeks ∈ 1..30，周次也只在这个区间里取
     var MAX_PERIOD = 20;           // 单日节次上限：超过它一定是脏数据（本校 10 节，更晚的节次顺推）
@@ -55,7 +54,7 @@
     var EXTEND_CLASS_MINUTES = 45; // 节次时间顺推：每节几分钟
 
     // 本校节次时间（广东海洋大学）：上游 GDOU/gdou.js 的 TimeSlots 那 10 节，逐节照抄原值。
-    // 上游不请求教务的节次时间接口，这里也不取；导入时 warnings 会说明节次时间是本校固定的。
+    // 只在教务没给节次时间（或只给了前几节、给的有误）时使用，导入时 warnings 会说明来源。
     var SCHOOL_PERIOD_TIMES = [
         { periodIndex: 1, start: '08:10', end: '08:55' },
         { periodIndex: 2, start: '09:00', end: '09:45' },
@@ -84,6 +83,12 @@
         patterns: [/^实[0-9]/],
         outdoor: ['场', '东面', '南面', '西面', '北面'],
         venueText: '广学楼、明德楼、实验楼及球场等室外场地'
+    };
+    // 按课程自身校区（教务 xqmc / xqh1 写「湖光」「海滨」）识别的单校区规则（上游 CAMPUS_CONFIGS 逐项）；
+    // 课上没写校区的，按课表里最多的校区；一门都认不出才用上面的并集（不弹窗问校区）
+    var CAMPUS_VENUES = {
+        huguang: { venues: ['广学楼', '明德楼'], patterns: [], outdoor: [] },
+        haibin: { venues: ['实验楼'], patterns: [/^实[0-9]/], outdoor: ['场', '东面', '南面', '西面', '北面'] }
     };
 
     var KIND_CN = { first: '一', second: '二', third: '三' };
@@ -304,7 +309,357 @@
             .replace(/[～~—－–至]/g, '-');
     }
 
-    function weeksOf(source) {
+    // ==== 周次解析（批次四十六统一实现，各件逐字相同；改动请改 .test/port-batch46/weeks.js 后同步）====
+    // weeksOf("1-8周(单),10-16周") → { weeks: [1,3,5,7,10,…], error, over, both, lost, note }
+    //   error：'' | empty 没写 | except 写了哪几周不上 | over 全超 30 周 | bad 读不出
+    //   over 超出 30 周的个数；both 单双同时写（按每周）；lost 没导入的段原文；note 没采用的说明文字
+    // 口径：
+    //   标记紧贴哪一段就归哪一段，两边都贴时归还没有标记的前一段；前一段已有不同标记时归后一段。
+    //   整串只在末尾写了单双，向前作用到写了「周」或已有标记的段为止（tailLast 为 true 时只管最后一段）。
+    //   写法不是标准的「a-b周 / 单双 / 逗号空格分段」时，note 一定不为空（没有具体说明就给整串原文），调用方据此提醒核对。
+    //   单独一个周数与单双对不上时保留这一周。读不出的段单独丢掉，其余照常。
+    function weeksOf(raw, tailLast) {
+        function chinese(n, all) {
+            var digits = '一二三四五六七八九';
+            var ten = n.indexOf('十');
+            if (ten < 0) return n.length === 1 ? String(digits.indexOf(n) + 1) : all;
+            if (ten > 1 || n.length - ten > 2) return all;
+            return String((ten ? digits.indexOf(n.charAt(0)) + 1 : 1) * 10 + (n.length > ten + 1 ? digits.indexOf(n.charAt(ten + 1)) + 1 : 0));
+        }
+        var out = { weeks: [], error: '', over: 0, both: false, lost: [], note: '' };
+        var s = String(raw === null || raw === undefined ? '' : raw).replace(/^((?:(?![周单双第至到])[\u4e00-\u9fa5])+)[0-9]+ *<br\s*\/?>/i, function (all, word) { return /星期$/.test(word) ? ',' : word + ' '; }).replace(/<br\s*\/?>/gi, ',').replace(/[\uFF01-\uFF5E]/g, function (c) {
+            return String.fromCharCode(c.charCodeAt(0) - 0xFEE0);
+        }).replace(/[\s\u3000\u00A0]+/g, ' ').replace(/^ | $/g, '');
+        if (!s) { out.error = 'empty'; return out; }
+        if (s.length > 500) { out.error = 'bad'; return out; }
+        // 中文数字：「第一周至第十六周」
+        s = s.replace(/第([一二三四五六七八九十]{1,3})(?=周|至|到|[-~\u2013\u2014]|、|,)/g, function (all, n) { return '第' + chinese(n, all); })
+            .replace(/([一二三四五六七八九十]{1,3})(?=周(?!一次|[0-9一二三四五六]次))/g, function (all, n, at, whole) { return /[至到\-~\u2013\u2014]第?$|第[0-9]+(?:[、,][0-9]+)*[、,]$/.test(whole.slice(0, at)) ? chinese(n, all) : all; });
+        s = s.replace(/\(\[周\]\)|\[周\]/g, '(周)').replace(/^[ ,;\u3001]+|[ ,;\u3001]+$/g, '');
+        // 标准写法：不在此列的，读出来也要提醒核对。整串套着一层括号、「全周」「每周」「周三」没有歧义，先去掉
+        s = s.replace(/^\(([^()]*[0-9]周?)\)$/, function (all, body) { return /周|[0-9][^0-9]+[0-9]/.test(body) ? body : all; }).replace(/([0-9](?: ?周)?) ?(?:全周|\((?:全周|每周)\)| 每周)$/, '$1').replace(/^每周 (?=第?[0-9]+(?:-[0-9]+)?周$)/, '').replace(/周 (?:星期|周)[一二三四五六日天]$/, '周');
+        var SEG = '(?:\\([单双]周?\\)|[单双]周?)?(?:第 ?)?[0-9]+(?:(?: ?周)? ?(?:[-~\u2013\u2014]|至|到) ?(?:第 ?)?[0-9]+)?(?: ?周| ?\\(周\\))?(?: ?\\([单双]周?\\)| ?[单双]周?(?![0-9第]))?';
+        // 两边都空着的单双先排除：既能算前一段也能算后一段，留给正则会指数级回溯
+        var plain = !/ (?:\([单双]周?\)|[单双]周?) 第?[0-9]/.test(s) && new RegExp('^' + SEG + '(?:(?: ?[,;\u3001] ?| )' + SEG + ')*$').test(s) && !/周(?:\([单双]周?\)|[单双]周?)? [0-9]+(?![0-9周\-~\u2013\u2014至到]| ?周)/.test(s);
+        var original = s;
+        // 有歧义、照口径读但要提醒：开头单双后面接列举；单双两边都空着；没写「周」的段排在更早的位置
+        if (/^\(?[单双]周?\)? *第?[0-9][^单双]*[0-9周)][ ,\u3001;]+第?[0-9][^单双]*$/.test(s) || /周\)? \(?[单双]周?\)? 第?[0-9]/.test(s)) plain = false;
+        // 写明某几周不上：照周次导入会多排课，不替学生猜。带这些字却与停课无关的词先放过
+        var HARMLESS = /双休|停课不停学|排除故障|不上早自习|不(?:停课|放假|调课|取消|休息)|无课(?:本|件|程设计|堂)|除 *[0-9]+ *(?:[组班](?!周)|[号种台]|个(?!周))|不含 *[0-9]+ *(?:学时|课时|学分)|停车|停机坪|[拆消清扫]除(?!(?:第 *)?[0-9])|除(?:尘|草|锈|湿|法|颤|霜|油|污)|可调课|缺勤|休息[室区]|不排考试?|(?:不含|不包括?)(?=(?:实验|理论|上机|实践|讲课|考试)(?!周))/g;
+        if (/没有(?!教室)|少 *[0-9]+ *次|(?:^|[^0-9\-第])(?:[2-9]|[两二三四五]) *周 *[1-9一二两三] *次|轮空|顺延|无需(?=上|来|到)|不用(?=上|来|到)|[改换移]到 *(?:第|[0-9])|[0-9]周?无(?=$|[ ,)\u3001;课])|隔 *[0-9一两] *周|[3-9三四五] *周[1一]次|[两二]周 *1 *次|冲掉|去掉|不开(?!放)|[减非](?=(?:第 *)?[0-9])|周空(?=$|[ ,)\u3001;课])|隔周|每 *[2两二] *周|(?:^|[^0-9\-])[2两二] *周一次|[单双]周?(?:休|空|无|没)(?=$|[ ,)\u3001;课])|非[单双]|[0-9]周?(?:(?:休|空)(?=$|[ ,)\u3001;课])|免)|免 *(?:第 *)?[0-9]|除|停|缺|跳过|不含|不包|不上|不排|无课|没课|没有课|放假|休息|取消|调课|调休|调至|调到/.test(s.replace(HARMLESS, ''))) { out.error = 'except'; return out; }
+
+        function addNote(text) {
+            var t = text.replace(/^[\s,]+|[\s,]+$/g, '');
+            if (t && out.note.indexOf(t) < 0) out.note += (out.note ? ' ' : '') + t;
+        }
+
+        s = s.replace(/^周次 *: */, '');
+        // 「12-20周(1)(机房3)」：数字后面、说明括号前面单独一个数字的括号是教学班序号
+        s = s.replace(/([0-9].*?[^0-9(])\([0-9]{1,2}\) *(?=\([\u4e00-\u9fa5])/, function (all, head) { addNote(original); return head; });
+        // 「1-1610月8日」「3-48:00」「1-162学时」：区间终点和后面的数粘在一起，终点取不超过 30 的那一截
+        s = s.replace(/(^|[^\u4e00-\u9fa50-9\-]|[第周单双])([0-9]{1,2}) *([-~\u2010-\u2015]|至|到) *([0-9]{2,4})(?=(学时|课时|学分|月[0-9]|:[0-5][0-9](?![0-9])))/g, function (all, head, a, dash, tail, unit) {
+            if (+tail <= 30) return all;
+            var most = /^月/.test(unit) ? 12 : unit.charAt(0) === ':' ? 23 : 99;   // 后一截是月份、钟点时有上限
+            for (var n = 2; n > 0; n--) {
+                var end = +tail.slice(0, n);
+                if (tail.length > n && end <= 30 && end > +a && +tail.slice(n) <= most && tail.charAt(n) !== '0') return head + a + dash + tail.slice(0, n) + ' ' + tail.slice(n);
+            }
+            return all;
+        });
+        // 「实验1:【3周】」「(1)[3-8周]」：括号前的编号
+        s = s.replace(/^星期 *[1-7] *: *(?=[(\[\u3010])/, function () { addNote(original); return ''; })
+            .replace(/^(?:(?![周单双第至到])[\u4e00-\u9fa5])+[0-9]{1,2} *: *[(\[\u3010]([0-9]+)[)\]\u3011](?= *(?:$|[(\[\u3010]|(?![单双周节班组人次])[\u4e00-\u9fa5]))/, function (all, n) { addNote(original); return n + '周 '; })   // 「实训3:(3)」
+            .replace(/^(?:(?![周单双第至到])[\u4e00-\u9fa5])+[0-9]{1,2} *: *[(\[\u3010]([0-9 ,;\/\u3001\-~\u2010-\u2015第周单双至到]*[0-9] *(?:周|[\-~\u2010-\u2015至到])[0-9 ,;\/\u3001\-~\u2010-\u2015第周单双至到]*)[)\]\u3011](?! *[(\[\u3010]? *[单双周](?![\u4e00-\u9fa5]))/, function (all, body) { addNote(original); return body.replace(/([0-9]) +周/g, '$1周').replace(/([单双])$/, '$1周') + (/周|[单双]$/.test(body) ? ' ' : '周 '); })
+            .replace(/^((?:(?![周单双第至到])[\u4e00-\u9fa5])+)[0-9]{1,2} *: *(?=[(\[\u3010])/, function (all, word) { addNote(original); return word + ' '; })
+            .replace(/^\([0-9]+\) *(?=[(\[\u3010][^()\[\]\u3010\u3011]*(?:周|[0-9] *[-~\u2010-\u2015至到]))/, function () { addNote(original); return ''; });
+        // 「[3周][3-4节]外教」「共8次,【4-8周,11周】(3-4节)A302」：括号里写明了「周」、后面跟着节次，去掉括号当普通周次
+        s = s.replace(/[(\[\u3010]([^()\[\]\u3010\u3011]*[0-9] *周[^()\[\]\u3010\u3011]*)[)\]\u3011](?= *(?:[(\[\u3010]|第)[^()\[\]\u3010\u3011]{0,12}节)/g, function (all, body, at) {
+            if (/[^0-9 ,;\/\u3001\-~\u2010-\u2015第周单双至到]/.test(body)) return all;
+            addNote(original);
+            return (at ? ',' : '') + body.replace(/([0-9]) +周/g, '$1周');
+        });
+        // 「第4-7周[01-02节]教3-101」：夹在中间的节次先换成空格，免得前后两段粘在一起
+        s = s.replace(/[(\[\u3010](?:第 *)?[0-9]+(?:(?:[\-~\u2010-\u2015,\u3001]|至|到) *(?:第 *)?[0-9]+)* *节[)\]\u3011]/g, function (all, at, whole) {
+            var left = whole.slice(0, at);
+            var right = whole.slice(at + all.length);
+            if (!/[0-9]/.test(left)) return all;
+            addNote(original);
+            if (/[0-9周)\]\u3011\/] *[单双]$/.test(left) && right) return '周 ';
+            if (/^ *[0-9]/.test(right)) return ',';
+            return !right ? '' : /^ *[(\[\u3010]? *[单双](?![\u4e00-\u9fa5])/.test(right) ? '' : ' ';
+        });
+        // 「[4-8]S101」「理论：【第1周,第3-11周】(1)外教」：整组周次写在开头的括号里，后面没有别的周次，都是说明
+        var group = /^((?:(?![单双0-9])[^()\[\]\u3010\u3011:])*(?:[0-9]{0,2} *: *)?)?[(\[\u3010]((?:[0-9 ,;\/\u3001\-~\u2010-\u2015第周单双至到]|\([单双]周?\))*)[)\]\u3011](.*)$/.exec(s);
+        if (group && /[0-9]/.test(group[2]) && (/[^ ]/.test(group[1] || '') || group[3])) {
+            var rest = group[3].replace(/(?:[01]?[0-9]|2[0-3]):[0-5][0-9](?: *(?:[-~\u2010-\u2015]|至|到) *(?:[01]?[0-9]|2[0-3]):[0-5][0-9])?/g, '').replace(/(?:第 *)?[0-9]+(?:[\-~,\u3001][0-9]+)* *节/g, '');
+            var WORD = /^[单双](?=[\u4e00-\u9fa5])(?!周|双)/;
+            // 括号外还有像周次的数（「(1-8周),10,12」）：不能只取括号里的
+            var loose = rest.replace(/^[ ,]*\([0-9]+\)/, '').replace(/[0-9]{1,2}月[0-9]{1,2}[日号]?/g, '').replace(/[A-Za-z]+[0-9]+(?:-[0-9]+)?|[0-9]+-[0-9]{3,}|[0-9]{3,}|[0-9]+ *(?:号|楼|层|班|组|人|次|级|栋|幢|座|室|学时|课时|学分|小时)|(?:教|楼|房|室|班|组|第)[0-9]+(?![0-9]|[ ,\u3001]*[0-9])/g, '');
+            var many = /[0-9] *(?:[^0-9 ]|[ ]+[0-9])/.test(group[2]);
+            if (!/(?:^|[^0-9:\-])(?:[1-9]|[12][0-9]|30)(?![0-9:\-])/.test(loose) && !/^ *,? *第[0-9]/.test(rest) && (/: *$/.test(group[1] || ':') || many || /周/.test(group[2])) && !/^ *(?:[单双周节班组人次楼号]|学时|学分|[(\[\u3010] *(?:[单双]|周))/.test(rest.replace(WORD, '')) && !/周|[单双]|[0-9] *(?:[-~\u2010-\u2015]|至|到) *[0-9]{1,2}(?![0-9])/.test(rest.replace(WORD, '')) && (many || /[0-9] *周/.test(group[2]) || !/[0-9]/.test(rest))) {
+                addNote(original);
+                s = group[2];
+            }
+        }
+
+        // 「双语」不是双周；「1-8周单次」就是单周
+        s = s.replace(/(?:批次|课次|次数) *:? *[0-9]+(?:-[0-9]+)?(?![0-9\-]| *周)|[0-9]+ *次 *\/ *[0-9]* *周/g, function () { addNote(original); return ' '; });
+        s = s.replace(/双语(?:教学|授课|课)?/g, function (all) { addNote(all); return ' '; })
+            .replace(/([单双] *[)\]\u3011])次(?!课)/g, '$1 ').replace(/([0-9周)\/] *[单双])次(?!课)/g, '$1周').replace(/([单双]周? *[0-9]+ *(?:[-~\u2010-\u2015]|至|到) *[0-9]+) *次(?!课)/g, function (all, seg) { addNote(all); return seg + '周'; });
+        // 「9-16周 第8周报到」「9-16周 实习2周」：说明里提到的周数，不是上课周次
+        s = s.replace(/(周[^0-9]{0,4})(?:第 *)?[0-9]+ *周(?=考试|报到|报名|答辩|结课|交作业|考核|测验|汇报)/g, function (all, head) { addNote(original); return head; })
+            .replace(/([0-9]-[0-9]+周[ ,(\u3001;]*)(?:实习|实训|实践|集中|见习)[0-9]+周/g, function (all, head) { addNote(original); return head; });
+        // 别处写了「N周」时，「1-2次」「17、18次」是次数
+        if (/[0-9]\)?周/.test(s)) {
+            s = s.replace(/(^|[^0-9周\-])(?:第 *)?[0-9]+(?: *(?:[-~\u2010-\u2015\u3001]|至|到) *[0-9]+)+ *次(?!课)/g, function (all, head) { addNote(original); return head + ' '; });
+        }
+        // 「(1)双2-5周」：开头单独一个数字的括号是教学班序号
+        s = s.replace(/^\([0-9]+\) *(?=\(?[单双])/, function () { addNote(original); return ''; });
+        // 整串没写「周」：「第4次」「1,3,5次」的数就是周次；只写「4次」分不清是第 4 周还是共 4 次，不猜
+        if (!/周/.test(s) && !/[共总计每]/.test(s)) {
+            s = s.replace(/(第 *[0-9]+(?: *[,\u3001] *(?:第 *)?[0-9]+)*|[0-9]+(?: *[,\u3001] *(?:第 *)?[0-9]+)+) *次(?!课)/g, function (all, list) { addNote(all); return list + '周'; });
+        }
+
+        // 钟点、日期、「实验2:」这类编号不是周次；「单数周」「奇数周」就是单周
+        // 「星期3」是星期；「实验1:11-21周」冒号前是编号，要赶在认钟点之前去掉
+        s = s.replace(/每? *星期 *[1-7](?![0-9\-]) *:?/g, function () { addNote(original); return ' '; })
+            .replace(/([\u4e00-\u9fa5])[0-9]+ *:(?![0-5][0-9](?![0-9]| *(?:[-~\u2010-\u2015]|至|到|周|,|\u3001)))(?= *\(?[单双]?周?\)? *(?:第 *)?[0-9])/g, function (all, ch) { return /[第周单双至到午晚早间时点上下]/.test(ch) ? all : ch + ','; })
+            .replace(/^((?:(?![周单双第至到])[\u4e00-\u9fa5])+)([0-9]+) *([\/,]|和|及|与) *(?=\(?[单双]?周?\)? *([0-9]+) *(?:周 *)?(?:[-~\u2010-\u2015]|至|到))/, function (all, word, no, sep, from) {
+                addNote(original);
+                return +no < +from && (sep === ',' || (sep !== '/' && !(/(?:实验|项目|实训)$/.test(word) && +no === 1))) ? all : word + ' ';   // 「理论2,10-11周」的 2 更像第 2 周，留着并提醒
+            })
+            // 「1-7周教1-101」「3-4(双)A101」「1-2周实训楼B203」：写完周次后跟着的地点编号
+            .replace(/([周单双)]|[0-9] *(?:[-~\u2010-\u2015]|至|到) *(?:第 *)?[0-9]{1,2}(?= *[\u4e00-\u9fa5]))( *(?:(?![周单双第至到])[\u4e00-\u9fa5]){0,8}?) *(?:[A-Za-z]+[0-9]+(?:-[0-9]+)?|[0-9]{1,2}-[0-9]{3,}|[0-9]{3,})(?![0-9A-Za-z\-:]| *[周月年])/g, function (all, mark, word) { addNote(original); return mark + word + ' '; })
+            // 「1-5周单缺勤扣分」：周次后面的单双，后面是已知的说明词才算标记（「单摆实验」「双缝干涉」「双导师」都不是单双周）
+            .replace(/([0-9周)] *\/? *[单双])(?= *(?:缺勤|除尘|拆除|不排考试|休息[室区]|可调课|全部|停车|不含|星期|周[一二三四五六日天]|教(?=[ 0-9]|$)|综合楼|实训楼|实验楼|机房|教室|空调|上课|授课|讲课|讲授|线上|线下|实验|理论|实践|上机|讨论|见习|实训|合班|腾讯会议))/g, '$1周').replace(/([0-9周)] *\/? *[单双])(?=\()/g, '$1周');
+        s = s.replace(/(节) *(?=(?:[01]?[0-9]|2[0-3]):[0-5][0-9])/g, '$1 ');
+        s = s.replace(/(^|[^0-9\-])(?:[01]?[0-9]|2[0-3]):[0-5][0-9](?::[0-5][0-9])?(?![0-9]| *周)(?: *(?:[-~\u2013\u2014]|至|到) *(?:[01]?[0-9]|2[0-3]):[0-5][0-9](?::[0-5][0-9])?)?/g, '$1 ')
+            .replace(/(?:[0-9]{4}年)?[0-9]{1,2}月[0-9]{1,2}[日号]?/g, function (all) { addNote(all); return ' '; })
+            .replace(/([单双])[数号](?=周|[ ,\u3001;)\]\u3011]|$)/g, '$1').replace(/奇数?(?=周|[ ,)\]]|$)/g, '单').replace(/偶数?(?=周|[ ,)\]]|$)/g, '双')
+            .replace(/([单双])周? *: */g, '$1#')   // 「双周:2-8,10-16」管到下一个标记，后面再展开
+            .replace(/([0-9周)]) *\/ *([单双]周?)(?=[ ,;\u3001]|$)/g, '$1$2')   // 「1-8周/单 9-16周」
+            .replace(/(^|[^0-9\-~\/\u2013\u2014至到])(?:0?[1-9]|1[0-2])\/(?:[12][0-9]|3[01]|0?[1-9]) *(?:[-~\u2013\u2014]|至|到) *(?:0?[1-9]|1[0-2])\/(?:[12][0-9]|3[01]|0?[1-9])(?![0-9\-~\/\u2013\u2014至到])/g, '$1 ')   // 日期
+            .replace(/(^|[ ,周(])[0-9]+ *\/ *(?:周|[0-9]+ *(?:学时|课时))/g, '$1 ')
+            .replace(/^[0-9]+[).] *(?=.*周)/, '')
+            .replace(/(^|[ ,(\u3001;])[1一]周 *[0-9]+(?:[,\u3001\-][0-9]+)* *次/g, '$1 ')
+            .replace(/[0-9]+(?:-[0-9]+)?(?: +[0-9]+(?:-[0-9]+)?)+ *节/g, function (all) { return all.replace(/ +(?=[0-9])/g, ','); })
+            .replace(/(^|[ ,(\u3001;)])周[1-7](?![0-9\-]| *(?:周|学时|课时|学分|节|次|班|组|人|号|楼|个|位|小时|分钟))/g, function (all, head, at, whole) { return head === ' ' && /(?:^|[^0-9\-~\u2010-\u2015至到])[0-9]+ *$/.test(whole.slice(0, at)) ? all : head + ' '; })
+            .replace(/([房室楼]) *[0-9]+(?! *(?:[-~\u2010-\u2015]|至|到|周))(?= *(?:[ ,\u3001;]|$))/g, function (all, ch) { addNote(all); return ch + ' '; })   // 「机房3,8-11周」
+            .replace(/(^|[ ,\u3001;])([\u4e00-\u9fa5]*(?:教|英语|体育|数学|物理|实验)) *[0-9]+(?:-[0-9]+)?(?= +第?[0-9]+(?:[-~]|至|到)|$)/g, function (all, head, word) { var no = /([0-9]+)-([0-9]+)/.exec(all); if (/[周单双第]/.test(word) || (no && no[2] - no[1] > 1)) return all; addNote(original); return head; })
+            .replace(/节次 *:? *[0-9]+(?:-[0-9]+)?(?: *节)?/g, ' ')
+            .replace(/\( *周 *\)/g, '周');
+
+        s = s.replace(/[\[\u3010{\u3014]/g, '(').replace(/[\]\u3011}\u3015]/g, ')')
+            .replace(/[\u3001;:\/\\|\u3002]|和|及|与/g, ',')
+            .replace(/([改换移报])到(?! *(?:第|[0-9]))/g, '$1 ')
+            .replace(/ *(?:[-~\u2010-\u2015\u2212\uFE63\u301C\u223C\u2026\u2192]|至|到)+ */g, '-')
+            .replace(/每周[一二两三四五六]次/g, ' ')
+            .replace(/每(?=(?:星期|周|礼拜)[一二三四五六日天])/g, ' ')
+            .replace(/(?:星期|周|礼拜)[一二三四五六日天]/g, ' ')
+            .replace(/每周 *[0-9]+(?:[,\-][0-9]+)* *(?:次课|次|小节|节课|节|学时|课时)/g, ' ')
+            .replace(/每(?=[单双]周)/g, ' ')
+            .replace(/教学周|周次|周数|连续周|全周|每周/g, function (w, at, all) { return /[0-9)]\s*$/.test(all.slice(0, at)) ? '周' : ' '; })
+            .replace(/([0-9]) *第 *(?=[0-9])/g, '$1,').replace(/周 +第 *(?=[0-9])/g, '周,')   // 「2-8第3-4节」「5-11周 第14」
+            .replace(/第 */g, '')
+            // 「1-16周A101」：周次写完后跟着的教室号、班号；「1-8周B9-16周」分不清，不动
+            .replace(/(周[()单双周]* *|^|[ ,]|[0-9]-[0-9]{1,2}(?=[A-Za-z]+[0-9](?:[0-9]|-[0-9])))([A-Za-z]+[0-9]+(?:-[0-9]+)?)(?![0-9A-Za-z\-]| *周)/g, function (all, zhou, code) { addNote(code); return zhou + ' '; })
+            // 混进来的节次、总数、学时：从带单位的那个数往前，连着的递增数都算
+            .replace(/(^|[^设])(?:总共|总计|合计|共计|共|总|计) *[0-9]+(?![0-9\-]) *(?:周|次课|次|学时|课时|学分|节课|节|讲)?/g, '$1 ')
+            .replace(/[0-9]+(?:-[0-9]+)*(?: *, *[0-9]+(?:-[0-9]+)*)* *(?:大节|小节|节|学时|课时|学分|次|班|组|人|小时|分钟|号楼|个班|位老师|批|(?:楼|级|届)(?=[ ,()]|$))(?:,?周)?/g, function (all, at, whole) {
+                var parts = all.replace(/[^0-9]*$/, '').split(/ *, */);
+                var i = parts.length - 1;
+                // 「6-9次」不会是总次数，留着当周次，「次」字进 note 提醒
+                if (/次/.test(all) && parts[i].indexOf('-') >= 0 && !(parts.length === 1 && /周 *$/.test(whole.slice(0, at)))) return all;
+                var next = parseInt(parts[i], 10);
+                while (i > 0 && /[节班组楼级]/.test(all)) {
+                    var nums = parts[i - 1].split('-');
+                    if (nums.length > 1 && !/节/.test(all)) break;
+                    if (parseInt(nums[nums.length - 1], 10) >= next) break;
+                    next = parseInt(nums[0], 10);
+                    i--;
+                }
+                // 「1-8,9-10节」：整串没写「周」又收光了，留下前面的段并提醒
+                if (!i && parts.length > 1 && /节/.test(all) && !/[0-9]周|周 *[0-9]/.test(whole)) { i = parts.length - 1; addNote(original); }
+                return i ? parts.slice(0, i).join(',') + ',' : ' ';
+            });
+
+        s = s.replace(/([单双])#([^单双]*)/g, function (all, mark, rest) {
+            return /^\(/.test(rest) ? mark + rest : rest.replace(/(^|[ ,])(?=[0-9])/g, '$1' + mark);
+        });
+
+        // 括号由里到外拆：自成一段的数字是周次；跟在周次后面的数字是教学班序号；说明文字只取其中的单双
+        var inner = /\(([^()]*)\)/;
+        var m;
+        function bareOf(text) {
+            while (inner.test(text)) text = text.replace(inner, '');
+            return !/[0-9]/.test(text);
+        }
+        // 「理论(1-8) 实验(9-16)」「张三(1-8周),李四(9周)」：每组括号前各有说明，都是周次
+        if (bareOf(s) && /[\u4e00-\u9fa5]\([0-9][^()]*\)[ ,]*[\u4e00-\u9fa5]+\([0-9]/.test(s) && !/[单双]周?\(/.test(s)) {
+            addNote(original);
+            s = s.replace(/[\u4e00-\u9fa5]+\(([0-9][^()]*)\)/g, ',$1,');
+        }
+        // 「(2-3)(1)」「[4-9,13-20](1)」：跟在一组周次后面、单独一个数字的括号是教学班序号
+        s = s.replace(/([0-9]-[0-9][^()]*\)) *\([0-9]+\)(?= *(?:$|[(,]))/g, function (all, head) { addNote(original); return head; });
+        var bare = bareOf(s);   // 括号外面没有数字时，括号里的就是周次：「(2-10周)理论」
+        if (bare) s = s.replace(/(-[0-9]+|周)\) *\((?=[0-9])/g, '$1),(');   // 「(1-8)(9-16)周」
+        // 「9-16周8周」：后一个正好是前面的周数，是总数
+        s = s.replace(/([0-9]+)-([0-9]+)周([0-9]+)周/g, function (all, a, b, n) {
+            if (b - a + 1 !== +n) return all;
+            addNote(n + '周');
+            return a + '-' + b + '周';
+        });
+        while ((m = inner.exec(s)) !== null) {
+            var before = s.slice(0, m.index).replace(/ +$/, '');
+            var after = s.slice(m.index + m[0].length).replace(/^ +/, '');
+            var body = m[1].replace(/^[ ,]+|[ ,]+$/g, '');
+            var marks = body.match(/单双周?|双单周?|[单双]周|(?:^|[ ,])[单双](?=[ ,]|$)/g);
+            // 「(1),9-16周」「9-16周,(1)」：别处写了「周」，单独一个数字的是教学班序号
+            if (/^[0-9]+$/.test(body) && /[0-9]\)?周/.test(before + ',' + after) && !/^周/.test(after) && (!before || !after)) {
+                addNote(m[0]);
+                s = before + ',' + after;
+                continue;
+            }
+            var alone = (!before || /[,(]$/.test(before)) && (!after || bare || /^(?:[,)(周]|[单双])/.test(after));
+            if (bare && !/[0-9]/.test(before) && /[0-9]周/.test(body)) alone = true;
+            if (bare && /-/.test(body) && /[单双]周?$/.test(before)) alone = true;   // 「单周(1-8),双周(9-16)」
+            if (bare && /^[0-9]+$/.test(body) && /^\([0-9]+-/.test(after)) alone = false;   // 「(1)(2-16周)」
+            var put;
+            // 括号里是一段周次：自带单双；前面是单双标记；或三周以上、与相邻的周次不重叠（「1-5周(7-9)」）
+            var span = /^([0-9]+)-([0-9]+)$/.exec(body);
+            var near = /([0-9]+)周?$/.exec(before);
+            var next = /^周?([0-9]+)-/.exec(after);
+            var long = span && span[2] - span[1] > 1;
+            if (/^(?:[单双]周?)?[0-9]+-[0-9]+周?(?:[单双]周?)?$/.test(body) && (!span || (/(?:^|[ ,])[单双]周?$/.test(before)) ||
+                (long && ((near && +span[1] > +near[1]) || (!before && next && +span[2] < +next[1]))))) {
+                s = (/[单双]周?$/.test(before) && !/[0-9周][单双]周?$/.test(before) ? before : before + ',') + body + ',' + after.replace(/^周/, '');
+                continue;
+            }
+            if (long && !alone) addNote(m[0]);
+            if (/^[0-9 ,\-单双周]*$/.test(body) && /[0-9]/.test(body) && (alone || (/[单双]/.test(body) && !/[0-9]/.test(before + after)))) put = body;
+            else if (!body) put = '';
+            else if (/^[0-9]+-[0-9]+周$/.test(body)) put = ',' + body + ',';   // 「1-8周 (10-16周)」
+            else if (body === '周') put = '周';
+            else {
+                put = marks && !/[0-9]周/.test(body) ? marks.join('').replace(/[^单双]/g, '') + '周' : '';
+                if (/^-|-$/.test(body) || !/^[0-9 ,\-单双周]*$/.test(body) || /周/.test(body.replace(/[单双]+周/g, ''))) addNote(m[0]);
+            }
+            s = s.slice(0, m.index) + put + (/[0-9]$/.test(before) && !put && /^[0-9]/.test(after) ? ',' : '') + s.slice(m.index + m[0].length);
+        }
+        s = s.replace(/[()]/g, ',').replace(/([0-9]) +周/g, '$1周').replace(/ +/g, ' ').replace(/ *, */g, ',').replace(/-+/g, '-').replace(/周+/g, '周')
+            .replace(/([0-9])周-/g, '$1-').replace(/([0-9])-+(?=[^0-9]|$)/g, '$1');
+
+        // 切成记号：R 区间、M 单双、S 空格、C 逗号、X 丢掉的段
+        var items = [];
+        var pieces = s.split(/([ ,])/);
+        for (var p = 0; p < pieces.length; p++) {
+            var piece = pieces[p];
+            if (!piece) continue;
+            if (piece === ' ' || piece === ',') { items.push({ k: piece === ' ' ? 'S' : 'C' }); continue; }
+            // 会改变周次含义的字、数字贴着字母：这一段读不准
+            var broken = /前|后|末|起|始|隔|约|或|每(?!次)/.test(piece) || /[0-9][A-Za-z]|[A-Za-z][0-9]/.test(piece);
+            var found = [];
+            var glued = false;   // 数字前面紧贴着说明文字
+            var re = /([0-9]+)(?:-([0-9]+))?(周)?|([单双]+)(?:周|(?=[0-9]|$|[^\u4e00-\u9fa5]|理论|实验|实践|上机|上课|讲课|讲授|授课|上|线上|线下|机房|教室|讨论|见习|实训|合班))|([^0-9单双]+|[单双])/g;
+            var t;
+            while (!broken && (t = re.exec(piece)) !== null) {
+                if (t[1]) {
+                    var a = parseInt(t[1], 10);
+                    var b = t[2] ? parseInt(t[2], 10) : a;
+                    if (a < 1 || b < a || b > 60) broken = true;
+                    found.push({ k: 'R', a: a, b: b, zhou: !!t[3], mark: 0, glued: glued });
+                    glued = false;
+                } else if (t[4]) {
+                    found.push({ k: 'M', v: (t[4].indexOf('单') >= 0 ? 1 : 0) | (t[4].indexOf('双') >= 0 ? 2 : 0) });
+                } else if (t[5] !== '周') {
+                    addNote(t[5]);
+                    glued = true;
+                }
+            }
+            if (broken) {
+                out.lost.push(piece);
+                items.push({ k: 'X' });
+                // 管整串的末尾标记不跟着坏段丢
+                if (p === pieces.length - 1 && found.length && found[found.length - 1].k === 'M') items.push(found[found.length - 1]);
+            } else {
+                items = items.concat(found);
+            }
+        }
+
+        // 「9-16周 机房3」「9-16周实验2」：写完周次后贴着文字的单个数字是编号；「1-8周理论9,10周」是列举，留着
+        var written = false;
+        var marked = false;
+        var top = 0;
+        items = items.filter(function (x, at) {
+            if (x.k !== 'R') return true;
+            var more = items[at + 1] && /[SC]/.test(items[at + 1].k) && items[at + 2] && items[at + 2].k === 'R' && !items[at + 2].glued;
+            // 「5-16周 1」：写完周次后只隔空格的零散数字；比前面的周次都大时像是漏写了「周」，留着并提醒
+            if (written && !x.zhou && x.b < top) addNote(original);
+            var loose = items[at - 1] && items[at - 1].k === 'S' && !(items[at + 1] && items[at + 1].k === 'M');
+            if (x.a <= top && x.glued && more && items[at + 2].b > items[at + 2].a) more = false;   // 「10-14周实验1、14-22」
+            if ((written || (x.glued && marked)) && (x.glued || loose) && !x.zhou && x.a === x.b && !more) {
+                addNote(original);
+                if (x.glued || x.a <= top) return false;
+            }
+            top = Math.max(top, x.b);
+            written = written || x.zhou;
+            marked = marked || !!(items[at + 1] && items[at + 1].k === 'M');   // 「3-7(单)实验2」
+            return true;
+        });
+
+        var ranges = items.filter(function (x) { return x.k === 'R'; });
+        if (!ranges.length) { out.error = 'bad'; return out; }
+        var last = items.lastIndexOf(ranges[ranges.length - 1]);
+        var tail = 0;
+        for (var i = 0; i < items.length; i++) {
+            if (items[i].k !== 'M') continue;
+            var v = items[i].v;
+            if (i > last) {
+                // 「单1-8周(双) 16-9周」：前一段已有不同标记、后面又是读不出的段，这个标记属于那一段，跟着丢
+                var lost = items[i + 1] && items[i + 1].k === 'S' ? items[i + 2] : items[i + 1];
+                var own = ranges[ranges.length - 1].mark;
+                if (!(own && own !== v && lost && lost.k === 'X')) tail |= v;
+                continue;
+            }
+            var left = items[i - 1];
+            var right = items[i + 1];
+            var far = right && right.k === 'S' ? items[i + 2] : right;
+            var prev = left && left.k === 'S' && !(right && right.k === 'R') ? items[i - 2] : left;
+            // 「3-7/单,9-10周」：标记自成一段，归前一段，前面没有才归后一段
+            if (left && left.k === 'C' && far && far.k === 'C') prev = items[i - 2];
+            prev = prev && prev.k === 'R' ? prev : null;
+            if (!left && far && far.k === 'C') far = items[items.indexOf(far) + 1];
+            var next = far && far.k === 'R' ? far : null;
+            if (prev && (!prev.mark || prev.mark === v)) prev.mark = v;
+            else if (next) next.mark |= v;
+            else if (prev && !(far && far.k === 'X')) prev.mark |= v;
+            // 剩下的情况：标记属于读不出的那一段，跟着丢
+        }
+        if (tail) {
+            var k = ranges.length - 1;
+            var open = !ranges[k].mark && !tailLast;
+            ranges[k].mark |= tail;
+            for (k--; open && k >= 0 && !ranges[k].mark && !ranges[k].zhou; k--) ranges[k].mark = tail;
+        }
+
+        var seen = {};
+        ranges.forEach(function (r) {
+            if (r.mark === 3) out.both = true;
+            for (var w = r.a; w <= r.b; w++) {
+                if (r.a !== r.b && ((r.mark === 1 && w % 2 === 0) || (r.mark === 2 && w % 2 === 1))) continue;
+                if (w > 30) { out.over++; continue; }
+                if (!seen[w]) { seen[w] = true; out.weeks.push(w); }
+            }
+        });
+        out.weeks.sort(function (x, y) { return x - y; });
+        if (!out.weeks.length) out.error = out.over ? 'over' : 'bad';
+        else if (!plain && !out.note) out.note = original;
+        return out;
+    }
+    // ==== 周次解析结束 ====
+
+    // 已发布版（1.1.1 / 1.0.1）的读法，除函数名外逐字照搬：上面那个说读不准时退回它
+    function legacyWeeksOf(source) {
         var cleaned = text(source);
         if (!cleaned) return [];
         // 同批统一修正：周次里常夹着「共8周」这类课程总周数备注，它不是上课周次，只剥备注本身；
@@ -432,14 +787,22 @@
         if (!source) return null;
         var cleaned = fullWidthToHalf(source)
             .replace(/\([ ]*[0-9]+[ ]*\)/g, '')
-            .replace(/节/g, '')
-            .replace(/[ ]+/g, '');
-        var pieces = cleaned.split(/,+/);
+            .replace(/节|\[|\]|【|】/g, ' ')
+            .replace(/\s*-\s*/g, '-')
+            .replace(/第\s+/g, '第');
+        // 空格是分隔："1 2节" 是第 1、2 节，不能拼成第 12 节
+        var pieces = cleaned.split(/[,\s]+/).filter(function (piece) { return piece; });
         var numbers = [];
+        var chained = false;   // 连写「01-02-05-06」：逐节列出，断开处拆成两段
         var i;
         for (i = 0; i < pieces.length; i++) {
             var piece = pieces[i];
-            if (!piece) continue;
+            if (/^第?[0-9]{1,2}(-[0-9]{1,2}){2,}$/.test(piece)) {
+                var listed = piece.replace(/第/g, '').split('-');
+                for (var w = 0; w < listed.length; w++) numbers.push(parseInt(listed[w], 10));
+                chained = pieces.length === 1;
+                continue;
+            }
             var range = /^第?([0-9]{1,2})[-]([0-9]{1,2})$/.exec(piece);
             if (range) {
                 var from = parseInt(range[1], 10);
@@ -476,8 +839,16 @@
         for (i = 1; i < unique.length; i++) {
             if (unique[i] - unique[i - 1] !== 1) sparse = true;
         }
+        if (sparse && chained) {
+            var parts = [{ start: unique[0], end: unique[0] }];
+            for (i = 1; i < unique.length; i++) {
+                if (unique[i] - unique[i - 1] === 1) parts[parts.length - 1].end = unique[i];
+                else parts.push({ start: unique[i], end: unique[i] });
+            }
+            return { parts: parts };
+        }
         if (sparse) sparseRows++;
-        return { start: start, end: end, sparse: sparse };
+        return { parts: [{ start: start, end: end }] };
     }
 
     // ---------- 教务的学期周次校历（extract.js 另取的，取不到就是 null） ----------
@@ -502,20 +873,57 @@
 
     // ---------- 连堂特殊时间 ----------
     // 教室文本是否命中特殊场地（整栋楼 / 楼名简写 / 室外关键词，任一即可）
-    function isSpecialVenue(place) {
+    function isSpecialVenue(place, campus) {
         var where = text(place);
         if (!where) return false;
+        var rules = (campus && CAMPUS_VENUES[campus]) || SPECIAL_VENUES;
         var i;
-        for (i = 0; i < SPECIAL_VENUES.venues.length; i++) {
-            if (where.indexOf(SPECIAL_VENUES.venues[i]) >= 0) return true;
+        for (i = 0; i < rules.venues.length; i++) {
+            if (where.indexOf(rules.venues[i]) >= 0) return true;
         }
-        for (i = 0; i < SPECIAL_VENUES.patterns.length; i++) {
-            if (SPECIAL_VENUES.patterns[i].test(where)) return true;
+        for (i = 0; i < rules.patterns.length; i++) {
+            if (rules.patterns[i].test(where)) return true;
         }
-        for (i = 0; i < SPECIAL_VENUES.outdoor.length; i++) {
-            if (where.indexOf(SPECIAL_VENUES.outdoor[i]) >= 0) return true;
+        for (i = 0; i < rules.outdoor.length; i++) {
+            if (where.indexOf(rules.outdoor[i]) >= 0) return true;
         }
         return false;
+    }
+
+    // 课程所属校区：教务 xqmc / xqh1 里出现「湖光」「海滨」才认，认不出返回 null（调用方回落到课表主校区）
+    function campusOf(row) {
+        var campusText = text(row.xqmc) + ' ' + text(row.xqh1);
+        if (campusText.indexOf('湖光') >= 0) return 'huguang';
+        if (campusText.indexOf('海滨') >= 0) return 'haibin';
+        return null;
+    }
+
+    // 教务节次时间（cxRjc）：逐行校验，全部合法才采用（与 1.1.1 的上游 normalizeFetchedTimeSlots 一致）；
+    // 任一行格式、起止顺序、连续性不合法，这张候选表作废（换下一张）。第 4 节 11:05-11:55 是教务误填，改成 11:50
+    function fetchedPeriodTimesOf(rows) {
+        var seen = {};
+        var slots = [];
+        for (var i = 0; i < rows.length; i++) {
+            var row = rows[i] || {};
+            var numText = text(row.jcmc);
+            if (!/^[0-9]+$/.test(numText) || !text(row.qssj) || !text(row.jssj)) continue;
+            var num = parseInt(numText, 10);
+            if (num < 1 || seen[num]) continue;
+            var start = text(row.qssj).substring(0, 5);
+            var end = text(row.jssj).substring(0, 5);
+            if (!/^([01][0-9]|2[0-3]):[0-5][0-9]$/.test(start) || !/^([01][0-9]|2[0-3]):[0-5][0-9]$/.test(end)) return null;
+            if (num === 4 && start === '11:05' && end === '11:55') end = '11:50';
+            if (start >= end) return null;
+            seen[num] = true;
+            slots.push({ periodIndex: num, start: start, end: end });
+        }
+        if (!slots.length) return null;
+        slots.sort(function (a, b) { return a.periodIndex - b.periodIndex; });
+        for (var j = 0; j < slots.length; j++) {
+            if (slots[j].periodIndex !== j + 1) return null;
+            if (j > 0 && slots[j].start < slots[j - 1].end) return null;
+        }
+        return slots;
     }
 
     // 节次区间恰好是一段连堂特殊时间（第 3-4 节或第 7-8 节）就返回那一段，否则 null
@@ -540,7 +948,11 @@
     // ---------- 逐行转换 ----------
     var courses = [];
     var byName = {};
-    var missing = { name: 0, day: 0, period: 0, week: 0 };
+    var missing = { name: 0, day: 0, period: 0, week: 0, over: 0, text: 0 };
+    var skippedNames = [];   // 没导入的课名（去重），提醒里最多点 3 门
+    var excluded = [];       // 写着某几周不上、仍按有课导入的课
+    var uncommon = [];       // 统一解析读不准、退回已发布版读法的课
+    var toCheck = [];        // 带说明文字或单双同写、需要核对的课
     // 已导入、但教务没给上课教师 / 上课地点的课（按课名去重，提醒里说「N 门课」才准）
     var missingTeacherCourses = {};
     var missingLocationCourses = {};
@@ -654,22 +1066,66 @@
         return out;
     }
 
+    function skip(reason, name) {
+        missing[reason]++;
+        if (name && skippedNames.indexOf(name) < 0) skippedNames.push(name);
+    }
+
+    // 没导入的行合成一句：课名在前、处理办法在末尾；超过上限时少点几门课，保证末尾不被截掉
+    function skippedText(head, tail) {
+        var labels = {
+            name: '缺课程名', day: '缺星期或星期不在 1-7', period: '缺节次或节次超出 1-' + MAX_PERIOD + ' 节',
+            week: '缺周次', over: '周次全超出 1-' + MAX_WEEK + ' 周',
+            text: '周次写法认不出'
+        };
+        var reasons = [];
+        for (var key in labels) {
+            if (missing[key]) reasons.push(labels[key] + ' ' + missing[key] + ' 行');
+        }
+        var sample = weekSamples.length ? '，如「' + shortName(weekSamples[0]) + '」' : '';
+        var line = '';
+        for (var shown = 3; shown >= 0; shown--) {
+            var names = [];
+            for (var i = 0; i < skippedNames.length && i < shown; i++) names.push(shortName(skippedNames[i]));
+            var about = names.length
+                ? '（' + names.join('、') + (skippedNames.length > names.length ? ' 等' : '') + '）'
+                : '';
+            line = head + about + '：' + reasons.join('、') + sample + '。' + tail;
+            if (line.length <= MAX_WARNING_TEXT) break;
+        }
+        return line;
+    }
+
     for (var r = 0; r < rows.length; r++) {
         var row = rows[r] || {};
 
         var name = normalizeCourseName(row.kcmc);
-        if (!name) { missing.name++; continue; }
+        if (!name) { skip('name', ''); continue; }
 
         var day = intOf(row.xqj);
-        if (!(day >= 1 && day <= 7)) { missing.day++; continue; }
+        if (!(day >= 1 && day <= 7)) { skip('day', name); continue; }
 
         var sections = sectionsOf(row);
-        if (!sections) { missing.period++; continue; }
+        if (!sections) { skip('period', name); continue; }
 
-        var weeks = weeksOf(row.zcd);
+        // 先用统一解析；它说读不准（或有丢掉的段）就整串退回已发布版读法。末尾单双只管最后一段（同已发布版与上游）
+        var parsed = weeksOf(row.zcd, true);
+        var weeks = parsed.weeks;
+        var listed = null;
+        if (parsed.error || parsed.lost.length) {
+            var droppedBefore = droppedWeeks;
+            weeks = legacyWeeksOf(row.zcd);
+            // 第 0 周也被旧读法记成「超出」，那种不重复提醒；原文真写了 30 周以后的照旧提醒
+            if (!weeks.length || !/(^|[^0-9])(3[1-9]|[4-9][0-9])/.test(text(row.zcd))) droppedWeeks = droppedBefore;
+            listed = parsed.error === 'except' ? excluded : uncommon;
+        } else {
+            droppedWeeks += parsed.over;
+            if (parsed.note || parsed.both) listed = toCheck;
+        }
         if (!weeks.length) {
-            missing.week++;
-            var sample = text(row.zcd);
+            var reason = parsed.error === 'over' ? 'over' : (text(row.zcd) ? 'text' : 'week');
+            skip(reason, name);
+            var sample = reason === 'text' ? text(row.zcd) : '';
             if (sample && weekSamples.length < 3 && weekSamples.indexOf(sample) < 0) weekSamples.push(sample);
             continue;
         }
@@ -683,16 +1139,26 @@
         if ((!teacher || !location) && fieldSamples.length < 3 && fieldSamples.indexOf(name) < 0) {
             fieldSamples.push(name);
         }
-        entries.push({
-            course: courseOf(name, teacher || null),
-            name: name,
-            teacher: teacher,
-            location: location,
-            day: day,
-            start: sections.start,
-            end: sections.end,
-            weeks: weeks
-        });
+        if (listed) {
+            var quoted = text(row.zcd);
+            if (quoted.length > 30) quoted = quoted.substring(0, 29) + '…';
+            var about = shortName(name) + (listed === excluded ? '的周次里写着「' : '的周次「') + quoted + '」';
+            if (listed.indexOf(about) < 0) listed.push(about);
+        }
+
+        for (var part = 0; part < sections.parts.length; part++) {
+            entries.push({
+                course: courseOf(name, teacher || null),
+                name: name,
+                campus: campusOf(row),
+                teacher: teacher,
+                location: location,
+                day: day,
+                start: sections.parts[part].start,
+                end: sections.parts[part].end,
+                weeks: weeks
+            });
+        }
     }
 
     // 去完全相同的行 → 排序 → 阶段 1 → 再排序 → 阶段 2（与上游 mergeAndDistinctCourses 的两阶段一致，前面多一步去重）
@@ -705,9 +1171,26 @@
     // 合并后的每条 entry 按周次拆成 block（步长 2 → 单 / 双周，见 runsOf）
     var specialCourses = {};       // 命中连堂特殊时间的课（按课名去重）
     var specialNames = [];         // 提醒里点名用，按出现顺序
+    // 课上没写校区（或写的不是湖光、海滨）：同上游，按整张课表里最多的校区判断；一门都认不出才用并集
+    var campusCount = { huguang: 0, haibin: 0 };
+    var campusOrder = [];    // 平票取先出现的（同上游）
+    var mainCampus = null;
+    for (var cr = 0; cr < rows.length; cr++) {
+        var found = campusOf(rows[cr] || {});
+        if (found) {
+            if (!campusCount[found]) campusOrder.push(found);
+            campusCount[found]++;
+        }
+    }
+    for (var co = 0; co < campusOrder.length; co++) {
+        if (!mainCampus || campusCount[campusOrder[co]] > campusCount[mainCampus]) mainCampus = campusOrder[co];
+    }
+    var usedCampus = {};     // 命中特殊场地的课按哪套规则判断的，提醒里的场地说法跟着它
     for (var m = 0; m < merged.length; m++) {
         var item = merged[m];
-        if (specialBlockOf(item.start, item.end) && isSpecialVenue(item.location) && !specialCourses['n' + item.name]) {
+        var campus = item.campus || mainCampus;
+        if (specialBlockOf(item.start, item.end) && isSpecialVenue(item.location, campus) && !specialCourses['n' + item.name]) {
+            usedCampus[campus || 'all'] = true;
             specialCourses['n' + item.name] = true;
             specialNames.push(item.name);
         }
@@ -728,6 +1211,11 @@
         }
     }
 
+    var skipped = 0;
+    for (var skipKey in missing) skipped += missing[skipKey];
+    if (!courses.length && skipped > 0) {
+        throw new Error(skippedText('没有导入任何课程，' + skipped + ' 行都读不成', '请对照教务课表手动添加，或反馈给我们'));
+    }
     if (!courses.length) {
         throw new Error(
             '这个学期没有解析到任何课程：可能还没排课，也可能登录状态已失效。' +
@@ -756,7 +1244,10 @@
 
     var start;
     if (calendar.firstIso) {
-        start = { iso: mondayOfIso(calendar.firstIso), rule: '教务校历' };
+        // 校历从周日排起时，这一周里的周一是第二天，不能往前回退一整周
+        var first = new Date(calendar.firstIso + 'T00:00:00Z');
+        var monday = first.getUTCDay() === 0 ? isoOf(new Date(first.getTime() + 86400000)) : mondayOfIso(calendar.firstIso);
+        start = { iso: monday, rule: '教务校历' };
     } else {
         start = estimateStart(todayIso);
     }
@@ -792,27 +1283,65 @@
         return '第 ' + runs.join('、') + ' 节';
     }
 
-    // ---------- 节次时间：本校 10 节（固定，逐节照抄上游）；课表用到第 11 节及以后时，在上一节下课后顺推（统一修订 H3） ----------
-    var periodTimes = SCHOOL_PERIOD_TIMES.slice(0);
-    var tableLength = periodTimes.length;
+    // ---------- 节次时间 ----------
+    // 教务候选表按顺序取第一张合法的（fetchedPeriodTimesOf 逐行校验）；都不合法或没给，就只用本校固定表。
+    // 教务表只给前几节时，缺的节次先用本校固定表同号节次（开始不早于上一节下课才用），接不上再按课间 5 分钟、每节 45 分钟顺推
+    var fetchedTimes = null;
+    var invalidFetched = false;
+    for (var c = 0; c < fetchedPeriodRows.length && !fetchedTimes; c++) {
+        if (!Array.isArray(fetchedPeriodRows[c]) || !fetchedPeriodRows[c].length) continue;
+        fetchedTimes = fetchedPeriodTimesOf(fetchedPeriodRows[c]);
+        if (!fetchedTimes) invalidFetched = true;
+    }
+    var periodTimes = [];
+    var fromFetched = 0;     // 采用了教务给的节次数
+    var fromFixed = 0;       // 用本校固定表补的节次数
+    var fromExtended = 0;    // 顺推补的节次数
     var bySequence = [];
+    var givenList = [];      // 取自教务的节次号
+    var fixedList = [];      // 用本校固定时间的节次号
     var uncoveredFrom = 0;
-    for (var p = tableLength + 1; p <= maxPeriod; p++) {
-        var prevEnd = minutesOf(periodTimes[periodTimes.length - 1].end);
-        // 课间 5 分钟、每节 45 分钟顺推；顺推越过 23:59 就停，这一节起不再补
-        var nextStart = prevEnd + EXTEND_BREAK_MINUTES;
+    var lastEnd = -1;
+    var p;
+    for (p = 1; p <= maxPeriod || p <= (fetchedTimes ? fetchedTimes.length : SCHOOL_PERIOD_TIMES.length); p++) {
+        var given = fetchedTimes && fetchedTimes[p - 1] ? fetchedTimes[p - 1] : null;
+        var fixed = SCHOOL_PERIOD_TIMES[p - 1] || null;
+        if (given) {
+            periodTimes.push({ periodIndex: p, start: given.start, end: given.end });
+            fromFetched++;
+            givenList.push(p);
+            lastEnd = minutesOf(given.end);
+            continue;
+        }
+        if (fixed && (lastEnd < 0 || minutesOf(fixed.start) >= lastEnd)) {
+            periodTimes.push({ periodIndex: p, start: fixed.start, end: fixed.end });
+            fromFixed++;
+            fixedList.push(p);
+            lastEnd = minutesOf(fixed.end);
+            continue;
+        }
+        if (p > maxPeriod) break;
+        // 顺推：课间 5 分钟、每节 45 分钟；越过 23:59 就停，这一节起不再补
+        var nextStart = lastEnd + EXTEND_BREAK_MINUTES;
         var nextEnd = nextStart + EXTEND_CLASS_MINUTES;
         if (nextEnd > 23 * 60 + 59) { uncoveredFrom = p; break; }
         periodTimes.push({ periodIndex: p, start: hhmmOf(nextStart), end: hhmmOf(nextEnd) });
         bySequence.push(p);
+        fromExtended++;
+        lastEnd = nextEnd;
     }
-
+    // 只补到课表用到的节次为止，多出来的教务节次照样保留（已经在上面的循环里加入）
+    var lastSlot = periodTimes[periodTimes.length - 1];
 
     // ---------- warnings（顺序固定：算出来的、猜出来的、丢掉的都要说清楚） ----------
-    warn(
-        '只导入了教务系统当前选中的学期（' + name0 +
-        '）；要导入别的学期，请在教务页面里切到那个学期再点「提取课表」'
-    );
+    if (term.guessed) {
+        warn('页面上没有选中的学期，已按列表第一项（' + shortName(name0) + '）导入，学期不对的话开学日期也会错，请核对');
+    } else {
+        warn(
+            '只导入了教务系统当前选中的学期（' + name0 +
+            '）；要导入别的学期，请在教务页面里切到那个学期再点「提取课表」'
+        );
+    }
 
     if (calendar.firstIso) {
         warn('开学日期取自教务系统的学期周次校历：第 1 周从 ' + start.iso + ' 开始，请在学期管理里核对');
@@ -855,14 +1384,32 @@
         );
     }
 
-    // 节次时间没有从教务系统取（本校不请求节次时间），按本校固定的 10 节导入，这一点每次都说清楚
-    var lastSlot = SCHOOL_PERIOD_TIMES[SCHOOL_PERIOD_TIMES.length - 1];
-    warn(
-        '节次时间没有从教务系统取，已按本校固定的 ' + SCHOOL_PERIOD_TIMES.length + ' 节时间导入（第 1 节 ' +
-        SCHOOL_PERIOD_TIMES[0].start + '-' + SCHOOL_PERIOD_TIMES[0].end + '、第 ' + lastSlot.periodIndex + ' 节 ' +
-        lastSlot.start + '-' + lastSlot.end + '），与学校实际不符时请在学期管理里核对'
-    );
-    if (bySequence.length) {
+    // 节次时间来源：只说事实（没给 / 给了但有误未采用 / 全部取自教务 / 部分取自教务、其余用本校固定或顺推）
+    if (fromFetched === 0) {
+        var fixedLast = SCHOOL_PERIOD_TIMES[SCHOOL_PERIOD_TIMES.length - 1];
+        if (invalidFetched) {
+            warn(
+                '教务给的节次时间有误，未采用，已按本校固定的 ' + SCHOOL_PERIOD_TIMES.length + ' 节时间导入（第 1 节 ' +
+                SCHOOL_PERIOD_TIMES[0].start + '-' + SCHOOL_PERIOD_TIMES[0].end + '、第 ' + fixedLast.periodIndex + ' 节 ' +
+                fixedLast.start + '-' + fixedLast.end + '），与学校实际不符时请在学期管理里核对'
+            );
+        } else {
+            warn(
+                '教务系统没有给出节次时间，已按本校固定的 ' + SCHOOL_PERIOD_TIMES.length + ' 节时间导入（第 1 节 ' +
+                SCHOOL_PERIOD_TIMES[0].start + '-' + SCHOOL_PERIOD_TIMES[0].end + '、第 ' + fixedLast.periodIndex + ' 节 ' +
+                fixedLast.start + '-' + fixedLast.end + '），与学校实际不符时请在学期管理里核对'
+            );
+        }
+    } else if (fromFixed === 0 && fromExtended === 0) {
+        warn('节次时间取自教务系统（第 1-' + fromFetched + ' 节），请在学期管理里核对');
+    } else {
+        // 三种来源按节次分别写清楚：固定时间可能因为早于上一节下课而跳过，节次号不一定连续
+        var sources = [sectionsText(givenList) + '取自教务系统'];
+        if (fixedList.length) sources.push(sectionsText(fixedList) + '用本校固定时间');
+        if (bySequence.length) sources.push(sectionsText(bySequence) + '按课间 5 分钟、每节 45 分钟顺推');
+        warn('节次时间：' + sources.join('，') + '，请在学期管理里核对');
+    }
+    if (bySequence.length && fromFetched === 0) {
         warn(
             '课表用到了' + sectionsText(bySequence) + '，本校固定的节次时间没有覆盖，' +
             '已按上一节下课后课间 5 分钟、每节 45 分钟顺推补上，请在学期管理里核对'
@@ -888,7 +1435,8 @@
         }
         warn(
             '有 ' + specialNames.length + ' 门课（例如 ' + specialShown.join('、') + '）在' +
-            SPECIAL_VENUES.venueText +
+            (usedCampus.all || (usedCampus.huguang && usedCampus.haibin) ? SPECIAL_VENUES.venueText
+                : (usedCampus.huguang ? '广学楼、明德楼' : '实验楼及球场等室外场地')) +
             '上' + rangeTexts.join('或') + '：学校给这两段连堂另排了上课时间（' + blockTexts.join('、') +
             '），与课表里显示的节次时间略有出入，请以学校实际为准'
         );
@@ -923,22 +1471,21 @@
         );
     }
 
-    var skipped = missing.name + missing.day + missing.period + missing.week;
-    if (skipped > 0) {
-        var reasons = [];
-        if (missing.name) reasons.push('缺课程名 ' + missing.name + ' 行');
-        if (missing.day) reasons.push('缺星期（或星期不在 1-7）' + missing.day + ' 行');
-        if (missing.period) reasons.push('缺节次（或节次超出 1-' + MAX_PERIOD + ' 节）' + missing.period + ' 行');
-        if (missing.week) reasons.push('缺周次（或周次全超出 1-' + MAX_WEEK + ' 周）' + missing.week + ' 行');
-        if (weekSamples.length) {
-            var sampleTexts = [];
-            for (var ws = 0; ws < weekSamples.length; ws++) sampleTexts.push(shortName(weekSamples[ws]));
-            reasons.push('认不出的周次写法如「' + sampleTexts.join('」「') + '」');
+    // 超过上限时少列几门，保证末尾的处理办法不被截掉
+    function warnListed(list, tail) {
+        if (!list.length) return;
+        var line = '';
+        for (var shown = 3; shown >= 1; shown--) {
+            line = list.slice(0, shown).join('、') + (list.length > shown ? '等' : '') + tail;
+            if (line.length <= MAX_WARNING_TEXT) break;
         }
-        warn(
-            '有 ' + skipped + ' 行课表数据不全（' + reasons.join('、') +
-            '），已跳过：教务数据不完整时会出现，如发现少课请反馈'
-        );
+        warn(line);
+    }
+    warnListed(excluded, '，有几周可能不上课，现在仍按有课导入，请对照教务课表核对');
+    warnListed(uncommon, '写法不常见，请对照教务课表核对');
+    warnListed(toCheck, '已按能认出的周次导入，请对照教务课表核对');
+    if (skipped > 0) {
+        warn(skippedText('有 ' + skipped + ' 行课表没有导入', '请对照教务课表手动添加'));
     }
     // 缺教师 / 缺教室：课照常导入（对应项为空），但按类型汇总计数说出来，不静默
     var missingTeacher = countKeys(missingTeacherCourses);
@@ -957,28 +1504,8 @@
             emptyText + '，可在「编辑课程」里补上'
         );
     }
-    if (serialGroups > 0) {
-        warn(
-            '有 ' + serialGroups + ' 处括号里只写了纯数字（如「(1)」「(1-2)」）：那是教学班序号不是周次，' +
-            '已忽略，请核对这几门课的周次'
-        );
-    }
-    if (noteGroups > 0) {
-        warn(
-            '有 ' + noteGroups + ' 处周次里的括号备注（如「' + noteSample + '」）不是周次，' +
-            '已忽略，请核对这几门课的周次'
-        );
-    }
     if (droppedWeeks > 0) {
         warn('有 ' + droppedWeeks + ' 个周次超出 1-' + MAX_WEEK + ' 周，已丢弃（教务给出的周次不正常）');
-    }
-    if (orphanMarkers > 0) {
-        warn('有 ' + orphanMarkers + ' 处「单/双」标记找不到对应的周次（教务数据写得不完整），这些标记已忽略');
-    }
-    if (bothMarks > 0) {
-        warn(
-            '有 ' + bothMarks + ' 处周次里「单」「双」同时出现（如「1-16周(单双周)」），已按每周都上处理，请核对'
-        );
     }
     if (sparseRows > 0) {
         warn(
@@ -989,7 +1516,7 @@
 
     // 兜底：真到了上限就说清楚（正常路径下这些计数永远是 0）
     if (droppedWarnings > 0) {
-        warnings[MAX_WARNINGS - 1] = '另有 ' + droppedWarnings + ' 条核对提示超出上限未显示';
+        warnings[MAX_WARNINGS - 1] = '另有 ' + (droppedWarnings + 1) + ' 条核对提示超出上限未显示';
     }
 
     return JSON.stringify({

@@ -1,0 +1,66 @@
+{
+  "source": "qz-jsxsd",
+  "pageUrl": "https://jwc.gdsspt.edu.cn/jsxsd/xskb/xskb_list.do",
+  "now": "2026-03-04",
+  "term": {
+    "code": "2025-2026-2",
+    "label": "2025-2026学年第二学期"
+  },
+  "rows": [
+    {
+      "blocks": [
+        {
+          "day": 1,
+          "name": "语文",
+          "teachers": [],
+          "weekText": "1-16周",
+          "rooms": [],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 2,
+          "name": "英语",
+          "teachers": [
+            "未知教师"
+          ],
+          "weekText": "1-16周",
+          "rooms": [
+            "待定"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 3,
+          "name": "体育",
+          "teachers": [
+            "未知老师"
+          ],
+          "weekText": "1-16周",
+          "rooms": [
+            "操场"
+          ],
+          "buildings": [
+            "未知地点"
+          ],
+          "label": "第1-2节"
+        }
+      ]
+    }
+  ],
+  "calendar": {
+    "rows": [
+      {
+        "first": "1",
+        "dates": [
+          "2026年02月23日"
+        ]
+      },
+      {
+        "first": "18",
+        "dates": []
+      }
+    ]
+  }
+}

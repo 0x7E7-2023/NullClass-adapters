@@ -1,0 +1,116 @@
+{
+  "specVersion": 1,
+  "key": "ucass",
+  "name": "中国社会科学院大学",
+  "initial": "Z",
+  "version": "1.0.0",
+  "author": "上游 白舟（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://info.ucass.edu.cn/",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": ["ut.ucass.edu.cn"],
+  "fixtures": [
+    {
+      "name": "合成用例：基本两门课（教师地点齐全，无开学日期，按提取日推算）",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：周次各写法（全周、单周、双周、前后置单双、整串末尾单双、超 30 周截断、第几周）",
+      "extracted": "fixtures/week-forms.extracted.json",
+      "expected": "fixtures/week-forms.expected.json"
+    },
+    {
+      "name": "合成用例：同一门课两个时段（不连续节次），同课同教师合并",
+      "extracted": "fixtures/gaps-periods.extracted.json",
+      "expected": "fixtures/gaps-periods.expected.json"
+    },
+    {
+      "name": "合成用例：缺教师、缺地点，占位词「未知」「待定」不当真名",
+      "extracted": "fixtures/missing.extracted.json",
+      "expected": "fixtures/missing.expected.json"
+    },
+    {
+      "name": "合成用例：钟点对不上内置节次（19:00–22:15 按重叠记录，12:15–13:20 按最接近记录）",
+      "extracted": "fixtures/out-of-table.extracted.json",
+      "expected": "fixtures/out-of-table.expected.json"
+    },
+    {
+      "name": "合成用例：长课名提醒截到 20 字，课程照常导入，钟点对不上提醒写明原钟点",
+      "extracted": "fixtures/long-name.extracted.json",
+      "expected": "fixtures/long-name.expected.json"
+    },
+    {
+      "name": "合成用例：提醒超过 20 条（1 条没导入加 22 条钟点核对），没导入的排在前面，末条为「另有 5 条」",
+      "extracted": "fixtures/overflow.extracted.json",
+      "expected": "fixtures/overflow.expected.json"
+    },
+    {
+      "name": "合成用例：倒序继承地点教师、同课不同教师分开、整行对不上不导入、「周一鸣」不当星期",
+      "extracted": "fixtures/rules.extracted.json",
+      "expected": "fixtures/rules.expected.json"
+    },
+    {
+      "name": "合成用例：第 0 周只跳过一门、前段写周时末尾单周只管后段、地点带数字接周次、外聘教师、各种横线、未指定占位、超 30 周与未排课分别汇总",
+      "extracted": "fixtures/edge.extracted.json",
+      "expected": "fixtures/edge.expected.json"
+    },
+    {
+      "name": "合成用例：学期没有服务端选中项，按下拉框显示项导入并提醒核对",
+      "extracted": "fixtures/term-guessed.extracted.json",
+      "expected": "fixtures/term-guessed.expected.json"
+    },
+    {
+      "name": "合成用例：分号与换行分开时段、横线房号、房号后空格接第几周或单双标记",
+      "extracted": "fixtures/boundary.extracted.json",
+      "expected": "fixtures/boundary.expected.json"
+    },
+    {
+      "name": "合成用例：周次紧贴教师或地点、名字末字是「双」、分不清时整门跳过并点名",
+      "extracted": "fixtures/glued.extracted.json",
+      "expected": "fixtures/glued.expected.json"
+    },
+    {
+      "name": "合成用例：括号里排除某几周的整门跳过、学分括号忽略、末尾单周管整串",
+      "extracted": "fixtures/special.extracted.json",
+      "expected": "fixtures/special.expected.json"
+    },
+    {
+      "name": "合成用例：按换行、分号或空格切出周次，地点里的括号和横线不受影响",
+      "extracted": "fixtures/cut.extracted.json",
+      "expected": "fixtures/cut.expected.json"
+    },
+    {
+      "name": "合成用例：分不清的连写、特殊说明和认不出的周次整门跳过并点名",
+      "extracted": "fixtures/cut-skip.extracted.json",
+      "expected": "fixtures/cut-skip.expected.json"
+    },
+    {
+      "name": "合成用例：括号房号、单双分段、地点带括号和横线、分号与逗号换行的两位教师",
+      "extracted": "fixtures/review.extracted.json",
+      "expected": "fixtures/review.expected.json"
+    },
+    {
+      "name": "合成用例：和、除、裸区间与十一种停课说明整门跳过并点名",
+      "extracted": "fixtures/review-skip.extracted.json",
+      "expected": "fixtures/review-skip.expected.json"
+    },
+    {
+      "name": "合成用例：后续时段的逗号列举、周次折行、地点带数字或单周字样、分号后教师、超 30 周按不重复周数计",
+      "extracted": "fixtures/relax.extracted.json",
+      "expected": "fixtures/relax.expected.json"
+    },
+    {
+      "name": "合成用例：两种读法都说得通的连写整门跳过并点名",
+      "extracted": "fixtures/relax-skip.extracted.json",
+      "expected": "fixtures/relax-skip.expected.json"
+    },
+    {
+      "name": "合成用例：周次被换行折开（首个和后续时段）、两位教师后的列举折行",
+      "extracted": "fixtures/wrap.extracted.json",
+      "expected": "fixtures/wrap.expected.json"
+    }
+  ]
+}

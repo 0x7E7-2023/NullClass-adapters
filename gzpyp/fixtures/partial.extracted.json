@@ -1,0 +1,88 @@
+{
+ "source": "qz-jsxsd",
+ "pageUrl": "https://jiaowu.gzpyp.edu.cn/jsxsd/xskb/xskb_list.do",
+ "now": "2026-09-10",
+ "term": {
+  "code": "2026-2027-1",
+  "label": "2026-2027学年第一学期"
+ },
+ "rows": [
+  {
+   "blocks": [
+    {
+     "day": 1,
+     "name": "空格节次",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周[1 2节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 2,
+     "name": "跳节课",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周[1 3节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 3,
+     "name": "缺段课",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "0-2,4-8周[01-02节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 4,
+     "name": "怪段课",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周,9-10周前[01-02节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 5,
+     "name": "晚段课",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-8周[01-02-17-18节]",
+     "rooms": [
+      "教1-101"
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": {
+  "rows": [
+   {
+    "first": "1",
+    "dates": [
+     "2026年09月07日"
+    ]
+   },
+   {
+    "first": "18",
+    "dates": []
+   }
+  ],
+  "terms": [
+   "2025-2026-2",
+   "2026-2027-1"
+  ]
+ }
+}

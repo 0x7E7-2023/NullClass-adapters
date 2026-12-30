@@ -1,0 +1,45 @@
+{
+  "term": {
+    "id": "2026-2027-1",
+    "name": "2026-2027学年第一学期",
+    "source": "current",
+    "count": 1
+  },
+  "campus": {
+    "id": "99",
+    "name": "默认节次模式",
+    "source": "only",
+    "count": 1
+  },
+  "today": "2026-10-14",
+  "firstWeekDates": [
+    "2026-09-09",
+    "2026-09-07"
+  ],
+  "teachingWeeks": 20,
+  "rows": [
+    {
+      "courseName": "备注带房间号",
+      "teacherName": "陈老师",
+      "location": "实验楼9",
+      "classWeekDetails": "3 周-101教室",
+      "weekNoteDetail": "101,102"
+    },
+    {
+      "courseName": "钟点不同的课",
+      "teacherName": "王老师",
+      "location": "教学楼102",
+      "classWeekDetails": "1-16周",
+      "weekNoteDetail": "305,306",
+      "startTime": "13:30",
+      "endTIme": "15:10"
+    },
+    {
+      "courseName": "晚间实验",
+      "teacherName": "李老师",
+      "location": "教学楼101",
+      "classWeekDetails": "1-16周",
+      "weekNoteDetail": "413"
+    }
+  ]
+}

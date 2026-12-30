@@ -1,0 +1,262 @@
+{
+  "_note": "合成数据",
+  "now": "2026-09-12",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027学年第一学期",
+    "source": "select-selected"
+  },
+  "calendar": null,
+  "rows": [
+    [
+      {
+        "col": 0,
+        "span": 1,
+        "text": "",
+        "parts": []
+      },
+      {
+        "col": 1,
+        "span": 1,
+        "text": "星期一",
+        "parts": []
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "text": "星期二",
+        "parts": []
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "text": "星期三",
+        "parts": []
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "text": "星期四",
+        "parts": []
+      },
+      {
+        "col": 5,
+        "span": 1,
+        "text": "星期五",
+        "parts": []
+      },
+      {
+        "col": 6,
+        "span": 1,
+        "text": "星期六",
+        "parts": []
+      },
+      {
+        "col": 7,
+        "span": 1,
+        "text": "星期日",
+        "parts": []
+      }
+    ],
+    [
+      {
+        "col": 0,
+        "span": 1,
+        "text": "第1-2节",
+        "parts": []
+      },
+      {
+        "col": 1,
+        "span": 1,
+        "slot": true,
+        "text": "",
+        "parts": [
+          {
+            "name": "课甲",
+            "fonts": [
+              {
+                "title": "教师",
+                "text": "王丽"
+              },
+              {
+                "title": "周次(节次)",
+                "text": "1-16周/单[01-02节]"
+              },
+              {
+                "title": "教室",
+                "text": "教101"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "col": 2,
+        "span": 1,
+        "slot": true,
+        "text": "",
+        "parts": [
+          {
+            "name": "课乙",
+            "fonts": [
+              {
+                "title": "教师",
+                "text": "王丽"
+              },
+              {
+                "title": "周次(节次)",
+                "text": "1-16周。[01-02节]"
+              },
+              {
+                "title": "教室",
+                "text": "教101"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "col": 3,
+        "span": 1,
+        "slot": true,
+        "text": "",
+        "parts": [
+          {
+            "name": "课丙",
+            "fonts": [
+              {
+                "title": "教师",
+                "text": "王丽"
+              },
+              {
+                "title": "周次(节次)",
+                "text": "1-16(周)[01-02节] 线上"
+              },
+              {
+                "title": "教室",
+                "text": "教101"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "col": 4,
+        "span": 1,
+        "slot": true,
+        "text": "",
+        "parts": [
+          {
+            "name": "课丁",
+            "fonts": [
+              {
+                "title": "教师",
+                "text": "王丽"
+              },
+              {
+                "title": "周次(节次)",
+                "text": "1-16周[01-02节][03-04节] 第5周停课"
+              },
+              {
+                "title": "教室",
+                "text": "教101"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "col": 5,
+        "span": 1,
+        "slot": true,
+        "text": "",
+        "parts": [
+          {
+            "name": "课戊",
+            "fonts": [
+              {
+                "title": "教师",
+                "text": "王丽"
+              },
+              {
+                "title": "周次(节次)",
+                "text": "1-9,11-16(单周)[01-02节]"
+              },
+              {
+                "title": "教室",
+                "text": "教101"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "col": 6,
+        "span": 1,
+        "slot": true,
+        "text": "",
+        "parts": [
+          {
+            "name": "课己",
+            "fonts": [
+              {
+                "title": "教师",
+                "text": "王丽"
+              },
+              {
+                "title": "周次(节次)",
+                "text": "1-8周[01-02节]实训楼B203"
+              },
+              {
+                "title": "教室",
+                "text": "教101"
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "col": 7,
+        "span": 1,
+        "slot": true,
+        "text": "",
+        "parts": [
+          {
+            "name": "课庚",
+            "fonts": [
+              {
+                "title": "教师",
+                "text": "王丽"
+              },
+              {
+                "title": "周次(节次)",
+                "text": "1-32周[01-02节]"
+              },
+              {
+                "title": "教室",
+                "text": "教101"
+              }
+            ]
+          },
+          {
+            "name": "课辛",
+            "fonts": [
+              {
+                "title": "教师",
+                "text": "王丽"
+              },
+              {
+                "title": "周次(节次)",
+                "text": "1-8周[01-02节]见12周通知"
+              },
+              {
+                "title": "教室",
+                "text": "教101"
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  ]
+}

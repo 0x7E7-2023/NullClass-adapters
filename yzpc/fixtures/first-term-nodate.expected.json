@@ -1,0 +1,88 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "本次导入的是学期列表里最近的学期（页面上没有标出当前学期）：2025-2026 第1学期，请核对是不是要导入的学期。",
+    "已按教室名判断为高邮湖校区，使用它的节次时间（共 10 节）。",
+    "教务没有给出这个学期的开始日期，已推算第 1 周从 2025 年 9 月 1 日开始，请在学期管理里核对成学校实际开学日。",
+    "教务没有给出学期周数，总周数暂按 20 周计算，如与实际不符请在学期管理里改。"
+  ],
+  "terms": [
+    {
+      "name": "2025-2026 第1学期",
+      "firstDay": "2025-09-01",
+      "totalWeeks": 20,
+      "periodTimes": [
+        {
+          "periodIndex": 1,
+          "start": "08:30",
+          "end": "09:15"
+        },
+        {
+          "periodIndex": 2,
+          "start": "09:25",
+          "end": "10:10"
+        },
+        {
+          "periodIndex": 3,
+          "start": "10:25",
+          "end": "11:10"
+        },
+        {
+          "periodIndex": 4,
+          "start": "11:20",
+          "end": "12:05"
+        },
+        {
+          "periodIndex": 5,
+          "start": "14:00",
+          "end": "14:45"
+        },
+        {
+          "periodIndex": 6,
+          "start": "14:55",
+          "end": "15:40"
+        },
+        {
+          "periodIndex": 7,
+          "start": "15:55",
+          "end": "16:40"
+        },
+        {
+          "periodIndex": 8,
+          "start": "16:50",
+          "end": "17:35"
+        },
+        {
+          "periodIndex": 9,
+          "start": "19:00",
+          "end": "19:45"
+        },
+        {
+          "periodIndex": 10,
+          "start": "19:55",
+          "end": "20:40"
+        }
+      ],
+      "courses": [
+        {
+          "name": "形势与政策",
+          "teacher": "杨老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 20,
+              "weekType": "ALL",
+              "location": "教学楼A"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

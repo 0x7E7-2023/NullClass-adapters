@@ -1,0 +1,123 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "只导入了教务系统当前选中的学期（2026-2027学年第一学期）；要导入别的学期，请在教务页面里切到那个学期再点「提取课表」",
+    "教务系统没有给出可用的开学日期，第 1 周按「第一学期 = 9 月 1 日所在周的周一」推算为 2026-08-31，请在学期管理里核对成学校实际开学日",
+    "课表里有第 22 周的课，超过 20 周，学期总周数已按 22 周导入，如与实际不符可在学期管理里改",
+    "教务系统没有给出节次时间，已按默认的 12 节导入（第 1 节 08:30-09:10），时间可能与学校实际作息不符，请在学期管理里核对",
+    "课表用到的节次超出了现有的节次时间，已补上：第 13、14 节按上一节下课后课间 5 分钟、每节 45 分钟顺推，请在学期管理里核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 22,
+      "periodTimes": [
+        {
+          "periodIndex": 1,
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "periodIndex": 2,
+          "start": "09:20",
+          "end": "10:00"
+        },
+        {
+          "periodIndex": 3,
+          "start": "10:20",
+          "end": "11:00"
+        },
+        {
+          "periodIndex": 4,
+          "start": "11:10",
+          "end": "11:50"
+        },
+        {
+          "periodIndex": 5,
+          "start": "12:40",
+          "end": "13:20"
+        },
+        {
+          "periodIndex": 6,
+          "start": "13:30",
+          "end": "14:10"
+        },
+        {
+          "periodIndex": 7,
+          "start": "14:30",
+          "end": "15:10"
+        },
+        {
+          "periodIndex": 8,
+          "start": "15:20",
+          "end": "16:00"
+        },
+        {
+          "periodIndex": 9,
+          "start": "16:20",
+          "end": "17:00"
+        },
+        {
+          "periodIndex": 10,
+          "start": "17:10",
+          "end": "17:50"
+        },
+        {
+          "periodIndex": 11,
+          "start": "19:00",
+          "end": "19:40"
+        },
+        {
+          "periodIndex": 12,
+          "start": "19:50",
+          "end": "20:30"
+        },
+        {
+          "periodIndex": 13,
+          "start": "20:35",
+          "end": "21:20"
+        },
+        {
+          "periodIndex": 14,
+          "start": "21:25",
+          "end": "22:10"
+        }
+      ],
+      "courses": [
+        {
+          "name": "高等数学",
+          "teacher": "甲老师",
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "毕业设计指导",
+          "teacher": "丁老师",
+          "blocks": [
+            {
+              "dayOfWeek": 5,
+              "startPeriod": 13,
+              "endPeriod": 14,
+              "startWeek": 1,
+              "endWeek": 22,
+              "weekType": "ALL",
+              "location": "教9"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

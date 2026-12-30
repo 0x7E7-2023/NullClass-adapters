@@ -1,0 +1,176 @@
+{
+ "specVersion": 1,
+ "kind": "schedule",
+ "ocrAssisted": false,
+ "warnings": [
+  "有 1 门课教务没有给任课教师，已留空（体育），可在对应课程的「编辑课程」里补充",
+  "有 1 门课教务没有给上课地点，已留空（体育），可在对应课程的「编辑课程」里补充"
+ ],
+ "terms": [
+  {
+   "name": "2026-2027学年第一学期",
+   "firstDay": "2026-09-07",
+   "totalWeeks": 20,
+   "periodTimes": [
+    {
+     "periodIndex": 1,
+     "start": "08:30",
+     "end": "09:15"
+    },
+    {
+     "periodIndex": 2,
+     "start": "09:15",
+     "end": "10:00"
+    },
+    {
+     "periodIndex": 3,
+     "start": "10:25",
+     "end": "11:10"
+    },
+    {
+     "periodIndex": 4,
+     "start": "11:10",
+     "end": "11:55"
+    },
+    {
+     "periodIndex": 5,
+     "start": "12:40",
+     "end": "13:25"
+    },
+    {
+     "periodIndex": 6,
+     "start": "13:25",
+     "end": "14:10"
+    },
+    {
+     "periodIndex": 7,
+     "start": "14:30",
+     "end": "15:15"
+    },
+    {
+     "periodIndex": 8,
+     "start": "15:15",
+     "end": "16:00"
+    },
+    {
+     "periodIndex": 9,
+     "start": "16:25",
+     "end": "17:10"
+    },
+    {
+     "periodIndex": 10,
+     "start": "17:10",
+     "end": "17:55"
+    },
+    {
+     "periodIndex": 11,
+     "start": "19:00",
+     "end": "19:45"
+    },
+    {
+     "periodIndex": 12,
+     "start": "19:45",
+     "end": "20:30"
+    },
+    {
+     "periodIndex": 13,
+     "start": "20:35",
+     "end": "21:20"
+    }
+   ],
+   "courses": [
+    {
+     "name": "高等数学",
+     "teacher": "甲老师",
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 1,
+       "startPeriod": 1,
+       "endPeriod": 2,
+       "startWeek": 1,
+       "endWeek": 16,
+       "weekType": "ALL",
+       "location": "教1-101"
+      },
+      {
+       "dayOfWeek": 1,
+       "startPeriod": 5,
+       "endPeriod": 6,
+       "startWeek": 1,
+       "endWeek": 16,
+       "weekType": "ALL",
+       "location": "教1-101"
+      }
+     ]
+    },
+    {
+     "name": "大学英语",
+     "teacher": "乙老师",
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 2,
+       "startPeriod": 3,
+       "endPeriod": 4,
+       "startWeek": 1,
+       "endWeek": 15,
+       "weekType": "ODD",
+       "location": "教2-201"
+      },
+      {
+       "dayOfWeek": 3,
+       "startPeriod": 3,
+       "endPeriod": 4,
+       "startWeek": 2,
+       "endWeek": 16,
+       "weekType": "EVEN",
+       "location": "教2-201"
+      }
+     ]
+    },
+    {
+     "name": "体育",
+     "teacher": null,
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 4,
+       "startPeriod": 7,
+       "endPeriod": 8,
+       "startWeek": 1,
+       "endWeek": 16,
+       "weekType": "ALL",
+       "location": null
+      }
+     ]
+    },
+    {
+     "name": "线性代数",
+     "teacher": "甲老师",
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 5,
+       "startPeriod": 1,
+       "endPeriod": 2,
+       "startWeek": 1,
+       "endWeek": 16,
+       "weekType": "ALL",
+       "location": "教1-101"
+      },
+      {
+       "dayOfWeek": 5,
+       "startPeriod": 5,
+       "endPeriod": 6,
+       "startWeek": 1,
+       "endWeek": 16,
+       "weekType": "ALL",
+       "location": "教1-101"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

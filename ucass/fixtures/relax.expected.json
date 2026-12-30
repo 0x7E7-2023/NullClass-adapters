@@ -1,0 +1,952 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "开学日期教务页面上没有，已按提取当天所在周的周一（2026-09-14）推算，请在「学期管理」里核对",
+    "课表最晚排到第 30 周，已把学期总周数改为 30 周，请在「学期管理」里核对",
+    "周次和教室可能连在一起写，有 5 处：「地点后列举」「健身房」「语音教室」等，已导入，请到教务系统核对周次和教室",
+    "有 6 个周次超过 30 周（「超周」），已丢弃，请到教务系统核对"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-14",
+      "totalWeeks": 30,
+      "periodTimes": [
+        {
+          "periodIndex": 1,
+          "start": "08:00",
+          "end": "08:45"
+        },
+        {
+          "periodIndex": 2,
+          "start": "08:50",
+          "end": "09:35"
+        },
+        {
+          "periodIndex": 3,
+          "start": "09:45",
+          "end": "10:30"
+        },
+        {
+          "periodIndex": 4,
+          "start": "10:35",
+          "end": "11:20"
+        },
+        {
+          "periodIndex": 5,
+          "start": "11:25",
+          "end": "12:10"
+        },
+        {
+          "periodIndex": 6,
+          "start": "13:50",
+          "end": "14:35"
+        },
+        {
+          "periodIndex": 7,
+          "start": "14:40",
+          "end": "15:25"
+        },
+        {
+          "periodIndex": 8,
+          "start": "15:35",
+          "end": "16:20"
+        },
+        {
+          "periodIndex": 9,
+          "start": "16:25",
+          "end": "17:10"
+        },
+        {
+          "periodIndex": 10,
+          "start": "17:15",
+          "end": "18:00"
+        },
+        {
+          "periodIndex": 11,
+          "start": "19:00",
+          "end": "19:45"
+        },
+        {
+          "periodIndex": 12,
+          "start": "19:50",
+          "end": "20:35"
+        },
+        {
+          "periodIndex": 13,
+          "start": "20:40",
+          "end": "21:25"
+        }
+      ],
+      "courses": [
+        {
+          "name": "教师后列举",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "A301"
+            }
+          ]
+        },
+        {
+          "name": "教师后列举",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 3,
+              "endWeek": 3,
+              "weekType": "ALL",
+              "location": "教2"
+            },
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 11,
+              "endWeek": 11,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "地点后列举",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "操场"
+            }
+          ]
+        },
+        {
+          "name": "地点后列举",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 5,
+              "endWeek": 5,
+              "weekType": "ALL",
+              "location": "教2"
+            },
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 9,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "零号地点",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "0"
+            }
+          ]
+        },
+        {
+          "name": "零号地点",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 5,
+              "endWeek": 5,
+              "weekType": "ALL",
+              "location": "教2"
+            },
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 9,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "楼号分号",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "综合楼2-10"
+            }
+          ]
+        },
+        {
+          "name": "楼号分号",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 11,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "楼号换行",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "综合楼2-10"
+            }
+          ]
+        },
+        {
+          "name": "楼号换行",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 11,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "第字折行",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "操场"
+            }
+          ]
+        },
+        {
+          "name": "第字折行",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 1,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "横线折行",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "操场"
+            }
+          ]
+        },
+        {
+          "name": "横线折行",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "区间逗号折行",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "操场"
+            }
+          ]
+        },
+        {
+          "name": "区间逗号折行",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "教2"
+            },
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 10,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "双周折行",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "操场"
+            }
+          ]
+        },
+        {
+          "name": "双周折行",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 2,
+              "endWeek": 16,
+              "weekType": "EVEN",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "健身房",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "健身房"
+            }
+          ]
+        },
+        {
+          "name": "健身房",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 12,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "语音教室",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "语音教室"
+            }
+          ]
+        },
+        {
+          "name": "语音教室",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 11,
+              "endWeek": 11,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "周年礼堂",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "60周年礼堂"
+            }
+          ]
+        },
+        {
+          "name": "周年礼堂",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 9,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "地点带单",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "教1(单)"
+            }
+          ]
+        },
+        {
+          "name": "地点带单",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 9,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "分号教师空格",
+          "teacher": "张三、李四",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "分号教师空格",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 9,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "停车场折行",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "操场(停车场2号)"
+            }
+          ]
+        },
+        {
+          "name": "停车场折行",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 3,
+              "endWeek": 3,
+              "weekType": "ALL",
+              "location": "教2"
+            },
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 11,
+              "endWeek": 11,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "姓名数字折行",
+          "teacher": "单某",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "姓名数字折行",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 5,
+              "endWeek": 5,
+              "weekType": "ALL",
+              "location": "教2"
+            },
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 9,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "房号逗号姓名",
+          "teacher": "张和",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "机房 2"
+            }
+          ]
+        },
+        {
+          "name": "房号逗号姓名",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 10,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "教师后两数",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "操场"
+            }
+          ]
+        },
+        {
+          "name": "教师后两数",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 2,
+              "endWeek": 2,
+              "weekType": "ALL",
+              "location": "教2"
+            },
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 9,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "教室第周",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "第1-2教室"
+            }
+          ]
+        },
+        {
+          "name": "教室第周",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "超周",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 29,
+              "endWeek": 30,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "紧贴教师区间",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "紧贴教师区间",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 12,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "分号不算折行",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "教学楼 2-10"
+            }
+          ]
+        },
+        {
+          "name": "分号不算折行",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 9,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "横线开头折行",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "操场"
+            }
+          ]
+        },
+        {
+          "name": "横线开头折行",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "健身房列举",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "健身房"
+            }
+          ]
+        },
+        {
+          "name": "健身房列举",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 3,
+              "endWeek": 3,
+              "weekType": "ALL",
+              "location": "教2"
+            },
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 11,
+              "endWeek": 11,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        },
+        {
+          "name": "健身房换行列举",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "健身房"
+            }
+          ]
+        },
+        {
+          "name": "健身房换行列举",
+          "teacher": "王",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 5,
+              "endWeek": 5,
+              "weekType": "ALL",
+              "location": "教2"
+            },
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 1,
+              "startWeek": 9,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

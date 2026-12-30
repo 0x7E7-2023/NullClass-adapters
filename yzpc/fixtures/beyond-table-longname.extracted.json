@@ -1,0 +1,16 @@
+{
+  "_note": "合成 fixture：不是真实抓取。节次超出校区表：第 12 节接得上内置表，第 13 节按课间 5 分钟顺推；崇思楼长课名截短进提醒。课程、教师、教室均为虚构，不含学号、姓名。只保证同样的输入永远得到同样的输出。",
+  "today": "2026-10-08",
+  "semester": {
+    "id": "1004",
+    "schoolYear": "2026-2027",
+    "rawName": "1",
+    "source": "page"
+  },
+  "campus": {
+    "key": "SXH",
+    "source": "auto"
+  },
+  "calendar": "<div>开始/结束日期： 2026-08-31 ~ 2027-01-15 (20)</div>",
+  "courseTable": "new CourseTable(); var unitCount = 13;\nvar actTeachers = [{id:1,name:\"刘老师\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"4001\", \"晚自习\", \"1\", \"综合楼101(瘦西湖校区)\", \"01111\", null, null, assistantName, \"\", \"\");\nindex = 0*unitCount+11;\nindex = 0*unitCount+12;\nvar actTeachers = [{id:2,name:\"陈老师\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"4002\", \"中国古代文学与社会文化发展史专题研究与实践(00C10010.01)\", \"1\", \"崇思楼201(瘦西湖校区)\", \"01111\", null, null, assistantName, \"\", \"\");\nindex = 2*unitCount+3;"
+}

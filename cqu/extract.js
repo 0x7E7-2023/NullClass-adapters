@@ -8,7 +8,7 @@
     // 移植改动：
     //   1. ES6 改为 ES5 与 Promise 链；拾光保存桥、提示条、任务完成通知都不移植（空课由宿主保存载荷）。
     //   2. 登录判定照上游：主机不是 my.cqu.edu.cn，或页面里读不到学号，直接给大白话提示，一个请求都不发。
-    //   3. 登录令牌照上游取 localStorage 的 cqu_edu_ACCESS_TOKEN，只放进发往本校同源接口的
+    //   3. 登录令牌照上游取 localStorage 的 workspace_auth_ACCESS_TOKEN（没有再取 cqu_edu_ACCESS_TOKEN），只放进发往本校同源接口的
     //      Authorization 头；不交出去、不写进报错或提醒。
     //   4. 学号照上游从页面 .trigger-user-name 的 [学号] 里读，只作为课表接口的请求体；
     //      学号是个人信息，不进交出的对象、不进提醒、不进报错。
@@ -30,7 +30,8 @@
     // 第 2-4 条失败不影响导入（交 null，parse.js 回落到推算并写进提醒）；第 5 条失败整次报错。
 
     var HOST = 'my.cqu.edu.cn';
-    var TOKEN_KEY = 'cqu_edu_ACCESS_TOKEN';
+    // 2026-12 起教务把令牌改存在第一个键名下（上游 3f49556）；旧键名留作兜底
+    var TOKEN_KEYS = ['workspace_auth_ACCESS_TOKEN', 'cqu_edu_ACCESS_TOKEN'];
     var ROW_FIELDS = ['courseName', 'instructorName', 'position', 'roomName', 'weekDay', 'periodFormat', 'teachingWeek',
         'period', 'timeIn', 'startTime', 'endTime'];
     var SLOT_FIELDS = ['periodOrder', 'startTime', 'endTime'];
@@ -69,7 +70,11 @@
     // 登录令牌只用于本校接口的请求头（上游 getAccessToken 的同一做法）
     function accessToken() {
         try {
-            return text(window.localStorage.getItem(TOKEN_KEY)).replace(/"/g, '');
+            for (var i = 0; i < TOKEN_KEYS.length; i++) {
+                var token = text(window.localStorage.getItem(TOKEN_KEYS[i])).replace(/"/g, '');
+                if (token) return token;
+            }
+            return '';
         } catch (e) {
             return '';
         }

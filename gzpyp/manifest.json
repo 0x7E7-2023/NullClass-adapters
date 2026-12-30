@@ -1,0 +1,112 @@
+{
+  "specVersion": 1,
+  "key": "gzpyp",
+  "name": "广州职业技术大学",
+  "initial": "G",
+  "version": "1.0.0",
+  "author": "上游 HHEENNGG（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://jiaowu.gzpyp.edu.cn/jsxsd/",
+  "scheduleUrlHint": "https://jiaowu.gzpyp.edu.cn/jsxsd/xskb/xskb_list.do",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表（单双周、不连续节次、连写节次拆段、缺教师缺教室、周历给出开学日）",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：周次各写法（前置、分段、整串末尾单双、裸周次、带空格与汉字区间、超 30 周截断并抬高总周数）",
+      "extracted": "fixtures/week-forms.extracted.json",
+      "expected": "fixtures/week-forms.expected.json"
+    },
+    {
+      "name": "合成用例：不连续节次保持两段、相连与连写节次合并；周历第 1 周没有日期时按第 2 周反推",
+      "extracted": "fixtures/gap-periods.extracted.json",
+      "expected": "fixtures/gap-periods.expected.json"
+    },
+    {
+      "name": "合成用例：占位教师教室回落到备用字段，都没有就交空",
+      "extracted": "fixtures/pending.extracted.json",
+      "expected": "fixtures/pending.expected.json"
+    },
+    {
+      "name": "合成用例：第 14 至 16 节顺推节次时间；15-17 节超限单独跳过，同课 13-14 节保留",
+      "extracted": "fixtures/extra-periods.extracted.json",
+      "expected": "fixtures/extra-periods.expected.json"
+    },
+    {
+      "name": "合成用例：周历取不到且学期为下拉框当前项：推算开学日、总周数按 20 周并提醒",
+      "extracted": "fixtures/no-start.extracted.json",
+      "expected": "fixtures/no-start.expected.json"
+    },
+    {
+      "name": "合成用例：提醒里的长课名截到 20 字",
+      "extracted": "fixtures/long-name.extracted.json",
+      "expected": "fixtures/long-name.expected.json"
+    },
+    {
+      "name": "合成用例：同类跳过合成一条（21 处超 30 周只占一条），另有第 0 周与起止写反、缺课名、缺周次、缺节次；认出周次但带别的字照常导入并提醒",
+      "extracted": "fixtures/skipped.extracted.json",
+      "expected": "fixtures/skipped.expected.json"
+    },
+    {
+      "name": "合成用例：周次空格分段、括号特殊说明整条跳过、单双周按每周、学分忽略、裸超 30 周；周历第 1 周取星期一那一格",
+      "extracted": "fixtures/week-notes.extracted.json",
+      "expected": "fixtures/week-notes.expected.json"
+    },
+    {
+      "name": "合成用例：周历第 1 周那行没有星期一时回退到周一并提醒，第 0 周不算",
+      "extracted": "fixtures/no-monday.extracted.json",
+      "expected": "fixtures/no-monday.expected.json"
+    },
+    {
+      "name": "合成用例：周历日期不属于本学期时不采用，改推算并提醒",
+      "extracted": "fixtures/other-term.extracted.json",
+      "expected": "fixtures/other-term.expected.json"
+    },
+    {
+      "name": "合成用例：节次里空格是分隔；读不出的周段、超限节段单独丢掉并写明课名和原文；周历标题有一处写本学期就采用",
+      "extracted": "fixtures/partial.extracted.json",
+      "expected": "fixtures/partial.expected.json"
+    },
+    {
+      "name": "合成用例：周历标题写的是别的学期时不采用",
+      "extracted": "fixtures/title-term.extracted.json",
+      "expected": "fixtures/title-term.expected.json"
+    },
+    {
+      "name": "合成用例：写着除、停的整条跳过；理论、实验、学时、年级等说明照常导入并提醒核对；末尾单周向前作用",
+      "extracted": "fixtures/remarks.extracted.json",
+      "expected": "fixtures/remarks.expected.json"
+    },
+    {
+      "name": "合成用例：周历标题是别的学期且没有日期时整张不用",
+      "extracted": "fixtures/title-nodate.extracted.json",
+      "expected": "fixtures/title-nodate.expected.json"
+    },
+    {
+      "name": "合成用例：各类提醒同时出现共 22 条，前 19 条照给、其余合并成一条",
+      "extracted": "fixtures/max-warnings.extracted.json",
+      "expected": "fixtures/max-warnings.expected.json"
+    },
+    {
+      "name": "合成用例：周次后的括号说明不影响周次；节次方括号后的文字只看单双与停课；两个方括号分两段；停车场之类的备注与周后教室号照常导入",
+      "extracted": "fixtures/brackets.extracted.json",
+      "expected": "fixtures/brackets.expected.json"
+    },
+    {
+      "name": "合成用例：节次后面的单双与用不上的周次提醒、空格分开的两段、全角与圆括号节次、读不出的段点名、备注列与跨天的课",
+      "extracted": "fixtures/tails.extracted.json",
+      "expected": "fixtures/tails.expected.json"
+    },
+    {
+      "name": "合成用例：圆括号节次（单独一位数的「(2节)」不当第 2 节）、同名课两处提醒都列出、完全相同的只列一次、横跨多天没有固定星期的课点名跳过",
+      "extracted": "fixtures/sections.extracted.json",
+      "expected": "fixtures/sections.expected.json"
+    }
+  ]
+}

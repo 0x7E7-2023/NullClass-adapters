@@ -1,0 +1,252 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "节次时间没有从教务系统读取，已按学校公布的 11 节时间导入（第 1 节 08:30-09:10，第 11 节 20:30-21:10），与实际不符时请在「学期管理」里核对",
+    "有 1 处上课时间里有一段没能导入（周次超出第 30 周）：「课癸」的「31-32周 [3-4节]」，其余时间段已导入，请对照教务系统核对",
+    "有 2 处周次的写法不是常见格式（如「第3-4节,1-16周」），请对照教务系统核对这几门课的周次"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-07",
+      "totalWeeks": 18,
+      "periodTimes": [
+        {
+          "periodIndex": 1,
+          "start": "08:30",
+          "end": "09:10"
+        },
+        {
+          "periodIndex": 2,
+          "start": "09:15",
+          "end": "09:55"
+        },
+        {
+          "periodIndex": 3,
+          "start": "10:15",
+          "end": "10:55"
+        },
+        {
+          "periodIndex": 4,
+          "start": "11:00",
+          "end": "11:40"
+        },
+        {
+          "periodIndex": 5,
+          "start": "14:00",
+          "end": "14:40"
+        },
+        {
+          "periodIndex": 6,
+          "start": "14:45",
+          "end": "15:25"
+        },
+        {
+          "periodIndex": 7,
+          "start": "15:45",
+          "end": "16:25"
+        },
+        {
+          "periodIndex": 8,
+          "start": "16:30",
+          "end": "17:10"
+        },
+        {
+          "periodIndex": 9,
+          "start": "19:00",
+          "end": "19:40"
+        },
+        {
+          "periodIndex": 10,
+          "start": "19:45",
+          "end": "20:25"
+        },
+        {
+          "periodIndex": 11,
+          "start": "20:30",
+          "end": "21:10"
+        }
+      ],
+      "courses": [
+        {
+          "name": "课甲",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教A101"
+            }
+          ]
+        },
+        {
+          "name": "课辛",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 3,
+              "endPeriod": 4,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教A101"
+            }
+          ]
+        },
+        {
+          "name": "课乙",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教A101"
+            }
+          ]
+        },
+        {
+          "name": "课壬",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教A101"
+            }
+          ]
+        },
+        {
+          "name": "课癸",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教A101"
+            }
+          ]
+        },
+        {
+          "name": "课丙",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 5,
+              "endPeriod": 6,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教A101"
+            }
+          ]
+        },
+        {
+          "name": "课丁",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教A101"
+            }
+          ]
+        },
+        {
+          "name": "课子",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 7,
+              "endPeriod": 8,
+              "startWeek": 1,
+              "endWeek": 3,
+              "weekType": "ODD",
+              "location": "教A101"
+            }
+          ]
+        },
+        {
+          "name": "课戊",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 5,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教A101"
+            }
+          ]
+        },
+        {
+          "name": "课己",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 6,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": "教A101"
+            }
+          ]
+        },
+        {
+          "name": "课庚",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 7,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教A101"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

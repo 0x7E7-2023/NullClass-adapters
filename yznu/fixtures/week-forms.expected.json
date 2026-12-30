@@ -1,0 +1,144 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "课表里有到第 30 周的课，比学期的 20 周多，学期总周数已按 30 周计，请在「学期管理」里核对",
+    "有 1 处上课安排没能导入（周次或节次的写法没认出来）：坏时间戊",
+    "有 1 门课超过第 30 周的周次没有导入：超周课丁"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 30,
+      "periodTimes": [
+        {
+          "periodIndex": 1,
+          "start": "08:20",
+          "end": "09:05"
+        },
+        {
+          "periodIndex": 2,
+          "start": "09:15",
+          "end": "10:00"
+        },
+        {
+          "periodIndex": 3,
+          "start": "10:20",
+          "end": "11:05"
+        },
+        {
+          "periodIndex": 4,
+          "start": "11:15",
+          "end": "12:00"
+        },
+        {
+          "periodIndex": 5,
+          "start": "14:20",
+          "end": "15:05"
+        },
+        {
+          "periodIndex": 6,
+          "start": "15:15",
+          "end": "16:00"
+        },
+        {
+          "periodIndex": 7,
+          "start": "16:10",
+          "end": "16:55"
+        },
+        {
+          "periodIndex": 8,
+          "start": "17:15",
+          "end": "18:00"
+        },
+        {
+          "periodIndex": 9,
+          "start": "19:00",
+          "end": "19:45"
+        },
+        {
+          "periodIndex": 10,
+          "start": "19:55",
+          "end": "20:40"
+        }
+      ],
+      "courses": [
+        {
+          "name": "单周课甲",
+          "teacher": "甲老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 1,
+              "endPeriod": 2,
+              "startWeek": 1,
+              "endWeek": 9,
+              "weekType": "ODD",
+              "location": "A101"
+            }
+          ]
+        },
+        {
+          "name": "双周课乙",
+          "teacher": "乙老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 2,
+              "startPeriod": 3,
+              "endPeriod": 3,
+              "startWeek": 2,
+              "endWeek": 10,
+              "weekType": "EVEN",
+              "location": "B202"
+            }
+          ]
+        },
+        {
+          "name": "全周课丙",
+          "teacher": "丙老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 3,
+              "startPeriod": 5,
+              "endPeriod": 5,
+              "startWeek": 1,
+              "endWeek": 6,
+              "weekType": "ALL",
+              "location": "C303"
+            }
+          ]
+        },
+        {
+          "name": "超周课丁",
+          "teacher": "丁老师",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 8,
+              "endPeriod": 8,
+              "startWeek": 1,
+              "endWeek": 20,
+              "weekType": "ALL",
+              "location": "D404"
+            },
+            {
+              "dayOfWeek": 4,
+              "startPeriod": 8,
+              "endPeriod": 8,
+              "startWeek": 25,
+              "endWeek": 30,
+              "weekType": "ALL",
+              "location": "D404"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

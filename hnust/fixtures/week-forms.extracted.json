@@ -104,13 +104,17 @@
         "col": 5,
         "span": 1,
         "text": "",
-        "parts": []
+        "parts": [
+          "连写带第课<br><font title=\"教师\">癸老师</font><br><font title=\"周次(节次)\">第1周第3周</font><br><font title=\"教室\">A109</font>"
+        ]
       },
       {
         "col": 6,
         "span": 1,
         "text": "",
-        "parts": []
+        "parts": [
+          "连写区间课<br><font title=\"教师\">癸老师</font><br><font title=\"周次(节次)\">1-8周10-16周</font><br><font title=\"教室\">A109</font>"
+        ]
       },
       {
         "col": 7,

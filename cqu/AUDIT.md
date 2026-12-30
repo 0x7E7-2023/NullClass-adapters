@@ -25,7 +25,7 @@
 ## 1. 请求域与请求清单（与代码逐条对应）
 
 请求主机只有一个：`window.location.origin`，而脚本在**发请求之前**已经检查
-`window.location.hostname === 'my.cqu.edu.cn'`（`extract.js` 第 174-190 行），不满足就报错、零请求。
+`window.location.hostname === 'my.cqu.edu.cn'`（`extract.js` 第 179-195 行），不满足就报错、零请求。
 所以实际主机就是 `loginUrl` 的 `my.cqu.edu.cn`。`allowHosts` 为 `["my.cqu.edu.cn"]`，无通配；
 代码里没有任何写死的主机名（只有注释里提到 `my.cqu.edu.cn`）。
 上游在任意页面都能执行，`scheduleUrlHint` 按主调度决定写门户首页 `https://my.cqu.edu.cn/`。
@@ -39,9 +39,9 @@
 | `extract.js` | POST | `/api/timetable/class/timetable/student/my-table-detail?sessionId=<termId>`，请求体 `[学号]`（JSON） | 读 `classTimetableVOList`（也认 `data.classTimetableVOList`） | 非 2xx / 不是 JSON / 两种外壳都没有：整次报错；空数组交给 `parse.js` 报「没有解析到任何课程」 |
 
 - 全部请求 `credentials: 'include'`（让 WebView 按同源规则带 Cookie），并带
-  `Authorization: Bearer <cqu_edu_ACCESS_TOKEN>`（从 `localStorage` 读出，只放进这一个请求头）。
+  `Authorization: Bearer <workspace_auth_ACCESS_TOKEN，旧键 cqu_edu_ACCESS_TOKEN 兜底>`（从 `localStorage` 读出，只放进这一个请求头）。
 - 后三条是附加数据：任何失败（非 2xx、网络错误、JSON 解析失败）都吞成 `null`
-  （`optional()`，`extract.js` 第 109-116 行），由 parse.js 回落并把回落写进提醒。
+  （`optional()`，`extract.js` 第 114-121 行），由 parse.js 回落并把回落写进提醒。
 - 不重试、不翻页、不请求其它模块。`parse.js` 不发任何请求（Rhino 里实跑，纯函数）。
 
 ## 2. 读了什么、交出去什么（逐字段）
@@ -52,10 +52,10 @@
 | 开学日 | `session/info/<id>` 的 `data.beginDate` | 只取日期部分，带出为 `startDate` |
 | 学期文本 / 学年 / 学期 | `session/info/<id>` 的 `data.name`（或 `sessionName` / `showName`）、`data.year`、`data.term` | 带出为 `term.name` / `term.year` / `term.term`（三个键都是白名单） |
 | 学期总周数 | `maxWeek` 的 `data` | 带出为 `maxWeek` |
-| 节次时间 | `classPeriodVOS` | 只带 `periodOrder` / `startTime` / `endTime`（`SLOT_FIELDS`，`extract.js` 第 36 行） |
-| 排课行 | `classTimetableVOList` | 只带 `courseName` / `instructorName` / `position` / `roomName` / `weekDay` / `periodFormat` / `teachingWeek` 七个字段，1.0.1 起加 `period` / `timeIn` / `startTime` / `endTime`（共 11 个，`ROW_FIELDS`，`extract.js` 第 34-35 行） |
+| 节次时间 | `classPeriodVOS` | 只带 `periodOrder` / `startTime` / `endTime`（`SLOT_FIELDS`，`extract.js` 第 37 行） |
+| 排课行 | `classTimetableVOList` | 只带 `courseName` / `instructorName` / `position` / `roomName` / `weekDay` / `periodFormat` / `teachingWeek` 七个字段，1.0.1 起加 `period` / `timeIn` / `startTime` / `endTime`（共 11 个，`ROW_FIELDS`，`extract.js` 第 35-36 行） |
 | 本机日期 | 浏览器时钟 | 带出为 `today`，只用于学年 / 学期推不出来时的兜底 |
-| **登录令牌** | `localStorage['cqu_edu_ACCESS_TOKEN']`（去掉引号） | **不带出**：只进发往 `my.cqu.edu.cn` 的 `Authorization` 头；不写进报错、提醒、返回对象；冒烟逐字检索过 |
+| **登录令牌** | `localStorage['workspace_auth_ACCESS_TOKEN']（旧键 cqu_edu_ACCESS_TOKEN 兜底）`（去掉引号） | **不带出**：只进发往 `my.cqu.edu.cn` 的 `Authorization` 头；不写进报错、提醒、返回对象；冒烟逐字检索过 |
 | **学号** | 页面 `.trigger-user-name` 文本里的 `[学号]` | **不带出**：只在 `extract.js` 内存里当课表接口的请求体（`["2026..."]`），不进返回对象、不进提醒 / 报错。课上没有其它接口天然给学号，上游也是这么读的，没有更好的替代办法 |
 | 响应里夹带的学生信息（`studentId` / `studentName` / `idCard` / `phone` / `personCode` 等） | 学期与课表接口 | **一律不带出**：按上表白名单挑字段；冒烟把这些人造字段混进每个响应，`extract` 输出与 build 后的载荷里都检索不到 |
 | 成绩 / 学籍 / 缴费 / 其它模块 | — | 不请求 |
@@ -67,12 +67,12 @@
 
 | # | 检查项 | 结论 |
 |---|---|---|
-| 1 | 不碰凭据 | **过**。不读账号密码、不读登录表单值、不读 Cookie。`cqu_edu_ACCESS_TOKEN` 是本校接口要求的登录令牌，按手册例外只放进本校同源请求头；不交出、不外发、不进报错 / 提醒 |
-| 2 | 不外发 | **过**。全部 `fetch` 都在 `extract.js` 的 `requestJson`（第 78-107 行），地址由 `originOf()` 与固定路径拼成；无 `sendBeacon` / `WebSocket` / `EventSource` / `new Image().src` / 第三方域 |
+| 1 | 不碰凭据 | **过**。不读账号密码、不读登录表单值、不读 Cookie。`workspace_auth_ACCESS_TOKEN`（旧键 `cqu_edu_ACCESS_TOKEN` 兜底） 是本校接口要求的登录令牌，按手册例外只放进本校同源请求头；不交出、不外发、不进报错 / 提醒 |
+| 2 | 不外发 | **过**。全部 `fetch` 都在 `extract.js` 的 `requestJson`（第 83-112 行），地址由 `originOf()` 与固定路径拼成；无 `sendBeacon` / `WebSocket` / `EventSource` / `new Image().src` / 第三方域 |
 | 3 | 请求域可控 | **过**。发请求前限定 `hostname === 'my.cqu.edu.cn'`；`allowHosts` 只写这一个精确主机，无通配；代码里没有写死主机名，也不请求别的域 |
 | 4 | 只读课表 | **过**。五条请求分别是当前学期 id、学期详情（开学日）、最大周数、节次时间、个人课表；不碰成绩、学籍、个人信息、缴费。响应里夹带的学生信息按白名单丢弃 |
 | 5 | 不埋点 | **过**。没有统计、上报、遥测，也没有图片打点 |
-| 6 | 不 eval 远程代码 | **过**。没有 `eval` / `new Function`；只对教务自己的响应做 `JSON.parse`（第 100-104 行） |
+| 6 | 不 eval 远程代码 | **过**。没有 `eval` / `new Function`；只对教务自己的响应做 `JSON.parse`（第 105-109 行） |
 | 7 | 不写页面 | **过**。只读 `.trigger-user-name` 的文本与 `localStorage` 的一个键；不写 DOM、不改表单、不触发提交或点击，也不把 HTML 插进页面 |
 | 8 | 不依赖用户输入之外的秘密 | **过**。没有硬编码的密钥、令牌或他人学号。常量只有主机名、令牌键名与接口路径 |
 
@@ -166,7 +166,7 @@
 - `classPeriodVOS` 按上游读**平铺数组**；同平台的 `get-large-period` 是分组结构，若本校也改成分组，
   这里会整张回落到默认 12 节表并提醒（不会静默用错时间）。
 - `periodFormat` 只认「1-2」与「3」（再加全角数字与「第…节」）；出现别的写法会按「缺节次」计数并提醒，不硬塞。
-- 课表接口的请求体 `[学号]` 与令牌键名 `cqu_edu_ACCESS_TOKEN` 都照上游；教务改协议时要跟着改。
+- 课表接口的请求体 `[学号]` 与令牌键名 `workspace_auth_ACCESS_TOKEN`（旧键 `cqu_edu_ACCESS_TOKEN` 兜底） 都照上游；教务改协议时要跟着改。
   学号读不到时脚本给大白话提示、零请求（页面 `.trigger-user-name` 改版会走到这里）。
 - 合并把「同一段周次、节次重叠或首尾相接」的多行合成一条（批次十九口径）；周次集合不变，语义等价，
   但教务若用重叠行表达别的东西（例如不同教学班），会被合成一条。
@@ -251,3 +251,12 @@
 - 变异：把回落去掉 → `custom-time` 变红；还原后 PASS。
 
 签名：0x7E7-2023（haiku 跟进上游，2026-11-24）
+
+## 11. 1.0.2 跟进上游 3f49556（2026-12-30，快照 6e802a4）
+
+- 跟：登录令牌键名改为 `workspace_auth_ACCESS_TOKEN`；旧键名 `cqu_edu_ACCESS_TOKEN` 留作兜底。令牌仍只进本校同源请求头。
+- 跟：开学日固定按北京时间取日期。带时区的时间戳先换算再取年月日，旧结果会退到前一天、归周一后早一周；新增用例 `start-timezone`。月、日、时、分超出范围的按没有给出处理。
+- 不跟：考试导入（空课没有考试载荷）；空值容错本件原本就有。
+- 未验证：没有本校账号，新键名只依据上游。
+
+签名：0x7E7-2023（2026-12-30）

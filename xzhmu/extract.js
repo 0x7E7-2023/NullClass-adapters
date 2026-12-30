@@ -53,6 +53,8 @@
     var MAX_SEMESTER_LABELS = 10;
     var MAX_WEEK = 30;
     var SUBJECT_CLASS = 'C_kc_subject';
+    // 教务给「今天」那一列的课换了类名（上游 de82d1f），只认上面那个会漏掉当天的课
+    var TODAY_CLASS = 'C_kc_today_subject';
     var SEMESTER_RE = /20\d{2}\s*[-—~至]\s*20\d{2}\s*学年/;
     var WEEK_OPTION_RE = /^第\s*\d{1,2}\s*周$/;
 
@@ -173,27 +175,25 @@
     // 上游就是这么切的，这里照搬；每段取其中的 <span> 文字（课名 / 周次 / 地点）。
     function readBlocks(td) {
         var blocks = [];
-        var host = null;
-        if (hasClass(td, SUBJECT_CLASS)) {
-            host = td;
-        } else {
-            try {
-                host = td.querySelector('.' + SUBJECT_CLASS);
-            } catch (e) {
-                host = null;
-            }
-        }
-        if (!host) return blocks;
-
-        var sources = [];
-        var paragraphs = host.querySelectorAll('p');
+        var hosts = [];
         var i;
         var j;
         var k;
-        if (paragraphs && paragraphs.length) {
-            for (i = 0; i < paragraphs.length; i++) sources.push(paragraphs[i]);
+        if (hasClass(td, SUBJECT_CLASS) || hasClass(td, TODAY_CLASS)) {
+            hosts.push(td);
         } else {
-            sources.push(host);
+            // 一格里可能并列普通课和「今天」的课两个容器，都要读；套在另一个容器里的不重复读
+            var found = td.querySelectorAll('.' + SUBJECT_CLASS + ', .' + TODAY_CLASS);
+            for (i = 0; i < found.length; i++) {
+                if (!hosts.length || !hosts[hosts.length - 1].contains(found[i])) hosts.push(found[i]);
+            }
+        }
+
+        var sources = [];
+        for (i = 0; i < hosts.length; i++) {
+            var paragraphs = hosts[i].querySelectorAll('p');
+            for (j = 0; j < paragraphs.length; j++) sources.push(paragraphs[j]);
+            if (!paragraphs.length) sources.push(hosts[i]);
         }
 
         for (i = 0; i < sources.length; i++) {

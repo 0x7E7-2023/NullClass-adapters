@@ -1,0 +1,63 @@
+{
+  "_note": "合成 fixture，课程与教师均为虚构；期望值手推。",
+  "term": {
+    "code": "202601",
+    "source": "user"
+  },
+  "today": "2026-09-12",
+  "dateInfo": null,
+  "total": null,
+  "truncated": false,
+  "weekly": true,
+  "failedWeeks": [
+    3,
+    7
+  ],
+  "rows": [
+    {
+      "kcmc": "内科学",
+      "teaxms": "张三",
+      "jxcdmc": "1号楼101",
+      "zc": 1,
+      "xq": "1",
+      "ps": "1",
+      "pe": "2"
+    },
+    {
+      "kcmc": "内科学",
+      "teaxms": "张三",
+      "jxcdmc": "1号楼101",
+      "zc": 2,
+      "xq": "1",
+      "ps": "1",
+      "pe": "2"
+    },
+    {
+      "kcmc": "内科学",
+      "teaxms": "张三",
+      "jxcdmc": "1号楼101",
+      "zc": 4,
+      "xq": "1",
+      "ps": "1",
+      "pe": "2"
+    },
+    {
+      "kcmc": "缺节次课",
+      "teaxms": "张三",
+      "jxcdmc": "1号楼101",
+      "zc": 1,
+      "xq": "2",
+      "ps": "",
+      "pe": ""
+    },
+    {
+      "kcmc": "缺节次课",
+      "teaxms": "张三",
+      "jxcdmc": "1号楼101",
+      "zc": 2,
+      "xq": "2",
+      "ps": "",
+      "pe": ""
+    }
+  ]
+}

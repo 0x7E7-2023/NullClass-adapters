@@ -1,0 +1,188 @@
+{
+ "specVersion": 1,
+ "kind": "schedule",
+ "ocrAssisted": false,
+ "warnings": [
+  "教学周历没有给出开学日期，已按最近的周一（2026-09-07）推算，请在「学期管理」里核对",
+  "没能识别出学年学期，学期名已用「广州职业技术大学当前学期」占位，请在「学期管理」里改名",
+  "课表页没有写明当前是哪个学期，已按下拉框里的「广州职业技术大学当前学期」导入，请核对课表是不是这个学期的",
+  "课表里有几行认不准星期从哪一格开始，已按能认出的位置排列，请核对这些课是星期几",
+  "教务没有给出学期总周数，课表里有到第 30 周的课，已按 30 周计，请在「学期管理」里核对",
+  "课表里有第 14 节以后的课，节次时间表只到第 13 节，已按前一节顺推补上（课间 5 分钟、每节 45 分钟），请到「学期管理」里核对上下课时间",
+  "有 1 处上课安排没认出课名，已跳过",
+  "有 1 处上课安排没有写周次，已跳过（缺周次）",
+  "有 1 处上课安排没认出节次，已跳过（缺节次）",
+  "有 3 处上课安排周次读不出来，已跳过（零周、反写、怪字）",
+  "有 1 处上课安排的周次有特殊说明，已跳过，请手动添加（停课）",
+  "有 1 处上课安排的周次都超过第 30 周，已跳过（超周）",
+  "有 1 处上课安排的节次超过第 16 节，已跳过（超节）",
+  "有 1 处上课安排不在星期列里（比如备注列），已跳过（备注课）",
+  "有 1 处上课安排没有固定星期，已跳过（军训）",
+  "有 1 段上课时间读不出来或超出范围，没有导入：「坏段」的0周，请核对后手动添加",
+  "有 1 处上课安排的周次超过第 30 周，超出的周次没有导入（截周）",
+  "有 1 处上课安排的周次写着「单双周」，已按每周导入（单双），请核对",
+  "有 1 处课在课表页上横跨了两天以上，已按跨到的每一天导入（正常课），请核对",
+  "另有 3 条提醒未列出"
+ ],
+ "terms": [
+  {
+   "name": "广州职业技术大学当前学期",
+   "firstDay": "2026-09-07",
+   "totalWeeks": 30,
+   "periodTimes": [
+    {
+     "periodIndex": 1,
+     "start": "08:30",
+     "end": "09:15"
+    },
+    {
+     "periodIndex": 2,
+     "start": "09:15",
+     "end": "10:00"
+    },
+    {
+     "periodIndex": 3,
+     "start": "10:25",
+     "end": "11:10"
+    },
+    {
+     "periodIndex": 4,
+     "start": "11:10",
+     "end": "11:55"
+    },
+    {
+     "periodIndex": 5,
+     "start": "12:40",
+     "end": "13:25"
+    },
+    {
+     "periodIndex": 6,
+     "start": "13:25",
+     "end": "14:10"
+    },
+    {
+     "periodIndex": 7,
+     "start": "14:30",
+     "end": "15:15"
+    },
+    {
+     "periodIndex": 8,
+     "start": "15:15",
+     "end": "16:00"
+    },
+    {
+     "periodIndex": 9,
+     "start": "16:25",
+     "end": "17:10"
+    },
+    {
+     "periodIndex": 10,
+     "start": "17:10",
+     "end": "17:55"
+    },
+    {
+     "periodIndex": 11,
+     "start": "19:00",
+     "end": "19:45"
+    },
+    {
+     "periodIndex": 12,
+     "start": "19:45",
+     "end": "20:30"
+    },
+    {
+     "periodIndex": 13,
+     "start": "20:35",
+     "end": "21:20"
+    },
+    {
+     "periodIndex": 14,
+     "start": "21:25",
+     "end": "22:10"
+    }
+   ],
+   "courses": [
+    {
+     "name": "正常课",
+     "teacher": null,
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 1,
+       "startPeriod": 1,
+       "endPeriod": 2,
+       "startWeek": 1,
+       "endWeek": 16,
+       "weekType": "ALL",
+       "location": null
+      }
+     ]
+    },
+    {
+     "name": "坏段",
+     "teacher": "甲老师",
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 4,
+       "startPeriod": 1,
+       "endPeriod": 2,
+       "startWeek": 1,
+       "endWeek": 8,
+       "weekType": "ALL",
+       "location": "教1-101"
+      }
+     ]
+    },
+    {
+     "name": "截周",
+     "teacher": "甲老师",
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 5,
+       "startPeriod": 13,
+       "endPeriod": 14,
+       "startWeek": 1,
+       "endWeek": 30,
+       "weekType": "ALL",
+       "location": "教1-101"
+      }
+     ]
+    },
+    {
+     "name": "单双",
+     "teacher": "甲老师",
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 6,
+       "startPeriod": 1,
+       "endPeriod": 2,
+       "startWeek": 1,
+       "endWeek": 8,
+       "weekType": "ALL",
+       "location": "教1-101"
+      }
+     ]
+    },
+    {
+     "name": "年级",
+     "teacher": "甲老师",
+     "note": null,
+     "blocks": [
+      {
+       "dayOfWeek": 7,
+       "startPeriod": 1,
+       "endPeriod": 2,
+       "startWeek": 1,
+       "endWeek": 8,
+       "weekType": "ALL",
+       "location": "教1-101"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,147 @@
+{
+  "_note": "合成数据",
+  "now": "2026-09-12",
+  "term": {
+    "code": "2026-2027-1",
+    "name": "2026-2027学年第一学期",
+    "source": "select-selected"
+  },
+  "calendar": {
+    "weeks": [
+      {
+        "week": 1,
+        "dates": [
+          "2026年09月06日",
+          "2026年09月07日",
+          "2026年09月08日"
+        ]
+      },
+      {
+        "week": 2,
+        "dates": [
+          "2026年09月13日"
+        ]
+      },
+      {
+        "week": 18,
+        "dates": [
+          "2027年01月03日"
+        ]
+      }
+    ]
+  },
+  "rows": [
+    [
+      {
+        "text": "节次",
+        "parts": []
+      },
+      {
+        "text": "星期一",
+        "parts": []
+      },
+      {
+        "text": "星期二",
+        "parts": []
+      },
+      {
+        "text": "星期三",
+        "parts": []
+      },
+      {
+        "text": "星期四",
+        "parts": []
+      },
+      {
+        "text": "星期五",
+        "parts": []
+      },
+      {
+        "text": "星期六",
+        "parts": []
+      },
+      {
+        "text": "星期日",
+        "parts": []
+      }
+    ],
+    [
+      {
+        "text": "第1-2节",
+        "parts": []
+      },
+      {
+        "text": "",
+        "parts": [
+          "高等数学<br><font title=\"教师\">王丽</font><br><font title=\"周次(节次)\">1-16(周)[01-02节]</font><br><font title=\"教室\">教101</font>"
+        ]
+      },
+      {
+        "text": "",
+        "parts": [
+          "大学英语<br><font title=\"老师\">张伟</font><br><font title=\"周次(节次)\">1-8(周)[03-04节]</font><br><font title=\"教室\">教202</font>"
+        ]
+      },
+      {
+        "text": "",
+        "parts": [
+          "大学物理实验<br><font title=\"教师\">李强</font><br><font title=\"周次(节次)\">1-8(周)[01-02-05-06节]</font><br><font title=\"教室\">实验楼</font>"
+        ]
+      },
+      {
+        "text": "",
+        "parts": []
+      },
+      {
+        "text": "",
+        "parts": []
+      },
+      {
+        "text": "",
+        "parts": []
+      },
+      {
+        "text": "",
+        "parts": []
+      }
+    ],
+    [
+      {
+        "text": "第3-4节",
+        "parts": []
+      },
+      {
+        "text": "",
+        "parts": [
+          "高等数学<br><font title=\"教师\">王丽</font><br><font title=\"周次(节次)\">1-16(周)[03-04节]</font><br><font title=\"教室\">教101</font>"
+        ]
+      },
+      {
+        "text": "",
+        "parts": [
+          "大学英语<br><font title=\"老师\">张伟</font><br><font title=\"周次(节次)\">9-16(周)[03-04节]</font><br><font title=\"教室\">教202</font>"
+        ]
+      },
+      {
+        "text": "",
+        "parts": []
+      },
+      {
+        "text": "",
+        "parts": []
+      },
+      {
+        "text": "",
+        "parts": []
+      },
+      {
+        "text": "",
+        "parts": []
+      },
+      {
+        "text": "",
+        "parts": []
+      }
+    ]
+  ]
+}

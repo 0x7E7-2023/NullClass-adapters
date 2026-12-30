@@ -1,0 +1,16 @@
+{
+  "_note": "合成 fixture：不是真实抓取。教师名带方括号：单独一位、三人同组、同名课分属两位。",
+  "today": "2026-10-08",
+  "semester": {
+    "id": "1",
+    "schoolYear": "2026-2027",
+    "rawName": "1",
+    "source": "page"
+  },
+  "campus": {
+    "key": "SXH",
+    "source": "default"
+  },
+  "calendar": "开始/结束日期： 2026-08-31 ~ 2027-01-15 (20)",
+  "courseTable": "new CourseTable(); var unitCount = 11;\nvar actTeachers = [{id:1,name:\"张三[外聘]\",lab:false}];\nactivity = new TaskActivity(\"\", actTeacherName.join(','), \"\", \"单人课\", \"\", \"综合楼\", \"011\", \"\");\nindex = 0*unitCount+0;\nvar actTeachers = [{id:1,name:\"王五\",lab:false},{id:1,name:\"张三[外聘]\",lab:false},{id:1,name:\"李四\",lab:false}];\nactivity = new TaskActivity(\"\", actTeacherName.join(','), \"\", \"合班课\", \"\", \"综合楼\", \"011\", \"\");\nindex = 1*unitCount+0;\nvar actTeachers = [{id:1,name:\"张三[外聘]\",lab:false}];\nactivity = new TaskActivity(\"\", actTeacherName.join(','), \"\", \"同名课\", \"\", \"综合楼\", \"011\", \"\");\nindex = 2*unitCount+0;\nvar actTeachers = [{id:1,name:\"李四[外聘]\",lab:false}];\nactivity = new TaskActivity(\"\", actTeacherName.join(','), \"\", \"同名课\", \"\", \"综合楼\", \"011\", \"\");\nindex = 3*unitCount+0;\n"
+}

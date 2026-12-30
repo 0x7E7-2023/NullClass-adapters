@@ -1,0 +1,16 @@
+{
+  "_note": "合成 fixture：不是真实抓取。基本课表：自动判断瘦西湖；连堂 1-2 节合并；同周两门课；英文学期日历。课程、教师、教室均为虚构，不含学号、姓名。只保证同样的输入永远得到同样的输出。",
+  "today": "2026-10-08",
+  "semester": {
+    "id": "1001",
+    "schoolYear": "2026-2027",
+    "rawName": "1",
+    "source": "page"
+  },
+  "campus": {
+    "key": "SXH",
+    "source": "auto"
+  },
+  "calendar": "<div>开始/结束日期： Aug 31, 2026~Jan 15, 2027 (20)</div>",
+  "courseTable": "new CourseTable(); var unitCount = 11;\nvar actTeachers = [{id:1689,name:\"徐兴国\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"11867(00A10030.36)\", \"中华优秀传统文化1(00A10030.36)\", \"1\", \"(高)6教学楼A102(大)(瘦西湖校区)\", \"01111111111111111\", null, null, assistantName, \"\", \"\");\nindex = 0*unitCount+0;\nindex = 0*unitCount+1;\nvar actTeachers = [{id:2001,name:\"李四\",lab:false}];\nactivity = new TaskActivity(actTeacherId.join(','), actTeacherName.join(','), \"11868(00B10020.01)\", \"高等数学A(一)(00B10020.01)\", \"1\", \"综合楼301(瘦西湖校区)\", \"011111111\", null, null, assistantName, \"\", \"\");\nindex = 4*unitCount+2;"
+}

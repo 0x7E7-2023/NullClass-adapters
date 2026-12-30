@@ -1,0 +1,198 @@
+{
+  "source": "qz-jsxsd",
+  "pageUrl": "https://jwc.gdsspt.edu.cn/jsxsd/xskb/xskb_list.do",
+  "now": "2026-03-04",
+  "term": {
+    "code": "2025-2026-2",
+    "label": "2025-2026学年第二学期"
+  },
+  "rows": [
+    {
+      "blocks": [
+        {
+          "day": 1,
+          "name": "停课0",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周(除8,9周)",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 1,
+          "name": "停课1",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周(停8,9周)",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 1,
+          "name": "停课2",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周[除8周]",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 1,
+          "name": "停课3",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周【第8周停课】",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 1,
+          "name": "停课4",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周[8周停][01-02节]",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 1,
+          "name": "停课5",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周(第8周停第1-2节)",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 1,
+          "name": "停课6",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周,8周停",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 1,
+          "name": "停课7",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周,除8周",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 1,
+          "name": "停课8",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周 第8周停课",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 1,
+          "name": "停课9",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "停8周,1-16周",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 1,
+          "name": "停课10",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "1-16周(8,9周停课)",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 1,
+          "name": "序号一",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "9-16周(1)",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        },
+        {
+          "day": 2,
+          "name": "序号二",
+          "teachers": [
+            "张老师"
+          ],
+          "weekText": "9-16周(1-2)",
+          "rooms": [
+            "101"
+          ],
+          "buildings": [],
+          "label": "第1-2节"
+        }
+      ]
+    }
+  ],
+  "calendar": {
+    "rows": [
+      {
+        "first": "1",
+        "dates": [
+          "2026年02月23日"
+        ]
+      },
+      {
+        "first": "18",
+        "dates": []
+      }
+    ]
+  }
+}

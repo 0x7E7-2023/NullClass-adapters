@@ -1,0 +1,91 @@
+{
+ "source": "qz-jsxsd",
+ "pageUrl": "https://jiaowu.gzpyp.edu.cn/jsxsd/xskb/xskb_list.do",
+ "now": "2026-09-10",
+ "term": {
+  "code": "2026-2027-1",
+  "label": "2026-2027学年第一学期"
+ },
+ "rows": [
+  {
+   "blocks": [
+    {
+     "day": 1,
+     "name": "高等数学",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-16(周)[01-02节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 2,
+     "name": "大学英语",
+     "teachers": [
+      "乙老师"
+     ],
+     "weekText": "1-15(单周)[03-04节]",
+     "rooms": [
+      "教2-201"
+     ]
+    },
+    {
+     "day": 3,
+     "name": "大学英语",
+     "teachers": [
+      "乙老师"
+     ],
+     "weekText": "2-16(双周)[03-04节]",
+     "rooms": [
+      "教2-201"
+     ]
+    },
+    {
+     "day": 1,
+     "name": "高等数学",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-16(周)[05-06节]",
+     "rooms": [
+      "教1-101"
+     ]
+    },
+    {
+     "day": 4,
+     "name": "体育",
+     "teachers": [],
+     "weekText": "1-16(周)[07-08节]",
+     "rooms": []
+    },
+    {
+     "day": 5,
+     "name": "线性代数",
+     "teachers": [
+      "甲老师"
+     ],
+     "weekText": "1-16(周)[01-02-05-06节]",
+     "rooms": [
+      "教1-101"
+     ]
+    }
+   ]
+  }
+ ],
+ "calendar": {
+  "rows": [
+   {
+    "first": "1",
+    "dates": [
+     "2026年09月07日"
+    ]
+   },
+   {
+    "first": "20",
+    "dates": []
+   }
+  ]
+ }
+}

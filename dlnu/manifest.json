@@ -3,7 +3,7 @@
   "key": "dlnu",
   "name": "大连民族大学",
   "initial": "D",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "上游 ZGxudQ（MIT）；移植 0x7E7-2023",
   "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
   "loginUrl": "http://jwyd.dlnu.edu.cn/sjd/#/login",
@@ -13,6 +13,16 @@
   "parse": "parse.js",
   "allowHosts": [],
   "fixtures": [
+    {
+      "name": "合成用例：「3 周-101教室」只取第 3 周，不把房间号当周次；校区认不出且课排到第 13 节时，钟点不符的提醒说默认节次时间",
+      "extracted": "fixtures/week-note-unknown-campus.extracted.json",
+      "expected": "fixtures/week-note-unknown-campus.expected.json"
+    },
+    {
+      "name": "合成用例：周次里数字与「周」之间带空格（第 1 周-第 16 周、1 周-第16周(双)）取到完整区间；校区认不出时仍按默认节次时间核对逐课钟点并点名",
+      "extracted": "fixtures/spaced-weeks-default-times.extracted.json",
+      "expected": "fixtures/spaced-weeks-default-times.expected.json"
+    },
     {
       "name": "合成用例：基本 · 开发区校区 12 节表、多课连堂与周次并集、endTIme 拼写兼容、不同教师不合并、完整第一周日期与教学周",
       "extracted": "fixtures/basic.extracted.json",

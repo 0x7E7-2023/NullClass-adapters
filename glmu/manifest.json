@@ -3,14 +3,14 @@
   "key": "glmu",
   "name": "桂林医科大学",
   "initial": "G",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "上游 xhh李（MIT）；移植 NullClass",
   "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
-  "loginUrl": "https://ejwc.glmc.edu.cn/",
+  "loginUrl": "https://ejwc.glmu.edu.cn/",
   "minAppVersionCode": 11,
   "extract": "extract.js",
   "parse": "parse.js",
-  "allowHosts": [],
+  "allowHosts": ["ejwc.glmc.edu.cn"],
   "fixtures": [
     {
       "name": "基本表格（合成 fixture：连堂、三节区间连堂 05-07、分段周次、单双周、HTML 实体、3 行脏数据）",
@@ -41,6 +41,61 @@
       "name": "接口没回 total 且翻到了页数上限（合成 fixture）",
       "extracted": "fixtures/no-total-truncated.extracted.json",
       "expected": "fixtures/no-total-truncated.expected.json"
+    },
+    {
+      "name": "合成用例：按周取回的行逐周合并，整段周次重复返回不重复",
+      "extracted": "fixtures/weekly-merge.extracted.json",
+      "expected": "fixtures/weekly-merge.expected.json"
+    },
+    {
+      "name": "合成用例：单双周合并、单双周教室不同、两种前置单双写法",
+      "extracted": "fixtures/weekly-parity.extracted.json",
+      "expected": "fixtures/weekly-parity.expected.json"
+    },
+    {
+      "name": "合成用例：ps/pe 优先、缺了用 jcdm、连写节次拆段",
+      "extracted": "fixtures/weekly-sections.extracted.json",
+      "expected": "fixtures/weekly-sections.expected.json"
+    },
+    {
+      "name": "合成用例：第 3、7 周没取到，缺节次的行跨两周只算一条",
+      "extracted": "fixtures/weekly-failed.extracted.json",
+      "expected": "fixtures/weekly-failed.expected.json"
+    },
+    {
+      "name": "合成用例：zc 为数组、数字、字符串，第 0 周、超过第 30 周、认不出的周次点名跳过，空行忽略",
+      "extracted": "fixtures/weekly-zc-types.extracted.json",
+      "expected": "fixtures/weekly-zc-types.expected.json"
+    },
+    {
+      "name": "合成用例：括号、周次、理论、学时、节次、/单 等写法照常导入，认不出的写课名",
+      "extracted": "fixtures/week-forms.extracted.json",
+      "expected": "fixtures/week-forms.expected.json"
+    },
+    {
+      "name": "合成用例：行里写到第 24 周，提醒与实际导入一致",
+      "extracted": "fixtures/weekly-over20.extracted.json",
+      "expected": "fixtures/weekly-over20.expected.json"
+    },
+    {
+      "name": "合成用例：写明哪几周停课、除外、放假的整条跳过并点名",
+      "extracted": "fixtures/week-excluded.extracted.json",
+      "expected": "fixtures/week-excluded.expected.json"
+    },
+    {
+      "name": "合成用例：周次带线上、共8周等说明照常导入；分段括号、次数、括号里的周数",
+      "extracted": "fixtures/week-notes.extracted.json",
+      "expected": "fixtures/week-notes.expected.json"
+    },
+    {
+      "name": "合成用例：长课名时跳过提醒仍在 200 字内",
+      "extracted": "fixtures/long-skips.extracted.json",
+      "expected": "fixtures/long-skips.expected.json"
+    },
+    {
+      "name": "合成用例：周次带理论、上课、次、/单，以及紧跟在周后面的文字；写明除哪几周的跳过",
+      "extracted": "fixtures/week-shared.extracted.json",
+      "expected": "fixtures/week-shared.expected.json"
     }
   ]
 }

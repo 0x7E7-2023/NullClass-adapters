@@ -1,0 +1,121 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "有 1 处上课安排没能导入（周次全部超过第 30 周，另有读不出的部分）：超周读错甲",
+    "有 1 处上课安排没能导入（写明了某几周不上，没法照周次导入；没写周次）：两种原因乙",
+    "有 2 处上课安排没能导入（周次或节次的写法没认出来）：首大于尾丁、零节戊",
+    "有 1 处上课安排没能导入（没认出是星期几）：无星期庚",
+    "有 1 门课超过第 30 周的周次没有导入：半条丙"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-08-31",
+      "totalWeeks": 18,
+      "periodTimes": [
+        {
+          "periodIndex": 1,
+          "start": "08:20",
+          "end": "09:05"
+        },
+        {
+          "periodIndex": 2,
+          "start": "09:15",
+          "end": "10:00"
+        },
+        {
+          "periodIndex": 3,
+          "start": "10:20",
+          "end": "11:05"
+        },
+        {
+          "periodIndex": 4,
+          "start": "11:15",
+          "end": "12:00"
+        },
+        {
+          "periodIndex": 5,
+          "start": "14:20",
+          "end": "15:05"
+        },
+        {
+          "periodIndex": 6,
+          "start": "15:15",
+          "end": "16:00"
+        },
+        {
+          "periodIndex": 7,
+          "start": "16:10",
+          "end": "16:55"
+        },
+        {
+          "periodIndex": 8,
+          "start": "17:15",
+          "end": "18:00"
+        },
+        {
+          "periodIndex": 9,
+          "start": "19:00",
+          "end": "19:45"
+        },
+        {
+          "periodIndex": 10,
+          "start": "19:55",
+          "end": "20:40"
+        }
+      ],
+      "courses": [
+        {
+          "name": "半条丙",
+          "teacher": null,
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 3,
+              "endPeriod": 3,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "同课己",
+          "teacher": "张三",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 7,
+              "endPeriod": 7,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        },
+        {
+          "name": "同课己",
+          "teacher": "李四",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 7,
+              "endPeriod": 7,
+              "startWeek": 1,
+              "endWeek": 8,
+              "weekType": "ALL",
+              "location": null
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

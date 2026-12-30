@@ -1,0 +1,12 @@
+{
+  "_note": "合成数据，不是真实抓取。",
+  "source": "ucass-timetable",
+  "pageUrl": "https://ut.ucass.edu.cn/Student/CourseTimetable/MyCourseTimeTable.aspx",
+  "now": "2026-09-16",
+  "term": { "code": "2026-2027-1", "name": "2026-2027学年第一学期" },
+  "rows": [
+    { "name": "线性代数", "text": "1-16周,星期一,08:00-08:45 教1 王五;1-16周,星期一,13:50-14:35 教1 王五" },
+    { "name": "线性代数", "text": "9-16周,星期三,08:00-08:45 教1 王五" },
+    { "name": "体育", "text": "3-8周,星期五,19:00-19:45 体育馆 赵六" }
+  ]
+}

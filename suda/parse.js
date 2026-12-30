@@ -17,7 +17,7 @@
     //      单周与双周两条行不会被并成「每周都上」（上游明确不合并不同周次）
     //   ④ 教师、教室缺了照常导入（null），按类型汇总写进提醒；上游缺哪个整门课就没了
     //   ⑤ 学期名：用教务下拉框的文字（学年 + 第几学期）；拿不到就由学年与学期号推出「2026-2027学年第一学期」，再拿不到用学校名
-    //   ⑥ 开学日：上游把「第一学期 9 月 1 日 / 第二学期次年 3 月 2 日」直接当学期开始日；这里按手册 §4.3 回退到那一周的周一，
+    //   ⑥ 开学日：上游把「第一学期 9 月 7 日 / 第二学期次年 2 月 22 日」直接当学期开始日；这里按手册 §4.3 回退到那一周的周一，
     //      并在提醒里说明是推算的
     //   ⑦ 总周数：上游写死 20；这里按 max(课表最晚周次, 20) 导入并提醒，最多 30
     //   ⑧ 节次时间：逐节照抄上游 TimeSlots 的 12 节表；课表用到表外的节次时按批次五统一修订 H3 逐节补齐并提醒
@@ -200,6 +200,8 @@
         // 破折号（半角 / 全角 / 波浪 / 减号 / 汉字「至」「到」）连同两侧空白 → 半角 '-'。不要在这里删掉全部空白
         cleaned = cleaned.replace(/\s*[-～－−–—~至到]\s*/g, '-');
         cleaned = fullWidthToHalf(cleaned);
+        // 「第1周第3周」「1-8周10-16周」连着写：后一段自己也写了「周」才补分隔，免得两段数字粘成一个
+        cleaned = cleaned.replace(/周(?=\s*第?\s*[0-9]+\s*周?\s*(?:-\s*第?\s*[0-9]+\s*)?(?:\(\s*周\s*\)|周))/g, '周,');
         // 「共8周」是课程总周数备注，不是上课周次，只剥备注本身；放在全角转半角之后，全角数字也一起剥掉
         cleaned = cleaned.replace(/共\s*[0-9]+\s*周?/g, '');
         // 紧挨周次的单 / 双括号按相邻关系先归属，再交给下面的通用括号处理 ——
@@ -273,6 +275,7 @@
                 var end = bounds.length > 1 ? parseInt(bounds[1], 10) : start;
                 if (isNaN(start) || isNaN(end)) continue;
                 if (end < start) { var swap = start; start = end; end = swap; }
+                if (end > 999) { droppedWeeks++; if (start > MAX_WEEK) continue; end = MAX_WEEK; }   // 多半是数字粘在一起了，不逐周数
                 for (var week = start; week <= end; week++) {
                     if (onlyOdd && week % 2 === 0) continue;
                     if (onlyEven && week % 2 === 1) continue;
@@ -534,14 +537,14 @@
     }
 
     // 开学日推算（手册 §4.3：上游的 semesterStartDate 要回退到 firstDayOfWeek 那一天，这里是周一）。
-    // 上游写死「第一学期 9 月 1 日 / 第二学期次年 3 月 2 日」；读不到学年学期时按今天的日期判断学期，再套同一条规则。
+    // 上游写死「第一学期 9 月 7 日 / 第二学期次年 2 月 22 日」；读不到学年学期时按今天的日期判断学期，再套同一条规则。
     function estimateStart(eff) {
         var anchorIso = eff.kind === 1
-            ? isoOf(new Date(Date.UTC(eff.year, 8, 1)))
-            : isoOf(new Date(Date.UTC(eff.year + 1, 2, 2)));
+            ? isoOf(new Date(Date.UTC(eff.year, 8, 7)))
+            : isoOf(new Date(Date.UTC(eff.year + 1, 1, 22)));
         return {
             iso: mondayOf(anchorIso),
-            rule: eff.kind === 1 ? '第一学期 = 9 月 1 日所在周的周一' : '第二学期 = 3 月 2 日所在周的周一'
+            rule: eff.kind === 1 ? '第一学期 = 9 月 7 日所在周的周一' : '第二学期 = 2 月 22 日所在周的周一'
         };
     }
 

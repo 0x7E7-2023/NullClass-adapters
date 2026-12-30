@@ -1,0 +1,157 @@
+{
+  "specVersion": 1,
+  "key": "yznu",
+  "name": "长江师范学院",
+  "initial": "C",
+  "version": "1.0.0",
+  "author": "上游 RunRunxka（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://jwxt.yznu.edu.cn/jsxsd/framework/xsMain.jsp",
+  "scheduleUrlHint": "https://jwxt.yznu.edu.cn/jsxsd/xskb/xskb_list.do",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表（一周多列、两门课同格、教师和教室留空、不连续节次 01,03-04 拆成两段）",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：单周、双周、全周、超 30 周截掉并提醒（总周数抬到 30）、认不出的周次写法跳过",
+      "extracted": "fixtures/week-forms.extracted.json",
+      "expected": "fixtures/week-forms.expected.json"
+    },
+    {
+      "name": "合成用例：同课合并（同周相交才合并，相邻的独立排课保留，部分周不扩到整学期）",
+      "extracted": "fixtures/merge-partial.extracted.json",
+      "expected": "fixtures/merge-partial.expected.json"
+    },
+    {
+      "name": "合成用例：取不到教学周历（推算开学日、总周数用 20 周并提醒）",
+      "extracted": "fixtures/fallback-no-calendar.extracted.json",
+      "expected": "fixtures/fallback-no-calendar.expected.json"
+    },
+    {
+      "name": "合成用例：缺教师地点、占位词（未知老师、暂无教室）留空、第 11-12 节超出学校节次表时推算时间并提醒",
+      "extracted": "fixtures/time-missing.extracted.json",
+      "expected": "fixtures/time-missing.expected.json"
+    },
+    {
+      "name": "合成用例：长课名在提醒里截到 20 字",
+      "extracted": "fixtures/long-name.extracted.json",
+      "expected": "fixtures/long-name.expected.json"
+    },
+    {
+      "name": "合成用例：23 处同一原因的跳过合成一条提醒，只举 3 门课名",
+      "extracted": "fixtures/same-reason.extracted.json",
+      "expected": "fixtures/same-reason.expected.json"
+    },
+    {
+      "name": "合成用例：分段单双周、带空格的第 1 周-第 16 周、各种连接号、连写节次、第 0 周和首大于尾和超 30 周只跳过那一条（分段单双写法提醒核对）",
+      "extracted": "fixtures/week-segments.extracted.json",
+      "expected": "fixtures/week-segments.expected.json"
+    },
+    {
+      "name": "合成用例：学期没标选中时提醒核对、周历星期一列写的是周三时回退到周一、空行跳过、缺老师和教室照常导入并提醒",
+      "extracted": "fixtures/guessed-term.extracted.json",
+      "expected": "fixtures/guessed-term.expected.json"
+    },
+    {
+      "name": "合成用例：空格分隔的周次与节次、116 周跳过、部分超 30 周点名、周次里没采用的文字提醒核对、认不出的节次段单独跳过、带认不出内容的卡片照常导入或如实说明",
+      "extracted": "fixtures/week-separators.extracted.json",
+      "expected": "fixtures/week-separators.expected.json"
+    },
+    {
+      "name": "合成用例：周历周号与日期对不上时改推算",
+      "extracted": "fixtures/calendar-mismatch.extracted.json",
+      "expected": "fixtures/calendar-mismatch.expected.json"
+    },
+    {
+      "name": "合成用例：周历第 1 周不在本学期开学月份时改推算",
+      "extracted": "fixtures/calendar-wrong-month.extracted.json",
+      "expected": "fixtures/calendar-wrong-month.expected.json"
+    },
+    {
+      "name": "合成用例：周历从周日排起时取星期一的日期",
+      "extracted": "fixtures/calendar-sunday.extracted.json",
+      "expected": "fixtures/calendar-sunday.expected.json"
+    },
+    {
+      "name": "合成用例：周历第 1 周没有星期一日期时回退到周一并提醒",
+      "extracted": "fixtures/calendar-no-monday.extracted.json",
+      "expected": "fixtures/calendar-no-monday.expected.json"
+    },
+    {
+      "name": "合成用例：一条里两组周次节次、连写两段节次、没写周次、写明停课周、丢掉的周次段、超范围节次、单双同写、空节次段",
+      "extracted": "fixtures/time-groups.extracted.json",
+      "expected": "fixtures/time-groups.expected.json"
+    },
+    {
+      "name": "合成用例：同一格里：完全相同的算一份、缺老师或教室且唯一能配的合成一条、老师不同的两个班都保留、整段与分两段算同一节课、配不准的都保留并提醒",
+      "extracted": "fixtures/two-containers.extracted.json",
+      "expected": "fixtures/two-containers.expected.json"
+    },
+    {
+      "name": "合成用例：周历标题是别的学期时不采用",
+      "extracted": "fixtures/calendar-wrong-title.extracted.json",
+      "expected": "fixtures/calendar-wrong-title.expected.json"
+    },
+    {
+      "name": "合成用例：周历末尾有日期没周号的行不计入总周数",
+      "extracted": "fixtures/calendar-tail.extracted.json",
+      "expected": "fixtures/calendar-tail.expected.json"
+    },
+    {
+      "name": "合成用例：认不出学期代码时用占位名并提醒",
+      "extracted": "fixtures/term-unnamed.extracted.json",
+      "expected": "fixtures/term-unnamed.expected.json"
+    },
+    {
+      "name": "合成用例：没有上课时间的卡片只计数、不带文字",
+      "extracted": "fixtures/no-time.extracted.json",
+      "expected": "fixtures/no-time.expected.json"
+    },
+    {
+      "name": "合成用例：节次的几种括号和全角数字、末尾多出的文字只提醒、末尾写停课的整条跳过、停课说的是另一段周次时只缺那一段",
+      "extracted": "fixtures/section-forms.extracted.json",
+      "expected": "fixtures/section-forms.expected.json"
+    },
+    {
+      "name": "合成用例：读不出的部分和几种原因都写明、节次首大于尾和第 0 节、同名不同老师分两门、认不出星期几",
+      "extracted": "fixtures/bad-groups.extracted.json",
+      "expected": "fixtures/bad-groups.expected.json"
+    },
+    {
+      "name": "合成用例：提醒超过 20 条时前 19 条照出、第 20 条写还有几条没显示",
+      "extracted": "fixtures/warning-cap.extracted.json",
+      "expected": "fixtures/warning-cap.expected.json"
+    },
+    {
+      "name": "合成用例：第二学期周历按该学期的开学月份采用",
+      "extracted": "fixtures/calendar-term2.extracted.json",
+      "expected": "fixtures/calendar-term2.expected.json"
+    },
+    {
+      "name": "合成用例：周历前后有日期没周号的行（报到、假期）忽略",
+      "extracted": "fixtures/calendar-extra-rows.extracted.json",
+      "expected": "fixtures/calendar-extra-rows.expected.json"
+    },
+    {
+      "name": "合成用例：缺教室的那份只覆盖部分时间时两条都留并提醒核对",
+      "extracted": "fixtures/partial-overlap.extracted.json",
+      "expected": "fixtures/partial-overlap.expected.json"
+    },
+    {
+      "name": "合成用例：老师相同教室不同的两份都保留",
+      "extracted": "fixtures/two-rooms.extracted.json",
+      "expected": "fixtures/two-rooms.expected.json"
+    },
+    {
+      "name": "合成用例：星期表头没认全时提醒核对",
+      "extracted": "fixtures/day-guessed.extracted.json",
+      "expected": "fixtures/day-guessed.expected.json"
+    }
+  ]
+}

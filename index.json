@@ -1,7 +1,7 @@
 {
   "specVersion": 1,
   "name": "NullClass 官方适配器库",
-  "version": "2026.12.03.1",
+  "version": "2026.12.30.1",
   "homepage": "https://github.com/0x7E7-2023/NullClass-adapters",
   "adapters": [
     {
@@ -119,6 +119,12 @@
       "path": "cqepc"
     },
     {
+      "key": "cqepc-edu",
+      "name": "重庆电力高等专科学校",
+      "version": "1.0.0",
+      "path": "cqepc-edu"
+    },
+    {
       "key": "cqie",
       "name": "重庆工程学院",
       "version": "1.0.0",
@@ -145,7 +151,7 @@
     {
       "key": "cqu",
       "name": "重庆大学",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "path": "cqu"
     },
     {
@@ -193,7 +199,7 @@
     {
       "key": "cuit",
       "name": "成都信息工程大学",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "cuit"
     },
     {
@@ -253,7 +259,7 @@
     {
       "key": "dlnu",
       "name": "大连民族大学",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "dlnu"
     },
     {
@@ -271,7 +277,7 @@
     {
       "key": "dlutci",
       "name": "大连工程学院（原大连理工大学城市学院）",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "path": "dlutci"
     },
     {
@@ -361,13 +367,13 @@
     {
       "key": "gdou",
       "name": "广东海洋大学",
-      "version": "1.1.1",
+      "version": "1.1.2",
       "path": "gdou"
     },
     {
       "key": "gdou-wfw",
       "name": "广东海洋大学（校外通道）",
-      "version": "1.0.1",
+      "version": "1.0.2",
       "path": "gdou-wfw"
     },
     {
@@ -381,6 +387,12 @@
       "name": "广东药科大学",
       "version": "1.0.3",
       "path": "gdpu"
+    },
+    {
+      "key": "gdsspt",
+      "name": "广东松山职业技术学院",
+      "version": "1.0.0",
+      "path": "gdsspt"
     },
     {
       "key": "gdust",
@@ -397,7 +409,7 @@
     {
       "key": "glmu",
       "name": "桂林医科大学",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "glmu"
     },
     {
@@ -465,6 +477,12 @@
       "name": "广州航海学院",
       "version": "1.0.2",
       "path": "gzmtu"
+    },
+    {
+      "key": "gzpyp",
+      "name": "广州职业技术大学",
+      "version": "1.0.0",
+      "path": "gzpyp"
     },
     {
       "key": "gzst",
@@ -625,7 +643,7 @@
     {
       "key": "hnust",
       "name": "湖南科技大学",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "hnust"
     },
     {
@@ -801,6 +819,12 @@
       "name": "江苏旅游职业学院",
       "version": "1.0.0",
       "path": "jstc"
+    },
+    {
+      "key": "juwp",
+      "name": "江西水利电力大学",
+      "version": "1.0.0",
+      "path": "juwp"
     },
     {
       "key": "jxfu",
@@ -1249,7 +1273,7 @@
     {
       "key": "suda",
       "name": "苏州大学",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "suda"
     },
     {
@@ -1347,6 +1371,12 @@
       "name": "天津科技大学",
       "version": "1.0.0",
       "path": "tust"
+    },
+    {
+      "key": "ucass",
+      "name": "中国社会科学院大学",
+      "version": "1.0.0",
+      "path": "ucass"
     },
     {
       "key": "uestc",
@@ -1507,7 +1537,7 @@
     {
       "key": "xjie",
       "name": "新疆工程学院",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "xjie"
     },
     {
@@ -1549,7 +1579,7 @@
     {
       "key": "xzhmu",
       "name": "徐州医科大学（研究生）",
-      "version": "1.0.0",
+      "version": "1.0.1",
       "path": "xzhmu"
     },
     {
@@ -1593,6 +1623,18 @@
       "name": "成都银杏酒店管理学院",
       "version": "1.0.1",
       "path": "yxhmc"
+    },
+    {
+      "key": "yznu",
+      "name": "长江师范学院",
+      "version": "1.0.0",
+      "path": "yznu"
+    },
+    {
+      "key": "yzpc",
+      "name": "扬州职业技术大学",
+      "version": "1.0.0",
+      "path": "yzpc"
     },
     {
       "key": "yzu",

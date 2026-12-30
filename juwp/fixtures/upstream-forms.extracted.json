@@ -1,0 +1,318 @@
+{
+  "source": "qz-jsxsd-juwp",
+  "pageUrl": "https://jiaowu.juwp.edu.cn:81/jsxsd/xskb/xskb_list.do",
+  "now": "2026-09-20",
+  "loginTitle": false,
+  "loginForm": false,
+  "term": {
+    "code": "2026-2027-1",
+    "label": "2026-2027-1"
+  },
+  "tables": [
+    {
+      "head": [
+        [
+          {
+            "text": "",
+            "col": 0,
+            "colSpan": 1
+          },
+          {
+            "text": "星期一",
+            "col": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "星期二",
+            "col": 2,
+            "colSpan": 1
+          },
+          {
+            "text": "星期三",
+            "col": 3,
+            "colSpan": 1
+          },
+          {
+            "text": "星期四",
+            "col": 4,
+            "colSpan": 1
+          },
+          {
+            "text": "星期五",
+            "col": 5,
+            "colSpan": 1
+          },
+          {
+            "text": "星期六",
+            "col": 6,
+            "colSpan": 1
+          },
+          {
+            "text": "星期日",
+            "col": 7,
+            "colSpan": 1
+          }
+        ]
+      ],
+      "body": [
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "课甲",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-16([周])[01-02节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "课乙",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-16[周][01-02节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "课丙",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：第3-4节,1-16周 [5-6节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "课丁",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：(1-16) [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "课戊",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-16周 每周 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "课己",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-8周[1-2节] 星期一"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "课庚",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-8周(共8周),9-16周 [1 2节]"
+                ]
+              }
+            ]
+          }
+        ],
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "课辛",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-16周 [3 4节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "课壬",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-16周 [01 02节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "课癸",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-16周 [1-2节],31-32周 [3-4节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "课子",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1 3周 [7-8节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          }
+        ]
+      ]
+    }
+  ],
+  "calendar": {
+    "term": "",
+    "rows": [
+      {
+        "label": "第1周",
+        "cells": [
+          {
+            "text": "09月07日",
+            "title": ""
+          },
+          {
+            "text": "09月08日",
+            "title": ""
+          },
+          {
+            "text": "09月09日",
+            "title": ""
+          },
+          {
+            "text": "09月10日",
+            "title": ""
+          },
+          {
+            "text": "09月11日",
+            "title": ""
+          },
+          {
+            "text": "09月12日",
+            "title": ""
+          },
+          {
+            "text": "09月13日",
+            "title": ""
+          }
+        ]
+      },
+      {
+        "label": "第18周",
+        "cells": []
+      }
+    ]
+  }
+}

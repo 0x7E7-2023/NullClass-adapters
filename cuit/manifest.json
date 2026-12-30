@@ -3,14 +3,14 @@
   "key": "cuit",
   "name": "成都信息工程大学",
   "initial": "C",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "author": "上游 igugyj(Pfolg)（MIT）；移植 0x7E7-2023",
   "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
   "loginUrl": "https://jwc.cuit.edu.cn/",
   "minAppVersionCode": 11,
   "extract": "extract.js",
   "parse": "parse.js",
-  "allowHosts": [],
+  "allowHosts": ["jwgl.cuit.edu.cn"],
   "fixtures": [
     {
       "name": "合成用例：基本课表（TaskActivity 内嵌脚本块 + index = 星期*unitCount+节次；教师表达式 actTeacherName.join(\",\") 要按 activity 之前最近的一块 teachers 解析、教师字面量原样取；args[3] 是课程名、args[2] 是课程全称（优先取 args[3]）；教学班编号 (10位数字.2位数字) 要剥掉；教室为空要留空；连堂节次并成一段；单周/双周/每周三种周次切段；位图第 0 位为 1 的占位符不产出周次但进 warnings）",

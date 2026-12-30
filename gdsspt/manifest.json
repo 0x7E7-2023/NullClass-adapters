@@ -1,0 +1,119 @@
+{
+  "specVersion": 1,
+  "key": "gdsspt",
+  "name": "广东松山职业技术学院",
+  "initial": "G",
+  "version": "1.0.0",
+  "author": "上游 mikabuka114514（MIT）；移植 0x7E7-2023",
+  "homepage": "https://github.com/XingHeYuZhuan/shiguang_warehouse",
+  "loginUrl": "https://cas.gdsspt.edu.cn/lyuapServer/login?service=https%3A%2F%2Fjwc.gdsspt.edu.cn%2F",
+  "scheduleUrlHint": "https://jwc.gdsspt.edu.cn/jsxsd/xskb/xskb_list.do",
+  "minAppVersionCode": 11,
+  "extract": "extract.js",
+  "parse": "parse.js",
+  "allowHosts": [
+    "jwc.gdsspt.edu.cn"
+  ],
+  "fixtures": [
+    {
+      "name": "合成用例：基本课表：教学楼加教室拼接、楼名去【】教室去（临）、行首节次、同名课不同教师分两条",
+      "extracted": "fixtures/basic.extracted.json",
+      "expected": "fixtures/basic.expected.json"
+    },
+    {
+      "name": "合成用例：单双周归段（C1）：前置标记只管本段、写了「周」的前段不受末尾单双影响、单独写出的周保留",
+      "extracted": "fixtures/marks.extracted.json",
+      "expected": "fixtures/marks.expected.json"
+    },
+    {
+      "name": "合成用例：写明某几周不上的整条跳过并点名（C2、C3）；纯数字括号是教学班序号",
+      "extracted": "fixtures/except.extracted.json",
+      "expected": "fixtures/except.expected.json"
+    },
+    {
+      "name": "合成用例：周次后的线下、理论、学时等说明不影响周数（C4）；单双周按每周并提醒",
+      "extracted": "fixtures/week-notes.extracted.json",
+      "expected": "fixtures/week-notes.expected.json"
+    },
+    {
+      "name": "合成用例：节次写法（C5）：不连续拆开、第几节-第几节、第01-02、0102、小节、圆括号、行首逗号分段与「至」",
+      "extracted": "fixtures/section-forms.extracted.json",
+      "expected": "fixtures/section-forms.expected.json"
+    },
+    {
+      "name": "合成用例：括号里节次写反了回落行首节次并提醒（照上游）",
+      "extracted": "fixtures/section-fallback.extracted.json",
+      "expected": "fixtures/section-fallback.expected.json"
+    },
+    {
+      "name": "合成用例：周次读不出与超过第 30 周两个原因都写（C11）",
+      "extracted": "fixtures/over-and-unread.extracted.json",
+      "expected": "fixtures/over-and-unread.expected.json"
+    },
+    {
+      "name": "合成用例：第 13、14 节超出 12 节表顺推并提醒；第 17 节跳过并点名",
+      "extracted": "fixtures/beyond-period.extracted.json",
+      "expected": "fixtures/beyond-period.expected.json"
+    },
+    {
+      "name": "合成用例：同一门课上 1-2、3-4、9-10 节各记一条，相邻节次不合并（照上游），完全重复只留一条",
+      "extracted": "fixtures/noncontinuous.extracted.json",
+      "expected": "fixtures/noncontinuous.expected.json"
+    },
+    {
+      "name": "合成用例：缺教师、缺教室，占位词不当真名，合并提醒",
+      "extracted": "fixtures/missing.extracted.json",
+      "expected": "fixtures/missing.expected.json"
+    },
+    {
+      "name": "合成用例：周次读不出的长课名，提醒里截到 20 字",
+      "extracted": "fixtures/long-name.extracted.json",
+      "expected": "fixtures/long-name.expected.json"
+    },
+    {
+      "name": "合成用例：21 处同一原因的跳过合成一条提醒",
+      "extracted": "fixtures/merged-skips.extracted.json",
+      "expected": "fixtures/merged-skips.expected.json"
+    },
+    {
+      "name": "合成用例：超过第 30 周的周次丢弃并把总周数抬到 30",
+      "extracted": "fixtures/week-over.extracted.json",
+      "expected": "fixtures/week-over.expected.json"
+    },
+    {
+      "name": "合成用例：教学周历取不到，按最近周一推算、总周数按 20 周",
+      "extracted": "fixtures/no-start.extracted.json",
+      "expected": "fixtures/no-start.expected.json"
+    },
+    {
+      "name": "合成用例：周历第 1 周在 2025 年 9 月而课表是第二学期，不采用",
+      "extracted": "fixtures/calendar-other-term.extracted.json",
+      "expected": "fixtures/calendar-other-term.expected.json"
+    },
+    {
+      "name": "合成用例：周历标题写的是别的学期，不采用",
+      "extracted": "fixtures/calendar-title.extracted.json",
+      "expected": "fixtures/calendar-title.expected.json"
+    },
+    {
+      "name": "合成用例：周历从周日排起时取星期一",
+      "extracted": "fixtures/calendar-sunday.extracted.json",
+      "expected": "fixtures/calendar-sunday.expected.json"
+    },
+    {
+      "name": "合成用例：周历第 1 周只有周三日期、超过 30 周、学期没有标选中项",
+      "extracted": "fixtures/calendar-edge.extracted.json",
+      "expected": "fixtures/calendar-edge.expected.json"
+    },
+    {
+      "name": "合成用例：整学期取不到、只读到某一周时提醒（C9）",
+      "extracted": "fixtures/week-only.extracted.json",
+      "expected": "fixtures/week-only.expected.json"
+    },
+    {
+      "name": "合成用例：周历日期写成 2026-09-07，开学日照样取得到",
+      "extracted": "fixtures/calendar-iso.extracted.json",
+      "expected": "fixtures/calendar-iso.expected.json"
+    }
+  ]
+}

@@ -1,0 +1,170 @@
+{
+  "source": "qz-jsxsd-juwp",
+  "pageUrl": "https://jiaowu.juwp.edu.cn:81/jsxsd/xskb/xskb_list.do",
+  "now": "2026-08-10",
+  "loginTitle": false,
+  "loginForm": false,
+  "term": {
+    "code": "2025-2026-3",
+    "label": "2025-2026-3"
+  },
+  "tables": [
+    {
+      "head": [
+        [
+          {
+            "text": "",
+            "col": 0,
+            "colSpan": 1
+          },
+          {
+            "text": "星期一",
+            "col": 1,
+            "colSpan": 1
+          },
+          {
+            "text": "星期二",
+            "col": 2,
+            "colSpan": 1
+          },
+          {
+            "text": "星期三",
+            "col": 3,
+            "colSpan": 1
+          },
+          {
+            "text": "星期四",
+            "col": 4,
+            "colSpan": 1
+          },
+          {
+            "text": "星期五",
+            "col": 5,
+            "colSpan": 1
+          },
+          {
+            "text": "星期六",
+            "col": 6,
+            "colSpan": 1
+          },
+          {
+            "text": "星期日",
+            "col": 7,
+            "colSpan": 1
+          }
+        ]
+      ],
+      "body": [
+        [
+          {
+            "label": true,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": true,
+            "cards": [
+              {
+                "title": "课A",
+                "details": [
+                  "老师：张三",
+                  "地点：教A101",
+                  "时间：1-4周 [1-2节]"
+                ]
+              }
+            ]
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          },
+          {
+            "label": false,
+            "rowSpan": 1,
+            "colSpan": 1,
+            "hasText": false,
+            "cards": []
+          }
+        ]
+      ]
+    }
+  ],
+  "calendar": {
+    "term": "",
+    "rows": [
+      {
+        "label": "第1周",
+        "cells": [
+          {
+            "text": "08月03日",
+            "title": ""
+          },
+          {
+            "text": "08月04日",
+            "title": ""
+          },
+          {
+            "text": "08月05日",
+            "title": ""
+          },
+          {
+            "text": "08月06日",
+            "title": ""
+          },
+          {
+            "text": "08月07日",
+            "title": ""
+          },
+          {
+            "text": "08月08日",
+            "title": ""
+          },
+          {
+            "text": "08月09日",
+            "title": ""
+          }
+        ]
+      },
+      {
+        "label": "第4周",
+        "cells": []
+      }
+    ]
+  }
+}

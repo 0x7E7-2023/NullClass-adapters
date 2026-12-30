@@ -1,0 +1,455 @@
+{
+  "specVersion": 1,
+  "kind": "schedule",
+  "ocrAssisted": false,
+  "warnings": [
+    "开学日期教务页面上没有，已按提取当天所在周的周一（2026-09-14）推算，请在「学期管理」里核对",
+    "周次从第 0 周起或起止颠倒，有 1 处没有导入：「第零周课」，请到教务系统核对",
+    "「晚课01」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课02」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课03」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课04」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课05」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课06」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课07」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课08」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课09」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课10」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课11」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课12」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课13」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课14」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课15」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课16」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "「晚课17」教务写的上课时间 19:00–22:15 与节次表对不上，已按最接近的第 11 至 13 节导入，请核对",
+    "另有 5 条提醒未列出"
+  ],
+  "terms": [
+    {
+      "name": "2026-2027学年第一学期",
+      "firstDay": "2026-09-14",
+      "totalWeeks": 20,
+      "periodTimes": [
+        {
+          "periodIndex": 1,
+          "start": "08:00",
+          "end": "08:45"
+        },
+        {
+          "periodIndex": 2,
+          "start": "08:50",
+          "end": "09:35"
+        },
+        {
+          "periodIndex": 3,
+          "start": "09:45",
+          "end": "10:30"
+        },
+        {
+          "periodIndex": 4,
+          "start": "10:35",
+          "end": "11:20"
+        },
+        {
+          "periodIndex": 5,
+          "start": "11:25",
+          "end": "12:10"
+        },
+        {
+          "periodIndex": 6,
+          "start": "13:50",
+          "end": "14:35"
+        },
+        {
+          "periodIndex": 7,
+          "start": "14:40",
+          "end": "15:25"
+        },
+        {
+          "periodIndex": 8,
+          "start": "15:35",
+          "end": "16:20"
+        },
+        {
+          "periodIndex": 9,
+          "start": "16:25",
+          "end": "17:10"
+        },
+        {
+          "periodIndex": 10,
+          "start": "17:15",
+          "end": "18:00"
+        },
+        {
+          "periodIndex": 11,
+          "start": "19:00",
+          "end": "19:45"
+        },
+        {
+          "periodIndex": 12,
+          "start": "19:50",
+          "end": "20:35"
+        },
+        {
+          "periodIndex": 13,
+          "start": "20:40",
+          "end": "21:25"
+        }
+      ],
+      "courses": [
+        {
+          "name": "晚课01",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课02",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课03",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课04",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课05",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课06",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课07",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课08",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课09",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课10",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课11",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课12",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课13",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课14",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课15",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课16",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课17",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课18",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课19",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课20",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课21",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        },
+        {
+          "name": "晚课22",
+          "teacher": "甲",
+          "note": null,
+          "blocks": [
+            {
+              "dayOfWeek": 1,
+              "startPeriod": 11,
+              "endPeriod": 13,
+              "startWeek": 1,
+              "endWeek": 16,
+              "weekType": "ALL",
+              "location": "教1"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
